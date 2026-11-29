@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-29",
+  "lane": "carousel",
+  "status": "published",
+  "topic": "Reserving Frontier Models For Judgment, Routing Cheaper Models For Everything Else",
+  "subtopic": "Agent cost architecture",
+  "whyNow": "Fresh VentureBeat piece on cost-cutting agent architecture, paired with HN discussion on agent sessions and real-world agent deployments (Scaler's 650k calls) showing agent cost/scale tradeoffs are an active conversation this week.",
+  "sources": [
+    {
+      "platform": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTm1RVmF4dkFMUUNyOTZZdVkxTGwwanFWaUR4Qm5WVEFBT1lPamR5d0ZZWnBoYWlHT2tsOEJLY3VkWndvLVpPVUdXVHlmT2pNeFVaZ1ZyR04zQ0VINGxCbEpNVHd6Z2R4eFcwcWw1TE5jalJSZ3F0NFZmRG95NTgzMmZZSGJUUWlWbE5ZdTRsa09NQ0NMc2lhdGpHdlkycFZHMTNGbFlGSjFrTTUtZVo1b2lDdlAyWndSNVhxSVZmMG1qejVIQkNkb0owcmtkLWdsVHZVbDRn?oc=5",
+      "velocity": 10.04
+    },
+    {
+      "platform": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR25MSTdfMjNzWXh4ekYxTGg3SUh2UjVRU3hBVmd2YjVMWGUyTHl2X0trUnl6a3ZCRU05alloMG9GUVNXNTkyOWZQRFBiV3FRLWZvdU5pZVFHSjB1YVpGbGQ3Ymp3SDZqOTh0WHpwVUpneWhzYU16SXRwM1RvUWt0aHBSOU9hTDcySXpUeElwaDA0dXZwd1k0ckZsdG9rUjNMY1c4R0t3cw?oc=5",
+      "velocity": 5.51
+    },
+    {
+      "platform": "hackernews",
+      "url": "https://pequalnp.com/pnp",
+      "velocity": 37.94
+    }
+  ],
+  "replies": [],
+  "notes": [],
+  "documentPath": "/home/runner/work/linkedin-agent/linkedin-agent/carousels/2026-11-29/carousel.pdf",
+  "title": "Stop Running Every Step Through Your Most Expensive Model",
+  "slideReview": {
+    "pass": true,
+    "problems": []
+  },
+  "caption": "There's a piece going around this week about agent cost architecture, and the detail worth sitting with is simple: the expensive part of an agent system isn't the model, it's the decision to run every step through the most capable one.\n\nMost agent setups default to the frontier model for every task. Reading an email, classifying a lead, summarizing a document, making a judgment call on an edge case. All the same model, all the same cost.\n\nBut only a fraction of those steps actually need that level of reasoning.\n\nA lot of agent work is routine. Formatting. Lookups. Simple classification. Pattern matching that a cheaper, faster model handles fine. The judgment calls, the ambiguous cases, the steps where a wrong answer is costly, that's where the expensive model earns its place.\n\nTreat model selection as part of the workflow design, not a setting you pick once and forget. Map the steps. Decide which ones genuinely require judgment. Route the rest to something cheaper.\n\nThis is the same discussion showing up around real deployments at scale right now. The teams running agents in production aren't asking which model is smartest. They're asking which model is smart enough for each specific step.\n\nThat's the actual cost lever. Not fewer agents. Better routing.\n\nIf you're running an agent workflow right now, it's worth going step by step and asking which parts actually need the expensive model and which don't.\n\nIf you're building something similar, happy to compare architectures.",
+  "hook": "There's a piece going around this week about agent cost architecture, and the detail worth sitting with is simple: the expensive part of an agent system isn't the model, it's the decision to run every step through the most capable one.",
+  "structure": "Signal/Data -> Interpretation -> Practical takeaway",
+  "imageConcept": "A single assembly line with three different sized toolboxes positioned above three stations, the largest and most expensive-looking toolbox open only at one station where a worker is making a careful judgment call, the other two stations using smaller, simpler toolboxes for routine tasks. Shot like an editorial photo of a real workshop, natural light, no screens or digital overlays.",
+  "gate": "passed",
+  "postUrn": "urn:li:ugcPost:7532941750399672322"
+}
