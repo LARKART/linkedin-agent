@@ -2709,5 +2709,22 @@
       }
     ],
     "status": "published"
+  },
+  {
+    "date": "2026-11-29",
+    "publishedAt": "2026-11-29T15:58:58.165094+00:00",
+    "postUrn": "urn:li:share:7532835504636096512",
+    "lane": "post",
+    "topic": "Reducing CRM handoffs, not features",
+    "subtopic": null,
+    "hook": "Most CRMs don't need more fields, they need fewer handoffs",
+    "caption": "Your CRM is not the problem.\n\nThe handoffs are.\n\nI've watched teams add more fields, more tags, more custom properties to a CRM that already has too many.\n\nNone of it fixes the real issue.\n\nThe real issue is this:\n\nA lead comes in.\n\nSomeone checks an inbox.\n\nSomeone copies that info into a spreadsheet.\n\nSomeone else checks the spreadsheet and updates the CRM.\n\nSomeone else finally reaches out, two days later.\n\nEvery handoff is a place where a lead goes cold.\n\nEvery manual step is a place where someone forgets, gets busy, or makes a typo.\n\nThe fix usually isn't a bigger CRM.\n\nIt's removing the humans from steps that don't need judgment.\n\nForm fills straight into the CRM.\n\nQualification happens automatically.\n\nThe only human step left is the one that actually requires a person: the conversation.\n\nWhere's the slowest handoff in your sales process right now?",
+    "imagePrompt": null,
+    "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-11-29-quote-reducing-crm-handoffs-not-features.png",
+    "documentPath": null,
+    "videoPath": null,
+    "videoStyle": null,
+    "sources": [],
+    "status": "published"
   }
 ]

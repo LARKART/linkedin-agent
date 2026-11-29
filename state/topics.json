@@ -1,12 +1,5 @@
 [
   {
-    "topic": "Automation monitoring and silent failures",
-    "hook": "Automation without monitoring is just a slower way to fail",
-    "visual": "Automation without monitoring is just a slower way to fail",
-    "structure": "",
-    "at": "2026-11-15T14:29:07.220332+00:00"
-  },
-  {
     "topic": "MCP Server Supply Chain Risk",
     "hook": "A security firm found a malicious MCP server could quietly hijack a trusted one, and the model never did anything wrong.",
     "visual": "A single mislabeled key sitting in a drawer full of identical, correctly labeled keys. Flat lighting, close crop, nothing else in frame. The wrong key looks indistinguishable from the rest until you check closely.",
@@ -250,5 +243,12 @@
     "visual": "A single light switch mounted mid-air with no visible wall behind it, wires trailing off into empty space, shot in flat editorial studio lighting, conveying power flipped on with no structure holding it up yet.",
     "structure": "Observation → Explanation → Implication",
     "at": "2026-11-29T01:07:07.695896+00:00"
+  },
+  {
+    "topic": "Reducing CRM handoffs, not features",
+    "hook": "Most CRMs don't need more fields, they need fewer handoffs",
+    "visual": "Most CRMs don't need more fields, they need fewer handoffs",
+    "structure": "",
+    "at": "2026-11-29T15:58:58.169583+00:00"
   }
 ]
