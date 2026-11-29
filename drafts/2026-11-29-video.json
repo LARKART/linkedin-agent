@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-29",
+  "lane": "video",
+  "status": "published",
+  "topic": "Claude Output Installable as Software",
+  "subtopic": "Agentic coding outputs becoming deployable artifacts",
+  "whyNow": "Breaking WSJ coverage in the last hour, directly tied to how Claude Code is reshaping what AI-assisted development means in practice",
+  "sources": [
+    {
+      "platform": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLUJxLW9ZUWtVc0pTOVo1N3NOOExIUU5SQXJmQ2tsMEJOek4zdmFjWHFLM25FWW1scWRSaThpYkFhSjBaYVRYUmFzWFUwcW8tck1hellEMDRvTGN4TFlLemFCZ1FLellGRDZhSlFHWU1zUXQtdmw5SWI5UmlEcTJRVUpISENrMHVZZExSalJSLVBMMTdONk9yeGtB?oc=5",
+      "velocity": 20.0
+    }
+  ],
+  "replies": [],
+  "notes": [],
+  "caption": "Generating code was never the hard part.\n\nDeploying it safely was.\n\nThat gap is what most automation work actually involves. Not writing the logic, but handling what happens after: permissions, retries, what breaks when an API changes, what happens when the output is wrong.\n\nClaude producing output that installs directly as working software collapses that gap. Generate and run become one step instead of two.\n\nThis is useful. It is also the part worth watching closely.\n\nWhen generation and deployment merge, the quality bar moves earlier in the process. There is less room between 'the model wrote something' and 'the model wrote something that is now running.'\n\nIn practice, that means guardrails cannot live at the end of the pipeline anymore. Validation, review, and rollback need to sit inside the workflow itself, not after it.\n\nThe tools are getting faster at producing working systems. The harder question is still the same one it always was: what happens when the system is wrong, and who notices first.\n\nThat's the part worth building for.",
+  "hook": "Generating code was never the hard part.",
+  "structure": "Observation → Explanation → Implication",
+  "imageConcept": "A single light switch mounted mid-air with no visible wall behind it, wires trailing off into empty space, shot in flat editorial studio lighting, conveying power flipped on with no structure holding it up yet.",
+  "gate": "passed",
+  "videoPath": "/home/runner/work/linkedin-agent/linkedin-agent/videos/2026-11-29/claude-output-installable-as-software/claude-output-installable-as-software.mp4",
+  "videoStatus": "generated (motion)",
+  "videoStyle": "animated",
+  "postUrn": "urn:li:ugcPost:7532611066292416512"
+}
