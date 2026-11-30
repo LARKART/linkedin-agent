@@ -71,11 +71,22 @@ def write_caption(topic: dict, *, lane: str, sources_text: str = "", slides_summ
         "- No engagement bait ('Agree?', 'Thoughts?', 'Read that again').\n"
         "- No hype adjectives or empty intensifiers. Concrete nouns and plain verbs only.\n"
         "- Vary sentence length. Say one real thing a practitioner would say out loud. If a line could open any "
-        "post on any topic, delete it."
+        "post on any topic, delete it.\n\n"
+        "PROVEN SKELETON (Paul's highest-engagement format). One idea per line, generous blank lines, skimmable:\n"
+        "  1. Flat contrarian opener, one line (e.g. 'Your CRM is not the problem.').\n"
+        "  2. One-line reframe that flips it (e.g. 'The handoffs are.').\n"
+        "  3. An observed pattern, framed as something Paul has seen, never a personal build/stat.\n"
+        "  4. A line like 'The real issue is this:' then a concrete step-by-step walkthrough, EACH STEP ON ITS "
+        "OWN SHORT LINE.\n"
+        "  5. Name the cost that repeats at each step.\n"
+        "  6. The fix, stated plainly in 2-3 short lines.\n"
+        "  7. Close with ONE specific question tied to the reader's own work."
     )
     if lane == "carousel":
-        system += (" Structure: hook -> what's inside the carousel -> one useful takeaway -> soft CTA taken from BRAND section 14. "
-                   "Under 3000 characters.")
+        system += (" This caption accompanies a carousel: in step 2 or 3, point the reader to the slides for the breakdown. "
+                   "Soft CTA per BRAND section 14. Under 3000 characters.")
+    elif lane in ("video", "slidevideo"):
+        system += " This caption accompanies a video: keep it tight, let the walkthrough land, and the video carry the detail."
     facts = f"\nVERIFIED FACTS (only these may be stated as fact):\n{topic['verifiedFacts']}" if topic.get("verifiedFacts") else ""
     feedback = ""
     last = {}
