@@ -1,12 +1,12 @@
-.env
-__pycache__/
-*.pyc
-state/discovery-latest.json
-images/
-carousels/
 
 # local runtime
+*.pyc
+.env
 .venv/
-logs/
+__pycache__/
+carousels/
 deploy/data/
+images/
+logs/
+state/discovery-latest.json
 videos/
