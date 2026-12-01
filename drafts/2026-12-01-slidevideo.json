@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-01",
+  "lane": "slidevideo",
+  "status": "blocked",
+  "topic": "Agent harness design patterns",
+  "subtopic": "How orchestration layers shape agent reliability",
+  "whyNow": "Fresh deep-dive content on harness architecture is circulating alongside multiple posts about agent reliability and containment, signaling growing practitioner interest in the plumbing around agents rather than the models themselves",
+  "sources": [
+    {
+      "platform": "hackernews",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "velocity": 25.58
+    },
+    {
+      "platform": "hackernews",
+      "url": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/",
+      "velocity": 4.43
+    },
+    {
+      "platform": "hackernews",
+      "url": "https://symphony.stavros.io",
+      "velocity": 4.52
+    }
+  ],
+  "replies": [],
+  "notes": [],
+  "caption": "Most agent demos work.\n\nMost agent demos also fail quietly in production three weeks later.\n\nThe model is rarely why.\n\nThere's a round of architecture breakdowns going around right now, diagrams of agent harnesses, the layer sitting between the model and the actual work. Tool routing. Context trimming. Retry logic. None of it touches the model itself.\n\nHere's what that layer actually has to handle:\n\nA tool call fails because an API times out.\nThe agent needs to retry, but with what context, and how many times before it gives up and asks a human.\nA task runs long enough that the context window fills with irrelevant history.\nSomething has to decide what gets kept and what gets dropped.\nTwo tools return conflicting data.\nThe agent needs a rule for which one wins, or it needs to stop and flag it.\n\nNone of that is prompt engineering. It's plumbing.\n\nWhen I build agent workflows in n8n or wire up a Claude Code based system, this is where most of the build time actually goes. Not the prompt. The error handling, the fallback paths, the places where a human needs to see the output before it moves forward.\n\nA good model with no harness still breaks the first time something goes wrong that nobody planned for.\n\nIf you've tried running an agent past the demo stage, where did it actually break first: the tool call, the context, or the handoff back to a person?",
+  "hook": "Most agent demos work. Most agent demos also fail quietly in production three weeks later.",
+  "structure": "Observation → mechanism walkthrough → cost → fix → specific question",
+  "imageConcept": "A close-up editorial photo of an old telephone switchboard, half the cables neatly patched in, a few left dangling and unplugged. Shot in natural light, shallow depth of field, no people, no screens, nothing futuristic. The unplugged cables are the visual metaphor for the missing harness logic.",
+  "gate": "FAILED"
+}
