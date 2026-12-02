@@ -2776,5 +2776,33 @@
     "videoStyle": null,
     "sources": [],
     "status": "published"
+  },
+  {
+    "date": "2026-12-02",
+    "publishedAt": "2026-12-02T14:20:29.161288+00:00",
+    "postUrn": "urn:li:ugcPost:7533897882748461056",
+    "lane": "carousel",
+    "topic": "AI Agent Access Lives In The Apps Behind It",
+    "subtopic": "Enterprise trust and agent permissions",
+    "hook": "The AI agent is not the risk.\n\nIts access is.",
+    "caption": "The AI agent is not the risk.\n\nIts access is.\n\nFast Company and MarketScale both made the same point this week. Enterprise trust in AI agents has almost nothing to do with model quality. It comes down to what the agent can touch once it's deployed.\n\nThat tracks with what shows up in most agent setups.\n\nAn agent doesn't earn access. It inherits it.\n\nWhoever connects the agent to the CRM, the inbox, the calendar, the billing system, is making a trust decision on behalf of the whole company. Most of the time nobody frames it that way.\n\nThe real issue is this:\n\nAn agent gets read access to close a small gap.\nThen someone adds write access because read access felt limiting.\nThen it gets connected to a second tool to save a manual step.\nThen a third, because the workflow touches that system too.\n\nAt each step, the capability grows faster than anyone is tracking the permission map.\n\nNobody goes back and checks what the agent can now do across all three systems combined.\n\nThat's the gap both articles are circling. Trust isn't a statement about how smart the model is. It's a statement about scope.\n\nScoping an agent should look more like scoping a new hire than installing a plugin. What does it need to see. What does it need to change. What should require a person to approve first.\n\nAnd logging what the agent did matters more than logging what it said. The output can look fine while the action underneath it quietly exceeds what anyone intended to grant.\n\nI broke this down slide by slide in the carousel, including where over-permissioning tends to creep in first.\n\nWhat does your agent actually have access to right now, and who last checked?",
+    "imagePrompt": null,
+    "imagePath": null,
+    "documentPath": "/home/runner/work/linkedin-agent/linkedin-agent/carousels/2026-12-02/carousel.pdf",
+    "videoPath": null,
+    "videoStyle": null,
+    "sources": [
+      {
+        "platform": "news",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNldCZ3BhV25WaGdDSmZteUhHQ0x3c19PLW1mWGZhdE5sNXduUFl1LTlQNXNYcTB2UXpZWWc3dFZzVWRqN1FlR0h4XzJLaWYwNVh0b2tYXzUxMEJZZ19GRlNMR2hrV0NCazVRVk9aMy13YnBFWDhvdERkZDdjM0s1a0s0TktuMnZhX3lJMUg1aEcteXZ0by1qOS1JZU10YTB1YkVCRzNqRWNZQmJvMEYxQW5RZWFiczQ1WWpFNUV4NTJhMEd2YlRfUVR0MXc5Zw?oc=5",
+        "velocity": 13.92
+      },
+      {
+        "platform": "news",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSXlOSm40Y1htcUttTXNXSFAtSkxhenA4ZUFCWENMeWZMcW9UbzRBRGRMYmhpTXJiMEQ2R2NvUnJYcmlxTi1qellaUk54aFV1dWpidUFFeElIWF9BbU5Nc0FGRGllVXBxODRUUXdfS0NhYlR2Rnl2VWxmNnlMNnhhX2k1OG9LTUxXVjN0dw?oc=5",
+        "velocity": 9.09
+      }
+    ],
+    "status": "published"
   }
 ]
