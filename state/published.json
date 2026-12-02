@@ -2759,5 +2759,22 @@
       }
     ],
     "status": "published"
+  },
+  {
+    "date": "2026-12-02",
+    "publishedAt": "2026-12-02T03:53:45.576917+00:00",
+    "postUrn": "urn:li:share:7533740162154000384",
+    "lane": "post",
+    "topic": "ownership over more tools",
+    "subtopic": null,
+    "hook": "Automation does not fix a workflow nobody owns",
+    "caption": "More tools will not save a broken handoff.\n\nFewer handoffs will.\n\nI've watched teams bolt on a new app every time something breaks, hoping the next integration finally closes the gap.\n\nThe real issue is this:\n\nA lead fills out a form.\n\nIt lands in an inbox.\n\nSomeone opens the inbox once a day.\n\nThey copy the details into a CRM.\n\nThey tag a teammate to follow up.\n\nThe teammate gets to it when they get to it.\n\nEvery one of those steps is a place where momentum dies.\n\nThe fix isn't a smarter tool.\n\nIt's fewer places where a human has to notice, copy, or remember something manually.\n\nWhere's the longest chain of manual steps between someone showing interest and someone on your team actually responding?",
+    "imagePrompt": null,
+    "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-02-quote-ownership-over-more-tools.png",
+    "documentPath": null,
+    "videoPath": null,
+    "videoStyle": null,
+    "sources": [],
+    "status": "published"
   }
 ]

@@ -1,40 +1,5 @@
 [
   {
-    "topic": "Automation edge case reliability",
-    "hook": "Most automations fail at the edges, not the middle",
-    "visual": "Most automations fail at the edges, not the middle",
-    "structure": "",
-    "at": "2026-11-16T16:42:18.293658+00:00"
-  },
-  {
-    "topic": "AI Automation Apps Needing Explicit Permission Boundaries",
-    "hook": "Apple is adding OS-level controls to limit what AI automation tools can see and touch on a Mac.",
-    "visual": "A single key ring with many keys, but only one key separated out and placed on a locked door, the rest left on the table. Shot like a still-life product photo, shallow depth of field, neutral background, no screens or tech props.",
-    "structure": "New development → Why it matters → What to do",
-    "at": "2026-11-17T00:40:39.210169+00:00"
-  },
-  {
-    "topic": "Coding Agents Without Handing Over Credentials",
-    "hook": "Most teams building with coding agents are stuck on the wrong question.",
-    "visual": "A single brass key on a ring next to a small, separate numbered locker key sitting on a plain wooden desk, strong side lighting, shallow depth of field, nothing else in frame. The contrast between the one master key and the one scoped key is the entire visual point.",
-    "structure": "Problem → Unexpected insight → Practical takeaway",
-    "at": "2026-11-17T02:42:58.901554+00:00"
-  },
-  {
-    "topic": "Automation monitoring and silent failure",
-    "hook": "Automation without monitoring is just a slower way to fail",
-    "visual": "Automation without monitoring is just a slower way to fail",
-    "structure": "",
-    "at": "2026-11-17T16:38:54.176311+00:00"
-  },
-  {
-    "topic": "Code Review Becomes the New Bottleneck",
-    "hook": "New Harvard research getting traction on Hacker News this week challenges a simple assumption: that faster code generation means faster shipping.",
-    "visual": "A single long queue of paper documents stacked at a narrow mail slot, light pouring through the slot, emphasizing one wide stack funneling into one thin opening.",
-    "structure": "Data/Signal → Interpretation → Business implication",
-    "at": "2026-11-18T02:13:35.172088+00:00"
-  },
-  {
     "topic": "Automation monitoring and silent failures",
     "hook": "Automation without monitoring is just a faster way to fail",
     "visual": "Automation without monitoring is just a faster way to fail",
@@ -250,5 +215,12 @@
     "visual": "A single assembly line with three different sized toolboxes positioned above three stations, the largest and most expensive-looking toolbox open only at one station where a worker is making a careful judgment call, the other two stations using smaller, simpler toolboxes for routine tasks. Shot like an editorial photo of a real workshop, natural light, no screens or digital overlays.",
     "structure": "Signal/Data -> Interpretation -> Practical takeaway",
     "at": "2026-11-29T23:01:08.959525+00:00"
+  },
+  {
+    "topic": "ownership over more tools",
+    "hook": "Automation does not fix a workflow nobody owns",
+    "visual": "Automation does not fix a workflow nobody owns",
+    "structure": "",
+    "at": "2026-12-02T03:53:45.581530+00:00"
   }
 ]
