@@ -1,12 +1,5 @@
 [
   {
-    "topic": "Mapping process before automating it",
-    "hook": "Automation only scales the parts you already understand",
-    "visual": "Automation only scales the parts you already understand",
-    "structure": "",
-    "at": "2026-11-19T16:14:52.452118+00:00"
-  },
-  {
     "topic": "Apple Building an AI Agent for Devices",
     "hook": "Apple is reportedly building an agent that can control devices, browse, and code.",
     "visual": "A single physical door handle on a smartphone-sized panel, photographed close up and slightly ajar, light spilling through the gap onto a plain desk. The device looks ordinary except for the handle built into its screen, suggesting the OS itself now opens and acts rather than just displaying apps.",
@@ -229,5 +222,12 @@
     "visual": "Automation does not fix a process it just speeds up the mess",
     "structure": "",
     "at": "2026-12-03T08:37:54.273106+00:00"
+  },
+  {
+    "topic": "AI agents getting their own identity and memory",
+    "hook": "Your AI agent does not have a job title yet.",
+    "visual": "A single employee ID badge lanyard hanging on a hook, but the badge photo area is a blank QR code instead of a face. Shot editorially on a plain wall, soft natural light, nothing futuristic, just an ordinary office badge rack with one badge that doesn't belong.",
+    "structure": "New development → Why it matters → What to do",
+    "at": "2026-12-03T18:39:34.052301+00:00"
   }
 ]

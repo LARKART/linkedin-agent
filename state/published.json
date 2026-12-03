@@ -2884,5 +2884,33 @@
     "videoStyle": null,
     "sources": [],
     "status": "published"
+  },
+  {
+    "date": "2026-12-03",
+    "publishedAt": "2026-12-03T18:39:34.046904+00:00",
+    "postUrn": "urn:li:ugcPost:7534325472432648193",
+    "lane": "carousel",
+    "topic": "AI agents getting their own identity and memory",
+    "subtopic": "Agent identity, credentialing, and collective memory systems",
+    "hook": "Your AI agent does not have a job title yet.",
+    "caption": "Your AI agent does not have a job title yet.\n\nIt will soon.\n\nSalesforce just announced persistent identity for agents, with memory that carries across sessions. Akamai published something similar, about what a signed agent identity actually proves.\n\nBoth are pointing at the same shift.\n\nRight now, most agents are stateless. They run a task, return an output, and forget everything. The business only ever evaluates the output. Was the email good. Was the lead qualified correctly. Did the summary make sense.\n\nThat's about to change.\n\nOnce an agent has a persistent identity, it starts accumulating a record.\n\nWhich CRM records it touched.\n\nWhich decisions it made on its own versus escalated.\n\nHow often it was right.\n\nWhat permissions it was granted, and when.\n\nThe real issue is this:\n\nA CRM agent with memory and an identity is no longer just a tool you point at a task.\n\nIt's closer to an employee with system access.\n\nThink about onboarding a new rep. You don't just check if their first few deals closed. You check what they're allowed to touch, what they've done with that access, and whether their track record holds up over time.\n\nAgents are heading toward needing the same thing.\n\nThe cost shows up at every step if you skip this.\n\nNo record of what the agent decided versus what a human approved.\n\nNo way to audit a bad outcome after the fact.\n\nNo clear line on what access it should keep once a workflow changes.\n\nThe fix isn't complicated, it's just new work.\n\nTreat agent identity like access control, not like a model version number.\n\nLog what it touches. Review what it's trusted to do without approval. Revisit that trust on a schedule, the same way you'd review employee permissions.\n\nMore autonomy for agents doesn't mean less oversight for you. It means a different kind of bookkeeping.\n\nI broke down what this looks like in practice in the carousel above.\n\nIf you're already running agents against your CRM or your inbox, how are you currently tracking what they're allowed to do versus what they're actually doing?",
+    "imagePrompt": null,
+    "imagePath": null,
+    "documentPath": "/home/runner/work/linkedin-agent/linkedin-agent/carousels/2026-12-03/carousel.pdf",
+    "videoPath": null,
+    "videoStyle": null,
+    "sources": [
+      {
+        "platform": "news",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQzJDMk5XYzM3SS1NdTRLMk1fZDdNVjlqTlNPdlBrZ0p6d1ZmS2J6S0FDM3I5RV9IRVVJM0x3N2NhV0gtSmNtMXkxTzBiZlRkS0NVdC1ybmEydFhUU3Vwd1Q5VDlvZXFJczEyOWdLNXp6WXp1SmlUZVdFckRYc3AzeEVnRWR3VXpSOXdSWUhWMHFBZmZDU1FWZjUwQ09DSmVEczEyRWtzY2wwb1ZYVktqXw?oc=5",
+        "velocity": 7.23
+      },
+      {
+        "platform": "news",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY0lnX2RQUE14TjNJS0UyeVpRR01DTXdvVk8wTlB3VjVXRWNPYnZtRV8zWEg1Yk5rT2ZRNHNJOFE0QnBPOWw1enpUSmZKQVR5MUJZVy1QZEhqOWx3NzV5NlpoVHBrX251dUFETHgzSEg0Zy1BWmhia1VPZWdwUm9DeXlzWXFMUlVTREZOUktn?oc=5",
+        "velocity": 9.87
+      }
+    ],
+    "status": "published"
   }
 ]
