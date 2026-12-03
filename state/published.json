@@ -2867,5 +2867,22 @@
       }
     ],
     "status": "published"
+  },
+  {
+    "date": "2026-12-03",
+    "publishedAt": "2026-12-03T08:37:54.267674+00:00",
+    "postUrn": "urn:li:share:7534174059853635584",
+    "lane": "post",
+    "topic": "automation without a source of truth",
+    "subtopic": null,
+    "hook": "Automation does not fix a process it just speeds up the mess",
+    "caption": "Most teams do not have an automation problem.\n\nThey have a visibility problem.\n\nI've watched companies wire up five tools and still have no idea where a lead actually is.\n\nThe real issue is this:\n\nA lead fills out a form.\n\nIt lands in an inbox.\n\nSomeone forwards it to sales.\n\nSales checks a CRM that was updated two days ago.\n\nSomeone else checks a spreadsheet to confirm.\n\nEvery one of those checks is a place where nobody is actually sure what is true.\n\nMore automation does not fix that.\n\nIt just moves the confusion faster.\n\nThe fix is usually smaller than people expect.\n\nOne system of record.\n\nEvery automation writes to it and reads from it.\n\nNo one has to ask where the truth lives.\n\nWhere does your team go when they are not sure what is actually true right now?",
+    "imagePrompt": null,
+    "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-03-quote-automation-without-a-source-of-truth.png",
+    "documentPath": null,
+    "videoPath": null,
+    "videoStyle": null,
+    "sources": [],
+    "status": "published"
   }
 ]
