@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-04",
+  "lane": "post",
+  "status": "published",
+  "topic": "tool sprawl versus real automation",
+  "caption": "More software is not the goal.\n\nFewer manual steps is.\n\n\nI've watched companies buy a new platform every time something feels slow.\n\nThe tool stack grows.\n\nThe manual work stays exactly the same.\n\n\nThe real issue is this:\n\nA new tool gets added.\n\nSomeone has to learn it.\n\nSomeone has to enter data into it.\n\nSomeone has to check it against the other four tools already in use.\n\nNobody connects them, because that part never made it onto anyone's task list.\n\n\nEvery new tool without a workflow around it is another place for someone to do things by hand.\n\n\nThe fix is not another subscription.\n\nIt's mapping what actually needs to move between the tools you already own, then building the connection once.\n\n\nHow many tools in your stack are actually talking to each other right now?",
+  "hook": "More tools rarely means less manual work",
+  "imageConcept": "More tools rarely means less manual work",
+  "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-04-quote-tool-sprawl-versus-real-automation.png",
+  "imageStatus": "quote card",
+  "gate": "passed",
+  "firstComment": "Curious how common this is outside my own client work: how many tools does your team use where someone still manually re-enters the same data into a second one?",
+  "sources": [],
+  "replies": [],
+  "whyNow": "quote lane",
+  "postUrn": "urn:li:share:7534642123426566145"
+}
