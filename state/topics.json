@@ -1,19 +1,5 @@
 [
   {
-    "topic": "closing workflow gaps",
-    "hook": "Most businesses don't need more tools, just fewer gaps",
-    "visual": "Most businesses don't need more tools, just fewer gaps",
-    "structure": "",
-    "at": "2026-11-20T15:53:29.169267+00:00"
-  },
-  {
-    "topic": "Governance Policies as a Precondition for Agent Autonomy",
-    "hook": "Two platform vendors shipped agent governance tooling in the same week.",
-    "visual": "A security checkpoint lane at an airport, but the conveyor belt carries folders labeled with simple action names instead of luggage, and a single turnstile gate stands before the open door marked 'EXECUTE'. Shot in clean editorial photography style, muted tones, shallow depth of field, no people visible, just the mechanism of the checkpoint itself.",
-    "structure": "New development → Why it matters → What to do",
-    "at": "2026-11-20T22:58:51.575650+00:00"
-  },
-  {
     "topic": "Semantic governance policies for AI agents",
     "hook": "Google shipped semantic governance policies for AI agents this week. Same day, Citi told customers not to connect third-party AI agents to their accounts.",
     "visual": "A single turnstile gate installed mid-hallway in an otherwise empty, clean office corridor, shot in flat editorial light. The turnstile is the only object in the frame, positioned between two open doorways, suggesting a checkpoint inserted into a path that used to be unobstructed.",
@@ -222,5 +208,12 @@
     "visual": "More tools rarely means less manual work",
     "structure": "",
     "at": "2026-12-04T15:37:49.450604+00:00"
+  },
+  {
+    "topic": "When AI agents work faster but trust evaporates",
+    "hook": "An agent running unsupervised is not the same as an agent running unmonitored.",
+    "visual": "A single ledger or logbook open on a desk next to a laptop mid-automation, one column stamped 'approved' in red ink, the rest blank. Overhead editorial light, no screens glowing, no abstract tech elements. The visual metaphor is the audit trail itself, not the AI.",
+    "structure": "Contrarian observation → Evidence → Lesson",
+    "at": "2026-12-04T23:40:23.786734+00:00"
   }
 ]
