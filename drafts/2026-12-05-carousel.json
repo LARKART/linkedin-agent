@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-05",
+  "lane": "carousel",
+  "status": "blocked",
+  "topic": "Vibe Coding Hits a Ceiling",
+  "subtopic": "AI-assisted development limits",
+  "whyNow": "Fresh commentary (within 8 hours) directly challenges the 'AI writes all your code' narrative at the same time coding agents like Mistral Vibe are launching for large codebases, creating a real tension worth discussing.",
+  "sources": [
+    {
+      "platform": "hackernews",
+      "url": "https://radicalinsider.org/p/vibe-coded-software-has-hit-its-limit",
+      "velocity": 5.52
+    },
+    {
+      "platform": "hackernews",
+      "url": "https://mistral.ai/products/vibe/",
+      "velocity": 79.79
+    }
+  ],
+  "replies": [],
+  "notes": [],
+  "documentPath": "/home/runner/work/linkedin-agent/linkedin-agent/carousels/2026-12-05/carousel.pdf",
+  "title": "Vibe Coding Hits a Ceiling",
+  "slideReview": {
+    "pass": true,
+    "problems": []
+  },
+  "caption": "Fast AI code is not the problem.\n\nThe missing map is.\n\nMistral just launched Vibe, a coding agent built for large codebases. The pitch is the same one every tool makes right now: describe what you want, watch it get built.\n\nBut the conversation forming around it this week isn't about speed. It's about what happens after the speed.\n\nTeams move fast for the first few features. Then changes start breaking things nobody touched. Nobody can explain why one module depends on another. The codebase works, but no one on the team can draw it on a whiteboard.\n\nThe real issue is this:\n\nA developer describes a feature.\n\nThe agent writes it, fast, across multiple files.\n\nIt works. It ships.\n\nA week later, someone asks for a small change.\n\nThe agent touches five files it doesn't fully understand the relationship between.\n\nSomething unrelated breaks.\n\nNobody knows why, because nobody held the structure in their head to begin with.\n\nThat's the cost. Not bad code. Lost understanding of how the pieces fit.\n\nSpeed without a mental model isn't leverage. It's debt with a delay on it.\n\nThe fix isn't slower coding. It's keeping the architecture in your head and letting the agent fill in the implementation under it.\n\nSwipe through for the breakdown of where that mental model usually breaks down first.\n\nWhat's slowing your team down right now, the code or the understanding of the system you're building?",
+  "hook": "Fast AI code is not the problem.",
+  "structure": "Contrarian observation -> Evidence -> Lesson",
+  "imageConcept": "A clean architectural blueprint on a desk, half-drawn by hand in pencil, with the other half replaced by a messy tangle of printed code sheets stapled on top, as if someone stopped drafting the plan halfway through and just started building. Overhead light, flat surface, no people, no screens.",
+  "gate": "FAILED"
+}
