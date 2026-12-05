@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-05",
+  "lane": "post",
+  "status": "published",
+  "topic": "process mapping before automation",
+  "caption": "Most automation projects fail before the first workflow runs.\n\nNot because the tools are weak.\n\nI've watched teams jump straight into building bots and triggers before anyone maps out what actually happens today.\n\nThe real issue is this:\n\nSomeone opens a request.\n\nSomeone guesses at the steps.\n\nSomeone builds an automation around that guess.\n\nThe automation runs the guess perfectly, every time.\n\nNobody checks if the guess was right in the first place.\n\nEvery automated guess is a mistake that now happens faster and more often.\n\nThe fix is boring.\n\nWrite down the actual steps first, the ones people really follow, not the ones in the training doc.\n\nThen automate that.\n\nWhat does your team actually do before a lead gets a reply, step by step?",
+  "hook": "Automation does not fix a workflow nobody understands yet",
+  "imageConcept": "Automation does not fix a workflow nobody understands yet",
+  "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-05-quote-process-mapping-before-automation.png",
+  "imageStatus": "quote card",
+  "gate": "passed",
+  "firstComment": "The part I'd add: the mapping step is usually where the real value shows up, not the automation itself. What's one step in your process you've never actually written down?",
+  "sources": [],
+  "replies": [],
+  "whyNow": "quote lane",
+  "postUrn": "urn:li:share:7535011063919108096"
+}

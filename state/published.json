@@ -2985,5 +2985,22 @@
       }
     ],
     "status": "published"
+  },
+  {
+    "date": "2026-12-05",
+    "publishedAt": "2026-12-05T16:03:52.038344+00:00",
+    "postUrn": "urn:li:share:7535011063919108096",
+    "lane": "post",
+    "topic": "process mapping before automation",
+    "subtopic": null,
+    "hook": "Automation does not fix a workflow nobody understands yet",
+    "caption": "Most automation projects fail before the first workflow runs.\n\nNot because the tools are weak.\n\nI've watched teams jump straight into building bots and triggers before anyone maps out what actually happens today.\n\nThe real issue is this:\n\nSomeone opens a request.\n\nSomeone guesses at the steps.\n\nSomeone builds an automation around that guess.\n\nThe automation runs the guess perfectly, every time.\n\nNobody checks if the guess was right in the first place.\n\nEvery automated guess is a mistake that now happens faster and more often.\n\nThe fix is boring.\n\nWrite down the actual steps first, the ones people really follow, not the ones in the training doc.\n\nThen automate that.\n\nWhat does your team actually do before a lead gets a reply, step by step?",
+    "imagePrompt": null,
+    "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-05-quote-process-mapping-before-automation.png",
+    "documentPath": null,
+    "videoPath": null,
+    "videoStyle": null,
+    "sources": [],
+    "status": "published"
   }
 ]
