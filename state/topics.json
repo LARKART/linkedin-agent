@@ -1,12 +1,5 @@
 [
   {
-    "topic": "Semantic governance policies for AI agents",
-    "hook": "Google shipped semantic governance policies for AI agents this week. Same day, Citi told customers not to connect third-party AI agents to their accounts.",
-    "visual": "A single turnstile gate installed mid-hallway in an otherwise empty, clean office corridor, shot in flat editorial light. The turnstile is the only object in the frame, positioned between two open doorways, suggesting a checkpoint inserted into a path that used to be unobstructed.",
-    "structure": "Data/Signal → Interpretation → Business implication",
-    "at": "2026-11-21T01:00:38.479091+00:00"
-  },
-  {
     "topic": "Automation ownership and maintenance",
     "hook": "Automation without ownership just moves the chaos faster",
     "visual": "Automation without ownership just moves the chaos faster",
@@ -215,5 +208,12 @@
     "visual": "A single ledger or logbook open on a desk next to a laptop mid-automation, one column stamped 'approved' in red ink, the rest blank. Overhead editorial light, no screens glowing, no abstract tech elements. The visual metaphor is the audit trail itself, not the AI.",
     "structure": "Contrarian observation → Evidence → Lesson",
     "at": "2026-12-04T23:40:23.786734+00:00"
+  },
+  {
+    "topic": "AI coding agents writing software with no human in the loop",
+    "hook": "Someone had an AI agent write a full 3D game in assembly code for a computer from the 1980s.",
+    "visual": "A single CRT monitor on a plain desk displaying a wireframe 3D game scene, next to a stack of yellowed 1980s hardware manuals still shrink-wrapped, shot in flat editorial lighting with no other objects in frame",
+    "structure": "New development → Why it matters → What to do",
+    "at": "2026-12-05T02:10:06.172541+00:00"
   }
 ]

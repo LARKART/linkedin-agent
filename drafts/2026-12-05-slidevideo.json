@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-05",
+  "lane": "slidevideo",
+  "status": "published",
+  "topic": "AI coding agents writing software with no human in the loop",
+  "subtopic": "LLM-authored low-level code for obscure targets",
+  "whyNow": "Fresh (under 7 hours old) with strong velocity (31.45) and real discussion (34 comments) on a niche but telling example of agentic coding capability.",
+  "sources": [
+    {
+      "platform": "hackernews",
+      "url": "https://github.com/needlestack/lest-c64",
+      "velocity": 31.45
+    }
+  ],
+  "replies": [],
+  "notes": [],
+  "caption": "Someone had an AI agent write a full 3D game in assembly code for a computer from the 1980s.\n\nNot pseudocode. Not a tutorial example. Working assembly for hardware most developers have never touched.\n\nThe usual argument against AI writing code is that someone still needs to check it. You need to know the language to catch the mistakes.\n\nThis breaks that assumption a bit.\n\nNobody on that build needed to read assembly fluently to get a working result. The checking happened differently: run it, see if it works, iterate.\n\nThat's closer to how I think about agent systems in general.\n\nThe value isn't that the agent is unsupervised. It's that the point of supervision moves.\n\nInstead of reviewing every line of output, you're reviewing outcomes:\ndid the workflow run,\ndid the data land where it should,\ndid the automation fail silently or loudly.\n\nThat shift is the actual engineering problem in agentic systems right now. Not whether the model can write obscure code. Whether you've built the right checkpoints around it so a wrong output gets caught before it costs you something.\n\nWhere do you currently check your automations, at the input, the output, or only when something breaks?",
+  "hook": "Someone had an AI agent write a full 3D game in assembly code for a computer from the 1980s.",
+  "structure": "New development → Why it matters → What to do",
+  "imageConcept": "A single CRT monitor on a plain desk displaying a wireframe 3D game scene, next to a stack of yellowed 1980s hardware manuals still shrink-wrapped, shot in flat editorial lighting with no other objects in frame",
+  "gate": "passed",
+  "videoPath": "/home/runner/work/linkedin-agent/linkedin-agent/videos/2026-12-05/ai-coding-agents-writing-software-with-n-slidevideo.mp4",
+  "videoStatus": "generated (slide video, narrated)",
+  "videoStyle": "slides",
+  "postUrn": "urn:li:ugcPost:7534801239465922560"
+}
