@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-06",
+  "lane": "carousel",
+  "status": "published",
+  "topic": "Agent Memory Needs Scale, Not Cleverness",
+  "subtopic": "Agent architecture and memory design",
+  "whyNow": "High-velocity HN discussion (536 points, 169 comments in under a day) shows builders are actively rethinking how they design memory for production agents, a core technical decision many teams are facing right now.",
+  "sources": [
+    {
+      "platform": "hackernews",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "velocity": 45.39
+    }
+  ],
+  "replies": [],
+  "notes": [],
+  "documentPath": "/home/runner/work/linkedin-agent/linkedin-agent/carousels/2026-12-06/carousel.pdf",
+  "title": "Agent Memory Needs Scale, Not Cleverness",
+  "slideReview": {
+    "pass": true,
+    "problems": []
+  },
+  "caption": "Your agent's memory system is probably overbuilt.\n\nThe fix is not more architecture. It's more scale.\n\nA discussion with over 500 points on Hacker News this week made the case plainly: agent memory improves more from storing everything and retrieving well than from hand-engineered rules about what to keep.\n\nThis tracks with a pattern AI research has seen before. Simple methods that scale tend to beat clever methods that don't.\n\nApplied to agents, it looks like this:\n\nTeams build a tagging system to decide what's \"important enough\" to remember.\n\nThey write rules for summarizing old context.\n\nThey hand-craft decay logic so the agent forgets the right things.\n\nEach rule works for the cases it was written for.\n\nThen usage shifts, and the rules miss the new pattern nobody coded for.\n\nThe alternative getting attention right now is blunter: store more raw data, and put the real engineering effort into retrieval instead of curation.\n\nLess deciding what deserves to be remembered. More effort making sure the right memory surfaces at the right moment.\n\nThat's not an argument to skip engineering. Retrieval at scale still needs real work, indexing, ranking, relevance scoring.\n\nIt's an argument about where that work should go.\n\nI broke this down slide by slide, including what the scale-first version of memory actually looks like in practice.\n\nIf you're building an agent right now: are you spending more engineering time on deciding what to keep, or on retrieving it well once it's stored?",
+  "hook": "Your agent's memory system is probably overbuilt.",
+  "structure": "Contrarian observation → Evidence → Lesson",
+  "imageConcept": "A single oversized filing cabinet drawer left wide open, completely full of identical unlabeled folders, with one folder pulled halfway out and glowing faintly under a desk lamp, the rest of the room dark. No people, no screens, no tech iconography. The image is about volume and retrieval, not intelligence.",
+  "gate": "passed",
+  "postUrn": "urn:li:ugcPost:7535479858865438720"
+}

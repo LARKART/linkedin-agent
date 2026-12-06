@@ -1,12 +1,5 @@
 [
   {
-    "topic": "Airlines Blocking Third-Party AI Agents From Booking Travel",
-    "hook": "An airline just blocked third-party AI agents from booking or managing flights on a customer's behalf.",
-    "visual": "A simple airport departure gate sign where the flight status reads 'ACCESS DENIED' instead of a destination, shot in realistic editorial photography style, muted terminal lighting, no people in frame, clean and minimal",
-    "structure": "New development → Why it matters → What to do",
-    "at": "2026-11-22T22:19:33.277149+00:00"
-  },
-  {
     "topic": "Automation copies broken processes",
     "hook": "Automation copies your current process, good or bad",
     "visual": "Automation copies your current process, good or bad",
@@ -208,5 +201,12 @@
     "visual": "Automation does not fix a process, it exposes it",
     "structure": "",
     "at": "2026-12-06T16:05:54.523719+00:00"
+  },
+  {
+    "topic": "Agent Memory Needs Scale, Not Cleverness",
+    "hook": "Your agent's memory system is probably overbuilt.",
+    "visual": "A single oversized filing cabinet drawer left wide open, completely full of identical unlabeled folders, with one folder pulled halfway out and glowing faintly under a desk lamp, the rest of the room dark. No people, no screens, no tech iconography. The image is about volume and retrieval, not intelligence.",
+    "structure": "Contrarian observation → Evidence → Lesson",
+    "at": "2026-12-06T23:06:41.573462+00:00"
   }
 ]
