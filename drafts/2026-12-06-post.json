@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-06",
+  "lane": "post",
+  "status": "published",
+  "topic": "Automation exposes broken processes",
+  "caption": "Most automation projects fail before the first workflow runs.\n\nNot because of the tools.\n\nBecause of what the team assumed about their own process.\n\nI've watched companies map out a workflow for the first time only once they tried to automate it.\n\nThe real issue is this:\n\nSomeone tells you how the process works.\n\nYou build the automation around that description.\n\nIt breaks in week one.\n\nTurns out three people do the task three different ways.\n\nNobody wrote any of it down.\n\nEvery version becomes an edge case the automation was never designed for.\n\nThe fix isn't better automation.\n\nIt's mapping the actual process first, including the messy parts nobody mentions.\n\nAutomate what's real, not what's assumed.\n\nWhat part of your process would three people on your team describe differently?",
+  "hook": "Automation does not fix a process, it exposes it",
+  "imageConcept": "Automation does not fix a process, it exposes it",
+  "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-06-quote-automation-exposes-broken-processes.png",
+  "imageStatus": "quote card",
+  "gate": "passed",
+  "firstComment": "The mapping step is the part everyone wants to skip because it feels slow. What's taken you longer to figure out, the automation or the actual process behind it?",
+  "sources": [],
+  "replies": [],
+  "whyNow": "quote lane",
+  "postUrn": "urn:li:share:7535373966698426368"
+}
