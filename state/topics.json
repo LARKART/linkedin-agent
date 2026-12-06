@@ -1,19 +1,5 @@
 [
   {
-    "topic": "MCP and AI Tool Supply Chain Leaking Secrets",
-    "hook": "An AI agent is only as careful as the weakest connector it talks to.",
-    "visual": "A single key on a ring with a dozen mismatched, cheaply cut copies next to it, shot on a plain wood desk under hard directional light. The original key is sharp and well machined. The copies are rougher, slightly different metals, some bent. Overhead editorial photo, shallow depth of field, nothing else in frame.",
-    "structure": "Observation → Explanation → Implication",
-    "at": "2026-11-21T22:03:46.852240+00:00"
-  },
-  {
-    "topic": "AI Research Capability Creep Into Hard Sciences",
-    "hook": "Claude just contributed to progress on a Riemann hypothesis proof and a black hole physics problem.",
-    "visual": "A chalkboard covered in a half-finished proof, with one equation circled in red pen and a question mark next to it, photographed in natural light like a real university office, nothing digital or glowing in the frame.",
-    "structure": "New development → Why it matters → What to do",
-    "at": "2026-11-22T00:11:15.282574+00:00"
-  },
-  {
     "topic": "Data quality in automation",
     "hook": "Most automations fail at the data, not the logic",
     "visual": "Most automations fail at the data, not the logic",
@@ -215,5 +201,12 @@
     "visual": "Automation does not fix a workflow nobody understands yet",
     "structure": "",
     "at": "2026-12-05T16:03:52.044098+00:00"
+  },
+  {
+    "topic": "Agent memory design patterns",
+    "hook": "Your agent doesn't have a memory problem.",
+    "visual": "A single overstuffed filing cabinet drawer, papers jammed in with sticky-note labels taped over older labels taped over even older labels, shot in flat editorial light against a plain wall, nothing futuristic, just the visual mess of patched-together rules.",
+    "structure": "Contrarian observation → Evidence → Lesson",
+    "at": "2026-12-06T01:34:11.439560+00:00"
   }
 ]

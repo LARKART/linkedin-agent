@@ -3002,5 +3002,28 @@
     "videoStyle": null,
     "sources": [],
     "status": "published"
+  },
+  {
+    "date": "2026-12-06",
+    "publishedAt": "2026-12-06T01:34:11.434768+00:00",
+    "postUrn": "urn:li:ugcPost:7535154591219482624",
+    "lane": "video",
+    "topic": "Agent memory design patterns",
+    "subtopic": "Why bolting on memory features fails without a scaling-first approach",
+    "hook": "Your agent doesn't have a memory problem.",
+    "caption": "Your agent doesn't have a memory problem.\n\nIt has a hand-tuned rules problem.\n\nThere's a discussion going around right now about agent memory that's worth sitting with.\n\nThe argument: most memory systems today are summarization rules and retrieval tricks someone wrote by hand. Keep the last N messages. Summarize when context fills up. Pull the top 5 similar chunks.\n\nThat works in a demo.\n\nThe real issue is this:\n\nSomeone picks a summarization threshold that feels right.\n\nUsage grows, conversations get longer, and that threshold starts cutting off context mid-thought.\n\nSomeone patches it with a new rule.\n\nA different edge case shows up a month later.\n\nAnother patch gets bolted on.\n\nEach fix costs time, and each one makes the system harder to reason about than the last.\n\nThis is the same argument AI research has made for twenty years. Hand-crafted heuristics lose to approaches that scale with more data and compute. Chess engines, speech recognition, vision, all the same story.\n\nAgent memory is heading the same direction. Less rule-writing, more systems that learn what to keep and what to drop.\n\nFor anyone building agents for actual business use, the question isn't which summarization rule to pick.\n\nIt's whether your memory approach still works when usage doubles and nobody remembers why the original rule was written.\n\nWhat's your agent's memory setup actually built on, rules someone wrote once, or something that adapts as it goes?",
+    "imagePrompt": null,
+    "imagePath": null,
+    "documentPath": null,
+    "videoPath": "/home/runner/work/linkedin-agent/linkedin-agent/videos/2026-12-06/agent-memory-design-patterns/agent-memory-design-patterns.mp4",
+    "videoStyle": "animated",
+    "sources": [
+      {
+        "platform": "hackernews",
+        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+        "velocity": 77.97
+      }
+    ],
+    "status": "published"
   }
 ]
