@@ -1,12 +1,5 @@
 [
   {
-    "topic": "Automation copies broken processes",
-    "hook": "Automation copies your current process, good or bad",
-    "visual": "Automation copies your current process, good or bad",
-    "structure": "",
-    "at": "2026-11-23T18:56:08.434673+00:00"
-  },
-  {
     "topic": "Claude Ship Automates PR Review and Fixes",
     "hook": "Anthropic just automated the one checkpoint teams never automated.",
     "visual": "A close-up editorial shot of a printed document covered in red pen edits and checkmarks, but the pen is resting untouched beside it, suggesting the marks were made by something other than a person.",
@@ -208,5 +201,12 @@
     "visual": "A single oversized filing cabinet drawer left wide open, completely full of identical unlabeled folders, with one folder pulled halfway out and glowing faintly under a desk lamp, the rest of the room dark. No people, no screens, no tech iconography. The image is about volume and retrieval, not intelligence.",
     "structure": "Contrarian observation → Evidence → Lesson",
     "at": "2026-12-06T23:06:41.573462+00:00"
+  },
+  {
+    "topic": "Understanding process before automating it",
+    "hook": "Automation does not fix a process that nobody understands yet",
+    "visual": "Automation does not fix a process that nobody understands yet",
+    "structure": "",
+    "at": "2026-12-07T20:27:21.822833+00:00"
   }
 ]

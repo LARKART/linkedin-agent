@@ -3065,5 +3065,22 @@
       }
     ],
     "status": "published"
+  },
+  {
+    "date": "2026-12-07",
+    "publishedAt": "2026-12-07T20:27:21.817852+00:00",
+    "postUrn": "urn:li:share:7535802149142843392",
+    "lane": "post",
+    "topic": "Understanding process before automating it",
+    "subtopic": null,
+    "hook": "Automation does not fix a process that nobody understands yet",
+    "caption": "Your workflow is not broken.\n\nYour map of it is.\n\nI've watched teams automate a process nobody could fully explain step by step.\n\nThe automation runs fine.\n\nThe outcomes still look wrong.\n\nThe real issue is this:\n\nSomeone asks for a workflow to be automated.\n\nThe team describes it from memory.\n\nNobody checks what actually happens in practice.\n\nThe automation gets built on the description, not the reality.\n\nEvery gap between the two becomes a silent error later.\n\nThe fix is simple but slower than people want.\n\nWatch the process before you automate it.\n\nWrite down what people actually do, not what they say they do.\n\nWhat part of your process have you never actually watched someone do start to finish?",
+    "imagePrompt": null,
+    "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-07-quote-understanding-process-before-automating-.png",
+    "documentPath": null,
+    "videoPath": null,
+    "videoStyle": null,
+    "sources": [],
+    "status": "published"
   }
 ]
