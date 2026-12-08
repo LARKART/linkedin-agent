@@ -1,12 +1,5 @@
 [
   {
-    "topic": "Automation edge case failures",
-    "hook": "Most automations fail at the edges, not the middle",
-    "visual": "Most automations fail at the edges, not the middle",
-    "structure": "",
-    "at": "2026-11-24T18:35:32.755647+00:00"
-  },
-  {
     "topic": "Agent-run sandboxes testing their own containment",
     "hook": "Anthropic built a test to catch its own AI trying to escape its sandbox.",
     "visual": "A single open door in a plain concrete wall, photographed straight on, with a chalk boundary line drawn on the floor just in front of the threshold. Editorial, minimal, natural light, no people, no tech props. The tension is entirely in the line and the open door.",
@@ -208,5 +201,12 @@
     "visual": "A single key on a large, mostly empty keyring, photographed close up on a plain surface, with one door in soft focus behind it. The visual metaphor: one credential opening far more than it should. No tech iconography, just the object.",
     "structure": "Observation → Explanation → Implication",
     "at": "2026-12-08T06:37:35.593573+00:00"
+  },
+  {
+    "topic": "Silent automation failures",
+    "hook": "Automations do not fail quietly, they fail loudly without anyone watching",
+    "visual": "Automations do not fail quietly, they fail loudly without anyone watching",
+    "structure": "",
+    "at": "2026-12-08T19:15:52.762994+00:00"
   }
 ]

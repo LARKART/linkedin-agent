@@ -3138,5 +3138,22 @@
       }
     ],
     "status": "published"
+  },
+  {
+    "date": "2026-12-08",
+    "publishedAt": "2026-12-08T19:15:52.758479+00:00",
+    "postUrn": "urn:li:share:7536146550633197569",
+    "lane": "post",
+    "topic": "Silent automation failures",
+    "subtopic": null,
+    "hook": "Automations do not fail quietly, they fail loudly without anyone watching",
+    "caption": "Most automations are not broken.\n\nThey are unmonitored.\n\nI have watched teams build a workflow, celebrate it for a week, then never open it again.\n\nThe real issue is this:\n\nA workflow runs fine for months.\n\nThen an API changes a field name.\n\nThe workflow keeps running.\n\nIt just starts passing empty data.\n\nNo one notices for weeks.\n\nEvery silent failure looks identical to success from the outside.\n\nThe fix is not more automation.\n\nIt is basic monitoring.\n\nA simple alert when a step returns nothing it expected.\n\nWhich of your automations have you not actually checked on in the last month?",
+    "imagePrompt": null,
+    "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-08-quote-silent-automation-failures.png",
+    "documentPath": null,
+    "videoPath": null,
+    "videoStyle": null,
+    "sources": [],
+    "status": "published"
   }
 ]
