@@ -3082,5 +3082,33 @@
     "videoStyle": null,
     "sources": [],
     "status": "published"
+  },
+  {
+    "date": "2026-12-08",
+    "publishedAt": "2026-12-08T05:33:51.404047+00:00",
+    "postUrn": "urn:li:ugcPost:7535939681524445184",
+    "lane": "carousel",
+    "topic": "Portable context standard for AI agents",
+    "subtopic": "Interoperability consortium (OpenAI, Microsoft, Nvidia, Notion)",
+    "hook": "Four AI platforms just agreed on something that usually never happens.",
+    "caption": "Four AI platforms just agreed on something that usually never happens.\n\nOpenAI, Microsoft, Nvidia, and Notion are forming a consortium to standardize how agent context and memory move between tools.\n\nRight now, if an agent builds up context inside one platform, that context mostly stays there. Switch tools and you start over.\n\nThat's not a technical detail. That's the real cost of building on agents today.\n\nI've watched teams run into this already, just not labeled this way:\n\nAn agent learns a client's preferences inside one tool.\n\nSix weeks later the team adopts a different platform for a new use case.\n\nNone of that context transfers. Someone re-explains the business from scratch.\n\nThe model was rarely the hard part. Moving what the agent knows was.\n\nA shared context standard changes the calculation. Agents stop being single-vendor bets. The memory becomes portable, so the tool becomes replaceable.\n\nI broke down what \"portable context\" actually means and why lock-in has been the quiet cost of agent adoption, slides are up.\n\nIf you're running any agent setup right now, worth checking: where does its context actually live, and what happens to it if you swap tools next quarter?",
+    "imagePrompt": null,
+    "imagePath": null,
+    "documentPath": "/home/runner/work/linkedin-agent/linkedin-agent/carousels/2026-12-08/carousel.pdf",
+    "videoPath": null,
+    "videoStyle": null,
+    "sources": [
+      {
+        "platform": "news",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ3lieUQ0Nmx1bVo4dzQ3bDhBUU5QTTdFQ3JKSW9RZ3FFcjViQ244VGpWMFRadHBNLTdvMU5LZGliWUo3d0I3Zy1CZDZMRTVFZDVpY05sT0dFTzlObk1kVlNyRm11cXdwbXV2VV85R3diTTFZbURkYTI2Y0VXNWRJd01qWG1YNUlmNTd6SGtmV3NFa1JZUlFtcEszNGtsSlFVYkhrbUNXWjNPX1hReEFsRVZmQ2dQMUw3cHFqQmw2d1JHUUpQ?oc=5",
+        "velocity": 20.0
+      },
+      {
+        "platform": "news",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdWp5djk5MFQwREJlaHBTUkJnZnlmRXRnZXdBSk00SHY0RExsTnA3SFNPSDBnS3U1NWhqWFJGOTZ0Y2czX0ExelcwTnBna2JvenhGbVVHWVprVU01eERqeHdpUU9ucXJsRXlYamNBNVRzczZjd1MxanlNSXc2YnJJODlLOXdpZURYdjNiWWJ6WHBYOUlmc2lNY0VUZlEzTUNCZ3hKZ25ZUkdadXdBc3NtbXpn?oc=5",
+        "velocity": 2.68
+      }
+    ],
+    "status": "published"
   }
 ]

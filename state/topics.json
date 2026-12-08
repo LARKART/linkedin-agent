@@ -1,19 +1,5 @@
 [
   {
-    "topic": "Claude Ship Automates PR Review and Fixes",
-    "hook": "Anthropic just automated the one checkpoint teams never automated.",
-    "visual": "A close-up editorial shot of a printed document covered in red pen edits and checkmarks, but the pen is resting untouched beside it, suggesting the marks were made by something other than a person.",
-    "structure": "New development → Why it matters → What to do",
-    "at": "2026-11-24T03:10:45.405077+00:00"
-  },
-  {
-    "topic": "Claude Ship automates the last mile of software delivery",
-    "hook": "Writing code was never the slow part for most teams.",
-    "visual": "A single shipping pallet sitting on a loading dock conveyor belt, mid-transit between a warehouse marked 'CODE' and a truck marked 'PRODUCTION', shot in flat editorial light, nothing futuristic, just the ordinary logistics of moving something from one stage to the next.",
-    "structure": "New development → Why it matters → What to do",
-    "at": "2026-11-24T04:30:30.642368+00:00"
-  },
-  {
     "topic": "Automation edge case failures",
     "hook": "Most automations fail at the edges, not the middle",
     "visual": "Most automations fail at the edges, not the middle",
@@ -208,5 +194,12 @@
     "visual": "Automation does not fix a process that nobody understands yet",
     "structure": "",
     "at": "2026-12-07T20:27:21.822833+00:00"
+  },
+  {
+    "topic": "Portable context standard for AI agents",
+    "hook": "Four AI platforms just agreed on something that usually never happens.",
+    "visual": "A single house key sitting on a table next to four different colored keychains, each tagged with a different lock, shot in clean editorial product photography style with strong natural light and shallow depth of field. No text, no screens, no abstract tech imagery.",
+    "structure": "New development → Why it matters → What to do",
+    "at": "2026-12-08T05:33:51.408913+00:00"
   }
 ]
