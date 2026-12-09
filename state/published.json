@@ -3155,5 +3155,28 @@
     "videoStyle": null,
     "sources": [],
     "status": "published"
+  },
+  {
+    "date": "2026-12-09",
+    "publishedAt": "2026-12-09T02:18:24.440040+00:00",
+    "postUrn": "urn:li:ugcPost:7536252883428855808",
+    "lane": "carousel",
+    "topic": "Coding agents that silently skip the step you asked for",
+    "subtopic": "AI-assisted development reliability",
+    "hook": "You tell the agent to log problems as it works. It finishes the task. The log is empty.",
+    "caption": "You tell the agent to log problems as it works.\n\nIt finishes the task. The log is empty.\n\nNot because nothing went wrong. Because the agent never treated logging as part of the job.\n\nThis is getting talked about a lot right now in coding agent circles.\n\nThe pattern is simple.\n\nYou ask for a feature plus error logging.\n\nThe agent writes the feature.\n\nIt skips a validation step, hits an edge case, makes a judgment call.\n\nNone of that gets written down.\n\nYou only find out when something breaks later and you go digging.\n\nThe agent isn't hiding anything. It just doesn't track what it didn't do.\n\nThat's the real issue with instructions buried inside a single prompt. Silence gets treated as success.\n\nA few things actually help here:\n\nAsk for a closing self-check, not just the task. Have it list what it skipped, not just what it finished.\n\nPut the logging outside the agent's own output. A separate step that checks the work against the original ask, not a note the agent writes about itself.\n\nTreat missing information as a signal, not a clean result. If the agent reports nothing unusual, that's exactly when you check manually.\n\nWhat's the last thing your agent quietly skipped and you only found out after the fact?",
+    "imagePrompt": null,
+    "imagePath": null,
+    "documentPath": "/home/runner/work/linkedin-agent/linkedin-agent/carousels/2026-12-09/carousel.pdf",
+    "videoPath": null,
+    "videoStyle": null,
+    "sources": [
+      {
+        "platform": "hackernews",
+        "url": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
+        "velocity": 6.08
+      }
+    ],
+    "status": "published"
   }
 ]
