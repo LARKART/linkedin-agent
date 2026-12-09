@@ -1,12 +1,5 @@
 [
   {
-    "topic": "automation failure points at handoffs",
-    "hook": "Most automations fail at the handoff nobody designed for",
-    "visual": "Most automations fail at the handoff nobody designed for",
-    "structure": "",
-    "at": "2026-11-25T17:45:48.040959+00:00"
-  },
-  {
     "topic": "Claude Skills now exposed over MCP",
     "hook": "Every agent project I look at has the same folder somewhere. Prompt_v2_final. Tool_configs_copy.",
     "visual": "A single labeled shipping crate sitting on a loading dock, open, with identical smaller boxes being carried off toward different trucks, each truck representing a different project. Clean editorial photo style, muted industrial palette, no screens or tech iconography, the metaphor is reuse and distribution, not AI.",
@@ -208,5 +201,12 @@
     "visual": "A single mechanic's workbench shot from above: one high-end torque wrench sitting untouched in its case, next to a worn, cheap ratchet actually gripping a bolt mid-turn. Clean, flat lighting, no people, no screens. The contrast between the untouched premium tool and the tool actually doing the work is the whole image.",
     "structure": "Contrarian observation → Evidence → Lesson",
     "at": "2026-12-09T04:39:29.139112+00:00"
+  },
+  {
+    "topic": "process clarity before automation",
+    "hook": "Automation does not fix a process nobody understands",
+    "visual": "Automation does not fix a process nobody understands",
+    "structure": "",
+    "at": "2026-12-09T21:58:48.296530+00:00"
   }
 ]

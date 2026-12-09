@@ -3201,5 +3201,22 @@
       }
     ],
     "status": "published"
+  },
+  {
+    "date": "2026-12-09",
+    "publishedAt": "2026-12-09T21:58:48.291620+00:00",
+    "postUrn": "urn:li:share:7536549940173586433",
+    "lane": "post",
+    "topic": "process clarity before automation",
+    "subtopic": null,
+    "hook": "Automation does not fix a process nobody understands",
+    "caption": "Nobody plans to have five tools doing the same job.\n\nIt just happens one integration at a time.\n\nI've watched businesses add a new app every time something breaks, instead of asking why it broke.\n\nThe real issue is this:\n\nA task gets slow.\n\nSomeone buys a tool to speed it up.\n\nThe old tool stays because nobody wants to migrate the data.\n\nNow two systems hold half the truth each.\n\nEvery new tool without a plan adds a place where information can disagree with itself.\n\nThe fix isn't fewer tools or more automation.\n\nIt's writing down how the process actually works before you touch any software.\n\nMap it first. Automate second.\n\nWhat process in your business has grown tools faster than it's grown clarity?",
+    "imagePrompt": null,
+    "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-09-quote-process-clarity-before-automation.png",
+    "documentPath": null,
+    "videoPath": null,
+    "videoStyle": null,
+    "sources": [],
+    "status": "published"
   }
 ]
