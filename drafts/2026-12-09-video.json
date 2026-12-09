@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-09",
+  "lane": "video",
+  "status": "published",
+  "topic": "Reserving frontier capability for judgment, routing commodity tasks to cheaper agents",
+  "subtopic": "Copilot Fusion claims top coding-agent performance at a third of the cost",
+  "whyNow": "Published in the last 24 hours with strong HN velocity, directly tied to the ongoing shift toward cost-aware agent routing in production systems",
+  "sources": [
+    {
+      "platform": "hackernews",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "velocity": 46.19
+    }
+  ],
+  "replies": [],
+  "notes": [],
+  "caption": "Your AI agent does not need the smartest model.\n\nIt needs the right model for the step it is on.\n\nThere is a pattern showing up across coding agents right now. New entrants are competing less on raw benchmark scores and more on cost per task, routing easy work to cheaper models and saving the expensive reasoning for the hard parts.\n\nThat is the actual engineering decision most teams skip.\n\nThe real issue is this:\n\nA task comes in.\n\nIt gets sent to the frontier model by default, because that is the one everyone trusts.\n\nThe model reads a file, renames a variable, writes a boilerplate test.\n\nNone of that needed frontier reasoning.\n\nIt just needed a model that follows instructions.\n\nThat happens on every task, all day, across every agent running in production.\n\nThe cost adds up and the latency adds up, for work that a smaller model handles just as well.\n\nThe fix is routing, not a smarter model.\n\nCheap model for retrieval, formatting, repetitive edits.\n\nFrontier model reserved for ambiguity, architecture decisions, anything where a wrong answer is expensive.\n\nWhere in your current workflow is a frontier-level model doing a task that does not require judgment at all?",
+  "hook": "Your AI agent does not need the smartest model.",
+  "structure": "Contrarian observation → Evidence → Lesson",
+  "imageConcept": "A single mechanic's workbench shot from above: one high-end torque wrench sitting untouched in its case, next to a worn, cheap ratchet actually gripping a bolt mid-turn. Clean, flat lighting, no people, no screens. The contrast between the untouched premium tool and the tool actually doing the work is the whole image.",
+  "gate": "passed",
+  "videoPath": "/home/runner/work/linkedin-agent/linkedin-agent/videos/2026-12-09/reserving-frontier-capability-for-judgme/reserving-frontier-capability-for-judgme-narrated.mp4",
+  "videoStatus": "generated (narrated motion)",
+  "videoStyle": "narrated",
+  "postUrn": "urn:li:ugcPost:7536288385846431745"
+}

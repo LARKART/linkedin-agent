@@ -1,12 +1,5 @@
 [
   {
-    "topic": "AI agents acting on behalf of their vendor, not the user",
-    "hook": "Banks are warning customers that they bear liability when an AI agent makes a mistake on their behalf.",
-    "visual": "A single pen resting on an unsigned contract next to a smartphone showing an AI assistant interface, shot editorial-style with shallow depth of field, suggesting a vendor agreement nobody read before clicking accept.",
-    "structure": "Problem -> Unexpected insight -> Practical takeaway",
-    "at": "2026-11-25T03:27:14.949506+00:00"
-  },
-  {
     "topic": "automation failure points at handoffs",
     "hook": "Most automations fail at the handoff nobody designed for",
     "visual": "Most automations fail at the handoff nobody designed for",
@@ -208,5 +201,12 @@
     "visual": "A single sheet of paper with a to-do list, most boxes checked, one box left unchecked but the pen is capped and set aside, shot in flat editorial lighting on a plain desk, nothing else in frame",
     "structure": "Observation → Explanation → Implication",
     "at": "2026-12-09T02:18:24.444982+00:00"
+  },
+  {
+    "topic": "Reserving frontier capability for judgment, routing commodity tasks to cheaper agents",
+    "hook": "Your AI agent does not need the smartest model.",
+    "visual": "A single mechanic's workbench shot from above: one high-end torque wrench sitting untouched in its case, next to a worn, cheap ratchet actually gripping a bolt mid-turn. Clean, flat lighting, no people, no screens. The contrast between the untouched premium tool and the tool actually doing the work is the whole image.",
+    "structure": "Contrarian observation → Evidence → Lesson",
+    "at": "2026-12-09T04:39:29.139112+00:00"
   }
 ]
