@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-10",
+  "lane": "carousel",
+  "status": "published",
+  "topic": "AI agents lack basic tracking and accountability",
+  "subtopic": "Agent governance and oversight gaps",
+  "whyNow": "A fresh report lands on the heels of ongoing debate about agent accountability, pairing a concrete stat (7%) with the still-unresolved question of who answers for agent mistakes.",
+  "sources": [
+    {
+      "platform": "news",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jamNhZ3ozOTRWUDh5MHBQLUNsYVMyQ3pmdUFsQ2tOalBtU09lYUZIN2xTNXVhQXRIajlmWW5pcUtFbEZjemhqb08yUU4ycXctWENsdDdMRDZYMzVTODJwYnpLcWJ4ZDdnQUp5ZnJWQ19rcjdka1djTA?oc=5",
+      "velocity": 9.61
+    }
+  ],
+  "replies": [],
+  "notes": [],
+  "documentPath": "/home/runner/work/linkedin-agent/linkedin-agent/carousels/2026-12-10/carousel.pdf",
+  "title": "Your AI Agents Have No Paper Trail",
+  "slideReview": {
+    "pass": true,
+    "problems": []
+  },
+  "caption": "Most AI agents can act. Very few can be accounted for.\n\nHelp Net Security recently reported that only 7% of companies running AI agents have real tracking in place, meaning a clear record of what the agent did and why.\n\nThat number matches what I see when I look at how most agent setups get built. People wire up the tools and the prompts, then skip the part where you'd actually monitor the thing once it's live.\n\nThe real issue shows up in a pretty normal sequence:\n\nAn agent pulls data from a CRM.\nIt makes a judgment call on what to do next.\nIt sends an email, updates a record, or triggers another workflow.\nNobody logged which agent did it, or why.\n\nWhen something goes wrong, there's no trail to follow. You're left guessing which step broke and who should have caught it.\n\nThat's not a model problem. GPT-4 or Claude aren't the weak link here. The weak link is that most teams never built the layer that watches the agent work.\n\nAccountability for an agent looks a lot like accountability for a new hire. You want logs of what it touched, a way to pause it mid-task, and a clear owner when it makes a bad call.\n\nIf you're running agents in your business right now, the slides walk through what that tracking layer actually needs to include.\n\nWhat would you find if you checked what your agent did yesterday?",
+  "hook": "Most AI agents can act. Very few can be accounted for.",
+  "structure": "Data/Signal → Interpretation → Business implication",
+  "imageConcept": "A single office chair at a desk, empty, with a logbook open on the desk showing blank, unfilled rows. Clean editorial lighting, shallow depth of field, nothing futuristic, just an empty seat where accountability should sit.",
+  "gate": "passed",
+  "postUrn": "urn:li:ugcPost:7536679706549518336"
+}

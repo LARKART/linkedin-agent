@@ -1,12 +1,5 @@
 [
   {
-    "topic": "Claude Skills now exposed over MCP",
-    "hook": "Every agent project I look at has the same folder somewhere. Prompt_v2_final. Tool_configs_copy.",
-    "visual": "A single labeled shipping crate sitting on a loading dock, open, with identical smaller boxes being carried off toward different trucks, each truck representing a different project. Clean editorial photo style, muted industrial palette, no screens or tech iconography, the metaphor is reuse and distribution, not AI.",
-    "structure": "Observation → Explanation → Implication",
-    "at": "2026-11-26T00:51:33.070007+00:00"
-  },
-  {
     "topic": "CRM handoffs over more features",
     "hook": "Most CRMs don't need more fields, they need fewer handoffs",
     "visual": "Most CRMs don't need more fields, they need fewer handoffs",
@@ -208,5 +201,12 @@
     "visual": "Automation does not fix a process nobody understands",
     "structure": "",
     "at": "2026-12-09T21:58:48.296530+00:00"
+  },
+  {
+    "topic": "AI agents lack basic tracking and accountability",
+    "hook": "Most AI agents can act. Very few can be accounted for.",
+    "visual": "A single office chair at a desk, empty, with a logbook open on the desk showing blank, unfilled rows. Clean editorial lighting, shallow depth of field, nothing futuristic, just an empty seat where accountability should sit.",
+    "structure": "Data/Signal → Interpretation → Business implication",
+    "at": "2026-12-10T06:34:27.201834+00:00"
   }
 ]
