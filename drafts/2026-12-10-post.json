@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-10",
+  "lane": "post",
+  "status": "published",
+  "topic": "clarity before automation speed",
+  "caption": "Automation does not fix a messy process.\n\nIt speeds it up.\n\nI've watched teams automate a workflow nobody fully understood, then wonder why errors doubled overnight.\n\nThe real issue is this:\n\nA task gets handed between three tools.\n\nNo one agrees on what counts as done.\n\nSomeone builds an automation to connect them anyway.\n\nNow the confusion just moves faster.\n\nEvery shortcut you add on top of an unclear process makes the mess harder to find.\n\nFix the definition before you fix the speed.\n\nWrite down what done actually means at each step, then automate that.\n\nWhat's one step in your process where nobody agrees what done looks like?",
+  "hook": "More automation without more clarity just breaks faster",
+  "imageConcept": "More automation without more clarity just breaks faster",
+  "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-10-quote-clarity-before-automation-speed.png",
+  "imageStatus": "quote card",
+  "gate": "passed",
+  "firstComment": "The teams that get the most out of automation usually spend the least time talking about tools first. What does your team actually argue about when a task gets handed off?",
+  "sources": [],
+  "replies": [],
+  "whyNow": "quote lane",
+  "postUrn": "urn:li:share:7536938610101551106"
+}

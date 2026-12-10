@@ -3241,5 +3241,22 @@
       }
     ],
     "status": "published"
+  },
+  {
+    "date": "2026-12-10",
+    "publishedAt": "2026-12-10T23:43:14.628158+00:00",
+    "postUrn": "urn:li:share:7536938610101551106",
+    "lane": "post",
+    "topic": "clarity before automation speed",
+    "subtopic": null,
+    "hook": "More automation without more clarity just breaks faster",
+    "caption": "Automation does not fix a messy process.\n\nIt speeds it up.\n\nI've watched teams automate a workflow nobody fully understood, then wonder why errors doubled overnight.\n\nThe real issue is this:\n\nA task gets handed between three tools.\n\nNo one agrees on what counts as done.\n\nSomeone builds an automation to connect them anyway.\n\nNow the confusion just moves faster.\n\nEvery shortcut you add on top of an unclear process makes the mess harder to find.\n\nFix the definition before you fix the speed.\n\nWrite down what done actually means at each step, then automate that.\n\nWhat's one step in your process where nobody agrees what done looks like?",
+    "imagePrompt": null,
+    "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-10-quote-clarity-before-automation-speed.png",
+    "documentPath": null,
+    "videoPath": null,
+    "videoStyle": null,
+    "sources": [],
+    "status": "published"
   }
 ]

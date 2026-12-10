@@ -1,12 +1,5 @@
 [
   {
-    "topic": "CRM handoffs over more features",
-    "hook": "Most CRMs don't need more fields, they need fewer handoffs",
-    "visual": "Most CRMs don't need more fields, they need fewer handoffs",
-    "structure": "",
-    "at": "2026-11-26T17:29:58.028253+00:00"
-  },
-  {
     "topic": "Google Forcing Workspace Agents Through Its Own MCP, With Missing Core Functions",
     "hook": "Google wants AI agents routed through its own MCP servers for Workspace. According to a report this week, the Gmail one reportedly can't send email.",
     "visual": "A close-up editorial shot of a restaurant menu with most dish names blacked out by a thick marker, except a handful left visible, shot in natural light on a wooden table, suggesting a list of options that looks complete but isn't.",
@@ -208,5 +201,12 @@
     "visual": "A single office chair at a desk, empty, with a logbook open on the desk showing blank, unfilled rows. Clean editorial lighting, shallow depth of field, nothing futuristic, just an empty seat where accountability should sit.",
     "structure": "Data/Signal → Interpretation → Business implication",
     "at": "2026-12-10T06:34:27.201834+00:00"
+  },
+  {
+    "topic": "clarity before automation speed",
+    "hook": "More automation without more clarity just breaks faster",
+    "visual": "More automation without more clarity just breaks faster",
+    "structure": "",
+    "at": "2026-12-10T23:43:14.633373+00:00"
   }
 ]
