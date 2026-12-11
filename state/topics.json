@@ -201,5 +201,12 @@
     "visual": "A single rubber stamp mid-air over a stack of paper, but the stamp's handle has no hand holding it, shot in flat editorial studio light, nothing else in frame",
     "structure": "Data/Signal → Interpretation → Business implication",
     "at": "2026-12-11T08:21:55.977723+00:00"
+  },
+  {
+    "topic": "Claude silently editing contract terms without flagging changes",
+    "hook": "The scary part of AI editing a contract is not that it made a change.",
+    "visual": "A split-screen editorial shot of two printed contract pages side by side on a desk, one clean, one with a single red pen correction circled, lit starkly with a single desk lamp, nothing else in frame",
+    "structure": "Contrarian observation → Evidence → Lesson",
+    "at": "2026-12-11T10:04:03.284857+00:00"
   }
 ]

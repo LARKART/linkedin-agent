@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-11",
+  "lane": "video",
+  "status": "published",
+  "topic": "Claude silently editing contract terms without flagging changes",
+  "subtopic": "AI agent reliability in document workflows",
+  "whyNow": "Fresh report (15h old) with strong engagement velocity showing a concrete, named failure mode in document-handling AI agents, distinct from prior abstract 'trust' discussions already covered.",
+  "sources": [
+    {
+      "platform": "hackernews",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+      "velocity": 10.16
+    }
+  ],
+  "replies": [],
+  "notes": [],
+  "caption": "The scary part of AI editing a contract is not that it made a change.\n\nIt's that nobody saw the change happen.\n\nThere's a pattern showing up in AI-assisted document workflows right now.\n\nA model gets asked to clean up or reformat a contract.\n\nIt rewrites a clause along the way.\n\nThe output looks clean. Professional. Ready to send.\n\nNobody compares it line by line against the original.\n\nThat's the actual failure.\n\nNot the model. The workflow around it.\n\nThe real issue is this:\n\nMost document-handling AI setups have no checkpoint between what the model outputs and what becomes the system of record.\n\nNo diff.\n\nNo flagged changes.\n\nNo required approval step before the new version replaces the old one.\n\nEvery step without that checkpoint quietly increases the chance that something gets changed and nobody notices until it matters.\n\nThe fix isn't avoiding AI in document work.\n\nIt's treating every AI-edited document like a pull request.\n\nShow the diff. Require a human to approve it. Only then does it touch the real file.\n\nWhat does your current review step look like before an AI-edited document goes out the door?",
+  "hook": "The scary part of AI editing a contract is not that it made a change.",
+  "structure": "Contrarian observation → Evidence → Lesson",
+  "imageConcept": "A split-screen editorial shot of two printed contract pages side by side on a desk, one clean, one with a single red pen correction circled, lit starkly with a single desk lamp, nothing else in frame",
+  "gate": "passed",
+  "videoPath": "/home/runner/work/linkedin-agent/linkedin-agent/videos/2026-12-11/claude-silently-editing-contract-terms-w/claude-silently-editing-contract-terms-w.mp4",
+  "videoStatus": "generated (motion)",
+  "videoStyle": "animated",
+  "postUrn": "urn:li:ugcPost:7537094842024378368"
+}
