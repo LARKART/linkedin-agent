@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-11",
+  "lane": "carousel",
+  "status": "published",
+  "topic": "AI agents approve decisions but companies can't catch mistakes",
+  "subtopic": "agent oversight gap in production",
+  "whyNow": "Brand-new report (published within the hour) quantifying exactly the accountability gap already circulating in AI agent discourse, giving a concrete number to anchor an original angle around.",
+  "sources": [
+    {
+      "platform": "news",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XbnIxWVdoN3FGYTZDTEdpXzVsd0s2Z2hNTWtiU0FCZks2b0tTR3l6QTB4TzZlV1FxeHpwVzB5SGE0b0o0bVJYV25rNWllZ0NBZnd2SXdsQWxBTVpEZHprSzFvVExURF9pUnRLb01neVItMDJGcEhzWjJmMUQ?oc=5",
+      "velocity": 20.0
+    }
+  ],
+  "replies": [],
+  "notes": [],
+  "documentPath": "/home/runner/work/linkedin-agent/linkedin-agent/carousels/2026-12-11/carousel.pdf",
+  "title": "Your AI Agent Can Approve Things. Can You Undo Them?",
+  "slideReview": {
+    "pass": true,
+    "problems": []
+  },
+  "caption": "Fortune just published a number worth sitting with.\n\n41% of companies say their AI agents can already approve decisions on their own.\n\nOnly 6% say they can reliably catch it when an agent gets one wrong.\n\nThat gap is the real story, not the adoption number.\n\nMost teams moved fast on giving agents authority.\n\nFew moved at the same speed on building a way to see what the agent did, or undo it.\n\nHere's the pattern worth noticing:\n\nAn agent gets permission to act.\n\nIt makes a call inside its defined scope.\n\nThe action completes, nobody reviews it in real time.\n\nIf it's wrong, someone finds out downstream, usually from a customer or a number that doesn't add up.\n\nThe cost isn't the one bad decision.\n\nIt's that nobody can say how many good decisions have quietly covered for the bad ones.\n\nCapability isn't the bottleneck anymore.\n\nVisibility and reversibility are.\n\nI broke down what that oversight layer actually needs to look like in the carousel, worth a look before you expand what your agents are allowed to do alone.\n\nWhat's the riskiest decision your agent already makes without a human checking it?",
+  "hook": "Fortune just published a number worth sitting with.",
+  "structure": "Data/Signal → Interpretation → Business implication",
+  "imageConcept": "A single rubber stamp mid-air over a stack of paper, but the stamp's handle has no hand holding it, shot in flat editorial studio light, nothing else in frame",
+  "gate": "passed",
+  "postUrn": "urn:li:ugcPost:7537069142634536960"
+}

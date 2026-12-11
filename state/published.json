@@ -3258,5 +3258,28 @@
     "videoStyle": null,
     "sources": [],
     "status": "published"
+  },
+  {
+    "date": "2026-12-11",
+    "publishedAt": "2026-12-11T08:21:55.971547+00:00",
+    "postUrn": "urn:li:ugcPost:7537069142634536960",
+    "lane": "carousel",
+    "topic": "AI agents approve decisions but companies can't catch mistakes",
+    "subtopic": "agent oversight gap in production",
+    "hook": "Fortune just published a number worth sitting with.",
+    "caption": "Fortune just published a number worth sitting with.\n\n41% of companies say their AI agents can already approve decisions on their own.\n\nOnly 6% say they can reliably catch it when an agent gets one wrong.\n\nThat gap is the real story, not the adoption number.\n\nMost teams moved fast on giving agents authority.\n\nFew moved at the same speed on building a way to see what the agent did, or undo it.\n\nHere's the pattern worth noticing:\n\nAn agent gets permission to act.\n\nIt makes a call inside its defined scope.\n\nThe action completes, nobody reviews it in real time.\n\nIf it's wrong, someone finds out downstream, usually from a customer or a number that doesn't add up.\n\nThe cost isn't the one bad decision.\n\nIt's that nobody can say how many good decisions have quietly covered for the bad ones.\n\nCapability isn't the bottleneck anymore.\n\nVisibility and reversibility are.\n\nI broke down what that oversight layer actually needs to look like in the carousel, worth a look before you expand what your agents are allowed to do alone.\n\nWhat's the riskiest decision your agent already makes without a human checking it?",
+    "imagePrompt": null,
+    "imagePath": null,
+    "documentPath": "/home/runner/work/linkedin-agent/linkedin-agent/carousels/2026-12-11/carousel.pdf",
+    "videoPath": null,
+    "videoStyle": null,
+    "sources": [
+      {
+        "platform": "news",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XbnIxWVdoN3FGYTZDTEdpXzVsd0s2Z2hNTWtiU0FCZks2b0tTR3l6QTB4TzZlV1FxeHpwVzB5SGE0b0o0bVJYV25rNWllZ0NBZnd2SXdsQWxBTVpEZHprSzFvVExURF9pUnRLb01neVItMDJGcEhzWjJmMUQ?oc=5",
+        "velocity": 20.0
+      }
+    ],
+    "status": "published"
   }
 ]
