@@ -3304,5 +3304,22 @@
       }
     ],
     "status": "published"
+  },
+  {
+    "date": "2026-12-12",
+    "publishedAt": "2026-12-12T00:05:24.795238+00:00",
+    "postUrn": "urn:li:share:7537306575493922817",
+    "lane": "post",
+    "topic": "automation needs a defined process",
+    "subtopic": null,
+    "hook": "Automation does not fix a process nobody understands",
+    "caption": "Your workflow is not broken.\n\nNobody agreed on what it should do.\n\nI've watched teams automate a process before they could explain it in plain English.\n\nThe automation just does the confusion faster.\n\nThe real issue is this:\n\nA form gets submitted.\n\nSomeone decides what counts as a good lead.\n\nSomeone else decides differently next week.\n\nThe automation follows whichever rule was written down first.\n\nNobody updates it when the business changes.\n\nEvery one of those gaps becomes a silent failure downstream.\n\nThe fix is not more logic in the workflow.\n\nIt is agreeing on the process first, then building the automation around it.\n\nWhat part of your workflow would fall apart if you tried to write it down step by step right now?",
+    "imagePrompt": null,
+    "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-12-quote-automation-needs-a-defined-process.png",
+    "documentPath": null,
+    "videoPath": null,
+    "videoStyle": null,
+    "sources": [],
+    "status": "published"
   }
 ]
