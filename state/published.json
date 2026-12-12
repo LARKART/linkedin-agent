@@ -3321,5 +3321,33 @@
     "videoStyle": null,
     "sources": [],
     "status": "published"
+  },
+  {
+    "date": "2026-12-12",
+    "publishedAt": "2026-12-12T08:37:58.046356+00:00",
+    "postUrn": "urn:li:ugcPost:7537435564095156224",
+    "lane": "carousel",
+    "topic": "Judgment AI vs cheap AI, now priced into the market",
+    "subtopic": "GPT-6.3 Astra matching Claude Fable 5.2 at a fraction of the cost",
+    "hook": "The smartest model is not always the right one.",
+    "caption": "The smartest model is not always the right one.\n\nTwo frontier models just landed within a point of each other on quality.\n\nOne costs four times less per task.\n\nThat comparison is getting attention right now because it finally puts numbers behind something people have been guessing at for a while.\n\nThe real question for most businesses was never which model is smartest.\n\nIt is which tasks actually need the smart model.\n\nLook at any multi-step workflow and you'll usually find this:\n\nStep 1, classify an inbound request. Easy.\n\nStep 2, pull context from a CRM or database. Easy.\n\nStep 3, draft a reply or summary. Medium.\n\nStep 4, make a judgment call that affects a customer or a deal. Hard.\n\nMost teams route all four steps through the same model.\n\nThat means paying frontier prices for work that never needed frontier reasoning.\n\nThe fix isn't picking a winner between two AI labs.\n\nIt's auditing the workflow step by step and routing each one to the model that actually fits the job.\n\nThat's the part of agent architecture I spend the most time on. Not which model to use, but where in the workflow it actually earns its cost.\n\nSwipe through for how I break a workflow down into easy, medium, and hard steps before touching a single model.\n\nIf you had to map your own workflow this way, where would the expensive model actually be doing cheap work?",
+    "imagePrompt": null,
+    "imagePath": null,
+    "documentPath": "/home/runner/work/linkedin-agent/linkedin-agent/carousels/2026-12-12/carousel.pdf",
+    "videoPath": null,
+    "videoStyle": null,
+    "sources": [
+      {
+        "platform": "hackernews",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "velocity": 270.89
+      },
+      {
+        "platform": "hackernews",
+        "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+        "velocity": 79.85
+      }
+    ],
+    "status": "published"
   }
 ]

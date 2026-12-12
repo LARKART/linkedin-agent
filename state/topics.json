@@ -1,19 +1,5 @@
 [
   {
-    "topic": "Duplicate Tool Calls After Timeouts in AI Agents",
-    "hook": "A timeout does not mean the tool call failed. It means the agent stopped waiting.",
-    "visual": "A single physical turnstile gate with two identical tickets jammed in the slot at once, shot in clean editorial lighting, nothing futuristic, just the mechanical reality of two entries trying to register as one.",
-    "structure": "Problem → Unexpected insight → Practical takeaway",
-    "at": "2026-11-28T00:23:13.319636+00:00"
-  },
-  {
-    "topic": "Who Is Accountable When AI Agents Make Costly Mistakes",
-    "hook": "An agent can book travel, send a refund, or sign off on a lease. The question nobody answers upfront is who owns it when that action goes wrong.",
-    "visual": "A single blank authorization form on a clean desk, pen resting on top, the signature line left empty. Shot like editorial product photography, natural light, shallow depth of field, nothing else in frame. The empty signature line is the entire point.",
-    "structure": "Problem → Unexpected insight → Practical takeaway",
-    "at": "2026-11-28T02:19:15.184763+00:00"
-  },
-  {
     "topic": "automation handoffs over tasks",
     "hook": "Most automations fail at the handoff, not the task",
     "visual": "Most automations fail at the handoff, not the task",
@@ -208,5 +194,12 @@
     "visual": "Automation does not fix a process nobody understands",
     "structure": "",
     "at": "2026-12-12T00:05:24.801391+00:00"
+  },
+  {
+    "topic": "Judgment AI vs cheap AI, now priced into the market",
+    "hook": "The smartest model is not always the right one.",
+    "visual": "An editorial still life of a toolbox with tools sorted into three labeled trays: a cheap utility knife, a mid-grade screwdriver set, and one precision instrument locked in a glass case, shot in flat, clean studio light to visualize matching the right tool to the right job rather than using the expensive one for everything.",
+    "structure": "Contrarian observation → mechanism walkthrough → practical takeaway",
+    "at": "2026-12-12T08:37:58.052518+00:00"
   }
 ]
