@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-13",
+  "lane": "carousel",
+  "status": "published",
+  "topic": "Judgment Models vs Commodity Models Now Has A Price Tag",
+  "subtopic": "GPT-6.3 Astra matching Claude Fable 5.2 at a fraction of the cost",
+  "whyNow": "GPT-6.3 Astra release benchmarked within 1 point of Claude Fable 5.2 at ~4x lower cost, actively discussed within the last 24-36 hours with strong engagement",
+  "sources": [
+    {
+      "platform": "hackernews",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "velocity": 129.7
+    },
+    {
+      "platform": "hackernews",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "velocity": 35.96
+    }
+  ],
+  "replies": [],
+  "notes": [],
+  "documentPath": "/home/runner/work/linkedin-agent/linkedin-agent/carousels/2026-12-13/carousel.pdf",
+  "title": "Judgment Models vs Commodity Models: The Price Tag Problem",
+  "slideReview": {
+    "pass": true,
+    "problems": []
+  },
+  "caption": "Picking the smartest model is not the hard decision anymore.\n\nThe gap between frontier models and the cheaper ones behind them keeps shrinking.\n\nThe price gap does not shrink at the same rate.\n\nThat changes the question. It stops being about which model scores highest on a benchmark. It becomes about which tasks in your workflow actually need that level of judgment in the first place.\n\nThe real issue is this:\n\nMost workflows get built around one model, used for everything.\n\nQualifying a lead, drafting a routine reply, formatting data, answering a well-defined question. All sent to the same expensive model as the genuinely ambiguous work.\n\nEvery one of those steps costs more than it needs to, and most of them don't need frontier-level reasoning. They need consistent, repeatable execution.\n\nThe fix isn't picking a winner.\n\nIt's splitting the workflow into two buckets. One for tasks with real ambiguity, where you want the strongest model making the call. One for tasks that are repeatable, where a cheaper model does the job just as well.\n\nModel choice becomes a routing decision, not a loyalty decision.\n\nI broke this down step by step in the carousel, worth a look if you're running everything through one model by default.\n\nWhat's a step in your current workflow that's running on more model than the task actually needs?",
+  "hook": "Picking the smartest model is not the hard decision anymore.",
+  "structure": "Observation → mechanism walkthrough → fix → question",
+  "imageConcept": "A simple editorial still life: two identical in-trays on a desk, one labeled with a small gold tag, one with a plain paper tag, each holding the same stack of folders. Clean light, no screens, no tech props. The visual metaphor is routing identical work to different-cost paths, not AI imagery.",
+  "gate": "passed",
+  "postUrn": "urn:li:ugcPost:7537769917182414848"
+}

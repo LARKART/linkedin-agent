@@ -1,19 +1,5 @@
 [
   {
-    "topic": "automation handoffs over tasks",
-    "hook": "Most automations fail at the handoff, not the task",
-    "visual": "Most automations fail at the handoff, not the task",
-    "structure": "",
-    "at": "2026-11-28T15:56:17.429730+00:00"
-  },
-  {
-    "topic": "Claude Output Installable as Software",
-    "hook": "Generating code was never the hard part.",
-    "visual": "A single light switch mounted mid-air with no visible wall behind it, wires trailing off into empty space, shot in flat editorial studio lighting, conveying power flipped on with no structure holding it up yet.",
-    "structure": "Observation → Explanation → Implication",
-    "at": "2026-11-29T01:07:07.695896+00:00"
-  },
-  {
     "topic": "Reducing CRM handoffs, not features",
     "hook": "Most CRMs don't need more fields, they need fewer handoffs",
     "visual": "Most CRMs don't need more fields, they need fewer handoffs",
@@ -208,5 +194,12 @@
     "visual": "A single sheet of paper on a plain desk, covered in handwritten notes in an invented shorthand alphabet, with a red pen circling one indecipherable line, nothing else in frame, shot like an editorial close-up photo, natural light, no screens or tech objects visible",
     "structure": "Observation -> Explanation -> Implication",
     "at": "2026-12-12T10:24:27.511629+00:00"
+  },
+  {
+    "topic": "Judgment Models vs Commodity Models Now Has A Price Tag",
+    "hook": "Picking the smartest model is not the hard decision anymore.",
+    "visual": "A simple editorial still life: two identical in-trays on a desk, one labeled with a small gold tag, one with a plain paper tag, each holding the same stack of folders. Clean light, no screens, no tech props. The visual metaphor is routing identical work to different-cost paths, not AI imagery.",
+    "structure": "Observation → mechanism walkthrough → fix → question",
+    "at": "2026-12-13T06:46:33.563004+00:00"
   }
 ]
