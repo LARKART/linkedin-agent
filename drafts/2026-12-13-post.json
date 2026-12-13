@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-13",
+  "lane": "post",
+  "status": "published",
+  "topic": "automation speed versus process quality",
+  "caption": "Your sales pipeline is not slow.\n\nThe handoffs inside it are.\n\nI have watched teams blame their CRM, their tools, even their reps, when the real drag is somewhere else entirely.\n\nThe real issue is this:\n\nA lead fills out a form.\n\nIt sits in an inbox.\n\nSomeone opens it an hour later.\n\nSomeone copies the details into a spreadsheet.\n\nSomeone else finally reaches out the next day.\n\nEvery one of those steps is a place where interest cools off.\n\nNobody did anything wrong. The lead just waited too long between people.\n\nThe fix is not a bigger CRM or another dashboard.\n\nIt is connecting the steps so the handoff happens in seconds instead of hours.\n\nWhere is the slowest handoff in your sales process right now?",
+  "hook": "Automation speeds up a process",
+  "imageConcept": "Automation speeds up a process",
+  "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-13-quote-automation-speed-versus-process-quality.png",
+  "imageStatus": "quote card",
+  "gate": "passed",
+  "firstComment": "Worth adding: the slowest handoff is rarely the one teams complain about. It is usually the quiet one nobody tracks, like a lead sitting in a shared inbox overnight. Where does yours happen?",
+  "sources": [],
+  "replies": [],
+  "whyNow": "quote lane",
+  "postUrn": "urn:li:share:7538007574911090689"
+}

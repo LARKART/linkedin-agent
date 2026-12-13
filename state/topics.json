@@ -1,12 +1,5 @@
 [
   {
-    "topic": "Reducing CRM handoffs, not features",
-    "hook": "Most CRMs don't need more fields, they need fewer handoffs",
-    "visual": "Most CRMs don't need more fields, they need fewer handoffs",
-    "structure": "",
-    "at": "2026-11-29T15:58:58.169583+00:00"
-  },
-  {
     "topic": "Reserving Frontier Models For Judgment, Routing Cheaper Models For Everything Else",
     "hook": "There's a piece going around this week about agent cost architecture, and the detail worth sitting with is simple: the expensive part of an agent system isn't the model, it's the decision to run every step through the most capable one.",
     "visual": "A single assembly line with three different sized toolboxes positioned above three stations, the largest and most expensive-looking toolbox open only at one station where a worker is making a careful judgment call, the other two stations using smaller, simpler toolboxes for routine tasks. Shot like an editorial photo of a real workshop, natural light, no screens or digital overlays.",
@@ -208,5 +201,12 @@
     "visual": "A single rope staked tightly to the ground at one end, slack and coiling loosely off-frame at the other, shot in natural light against a plain wall, no people, no screens, nothing digital, just a visual metaphor for scope held versus scope drifting.",
     "structure": "Observation → Explanation → Implication",
     "at": "2026-12-13T08:28:15.463049+00:00"
+  },
+  {
+    "topic": "automation speed versus process quality",
+    "hook": "Automation speeds up a process",
+    "visual": "Automation speeds up a process",
+    "structure": "",
+    "at": "2026-12-13T22:30:55.538506+00:00"
   }
 ]

@@ -3428,5 +3428,22 @@
       }
     ],
     "status": "published"
+  },
+  {
+    "date": "2026-12-13",
+    "publishedAt": "2026-12-13T22:30:55.533313+00:00",
+    "postUrn": "urn:li:share:7538007574911090689",
+    "lane": "post",
+    "topic": "automation speed versus process quality",
+    "subtopic": null,
+    "hook": "Automation speeds up a process",
+    "caption": "Your sales pipeline is not slow.\n\nThe handoffs inside it are.\n\nI have watched teams blame their CRM, their tools, even their reps, when the real drag is somewhere else entirely.\n\nThe real issue is this:\n\nA lead fills out a form.\n\nIt sits in an inbox.\n\nSomeone opens it an hour later.\n\nSomeone copies the details into a spreadsheet.\n\nSomeone else finally reaches out the next day.\n\nEvery one of those steps is a place where interest cools off.\n\nNobody did anything wrong. The lead just waited too long between people.\n\nThe fix is not a bigger CRM or another dashboard.\n\nIt is connecting the steps so the handoff happens in seconds instead of hours.\n\nWhere is the slowest handoff in your sales process right now?",
+    "imagePrompt": null,
+    "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-13-quote-automation-speed-versus-process-quality.png",
+    "documentPath": null,
+    "videoPath": null,
+    "videoStyle": null,
+    "sources": [],
+    "status": "published"
   }
 ]
