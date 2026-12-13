@@ -201,5 +201,12 @@
     "visual": "A simple editorial still life: two identical in-trays on a desk, one labeled with a small gold tag, one with a plain paper tag, each holding the same stack of folders. Clean light, no screens, no tech props. The visual metaphor is routing identical work to different-cost paths, not AI imagery.",
     "structure": "Observation → mechanism walkthrough → fix → question",
     "at": "2026-12-13T06:46:33.563004+00:00"
+  },
+  {
+    "topic": "AI coding agents running unattended for days to ship real software",
+    "hook": "An agent that codes for 15 days straight without supervision is not really a story about coding.",
+    "visual": "A single rope staked tightly to the ground at one end, slack and coiling loosely off-frame at the other, shot in natural light against a plain wall, no people, no screens, nothing digital, just a visual metaphor for scope held versus scope drifting.",
+    "structure": "Observation → Explanation → Implication",
+    "at": "2026-12-13T08:28:15.463049+00:00"
   }
 ]

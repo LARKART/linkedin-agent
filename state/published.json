@@ -3400,5 +3400,33 @@
       }
     ],
     "status": "published"
+  },
+  {
+    "date": "2026-12-13",
+    "publishedAt": "2026-12-13T08:28:15.458219+00:00",
+    "postUrn": "urn:li:ugcPost:7537795510808690688",
+    "lane": "video",
+    "topic": "AI coding agents running unattended for days to ship real software",
+    "subtopic": "Autonomous build sessions",
+    "hook": "An agent that codes for 15 days straight without supervision is not really a story about coding.",
+    "caption": "An agent that codes for 15 days straight without supervision is not really a story about coding.\n\nIt is a story about scope.\n\nI build workflows for a living, mostly automation and CRM systems, and the pattern shows up constantly outside of AI too. Give a system (or a person) a vague goal and enough autonomy, and it will happily wander off and build something impressive that nobody asked for. Ask for a simple lead routing step and three weeks later there is a parallel notification layer nobody requested.\n\nThe issue is never capability. It is boundaries.\n\nWith automation builds, the projects that hold up long term all have the same thing in common: a narrow, explicit definition of done before anything gets built. Not a vague goal. A checklist.\n\nAgentic coding is just making this visible faster, because the agent does not get tired or distracted, it just keeps extending the scope you gave it.\n\nIf you're setting up a long-running automation or agent right now, what's the one guardrail you put in before it starts, not after it drifts?",
+    "imagePrompt": null,
+    "imagePath": null,
+    "documentPath": null,
+    "videoPath": "/home/runner/work/linkedin-agent/linkedin-agent/videos/2026-12-13/ai-coding-agents-running-unattended-for-/ai-coding-agents-running-unattended-for--narrated.mp4",
+    "videoStyle": "narrated",
+    "sources": [
+      {
+        "platform": "hackernews",
+        "url": "https://cribbinsb.github.io/nanocodec/",
+        "velocity": 1.52
+      },
+      {
+        "platform": "hackernews",
+        "url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
+        "velocity": 5.44
+      }
+    ],
+    "status": "published"
   }
 ]
