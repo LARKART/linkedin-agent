@@ -1,12 +1,5 @@
 [
   {
-    "topic": "Reserving Frontier Models For Judgment, Routing Cheaper Models For Everything Else",
-    "hook": "There's a piece going around this week about agent cost architecture, and the detail worth sitting with is simple: the expensive part of an agent system isn't the model, it's the decision to run every step through the most capable one.",
-    "visual": "A single assembly line with three different sized toolboxes positioned above three stations, the largest and most expensive-looking toolbox open only at one station where a worker is making a careful judgment call, the other two stations using smaller, simpler toolboxes for routine tasks. Shot like an editorial photo of a real workshop, natural light, no screens or digital overlays.",
-    "structure": "Signal/Data -> Interpretation -> Practical takeaway",
-    "at": "2026-11-29T23:01:08.959525+00:00"
-  },
-  {
     "topic": "ownership over more tools",
     "hook": "Automation does not fix a workflow nobody owns",
     "visual": "Automation does not fix a workflow nobody owns",
@@ -208,5 +201,12 @@
     "visual": "Automation speeds up a process",
     "structure": "",
     "at": "2026-12-13T22:30:55.538506+00:00"
+  },
+  {
+    "topic": "Bank AI agents need explicit stop authority",
+    "hook": "Your AI agent doesn't know how to hear \"no.\"",
+    "visual": "A red hand-stamped STOP ink stamp hovering mid-air above a conveyor belt of identical folders moving past it, one folder slightly knocked off the belt where the stamp made contact, shot like a product photograph with sharp studio lighting, nothing else in frame",
+    "structure": "Contrarian observation → Evidence → Lesson",
+    "at": "2026-12-14T06:57:14.731887+00:00"
   }
 ]
