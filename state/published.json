@@ -3513,5 +3513,28 @@
       }
     ],
     "status": "published"
+  },
+  {
+    "date": "2026-12-15",
+    "publishedAt": "2026-12-15T14:53:00.560919+00:00",
+    "postUrn": "urn:li:ugcPost:7538617112110530560",
+    "lane": "slidevideo",
+    "topic": "MCP vs CLI benchmarking for coding agents",
+    "subtopic": "Practical agent tool-calling design",
+    "hook": "Your model choice is probably not the bottleneck.",
+    "caption": "Your model choice is probably not the bottleneck.\n\nHow the agent calls its tools might be.\n\nA HackerNoon writeup this week ran 70 Claude Code sessions comparing two setups: one where the agent used an MCP server to reach its tools, one where it just ran plain CLI commands.\n\nSame model. Same tasks. Different wiring underneath.\n\nThe reported gap wasn't small. Reliability and cost moved more based on the access pattern than anything to do with which model was behind it.\n\nThat tracks with what I keep seeing in agent builds generally.\n\nPeople spend weeks picking between Claude, GPT, whatever's newest.\n\nThen they wire the tool-calling layer in an afternoon and wonder why the agent is flaky.\n\nThe pattern usually looks like this:\n\nAgent needs to call a tool.\n\nIt goes through a server layer that adds a translation step.\n\nThat step adds latency.\n\nLatency adds retries.\n\nRetries add cost.\n\nMultiply that across 70 runs and the gap compounds into something you can actually measure.\n\nA direct CLI call skips that translation. Fewer moving parts between the agent's decision and the action happening.\n\nNone of this means MCP is wrong. It solves a real problem when you need a standard interface across many tools and many agents.\n\nBut if you're building one agent for one clear job, the standardized layer might be solving a problem you don't have yet.\n\nWhen you're setting up tool access for an agent, are you choosing MCP because the job needs it, or because it's become the default?",
+    "imagePrompt": null,
+    "imagePath": null,
+    "documentPath": null,
+    "videoPath": "/home/runner/work/linkedin-agent/linkedin-agent/videos/2026-12-15/mcp-vs-cli-benchmarking-for-coding-agent-slidevideo.mp4",
+    "videoStyle": "slides",
+    "sources": [
+      {
+        "platform": "news",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZnJVMDFwWnNxNmRZemw4NExWR1o3UlZJdVREd3hSM1ZPQnVFV2tlMnJOdDQ4b25yRTFvcU4xMXEtOVowMWx2ZHFlTEs5VnhhbEhSSEJrNEVQNkR5UjhESS1QT0h0ZkFqVmtVZklKYU5IZVZhdjhLNmF5Ulc0VzlYUU04UnNyQWR0eTNxUkIwSzZzZw?oc=5",
+        "velocity": 8.0
+      }
+    ],
+    "status": "published"
   }
 ]

@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-15",
+  "lane": "slidevideo",
+  "status": "published",
+  "topic": "MCP vs CLI benchmarking for coding agents",
+  "subtopic": "Practical agent tool-calling design",
+  "whyNow": "Fresh benchmark data published in the last hours directly measuring agent tool-access patterns, a topic directly relevant to orchestration decisions",
+  "sources": [
+    {
+      "platform": "news",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZnJVMDFwWnNxNmRZemw4NExWR1o3UlZJdVREd3hSM1ZPQnVFV2tlMnJOdDQ4b25yRTFvcU4xMXEtOVowMWx2ZHFlTEs5VnhhbEhSSEJrNEVQNkR5UjhESS1QT0h0ZkFqVmtVZklKYU5IZVZhdjhLNmF5Ulc0VzlYUU04UnNyQWR0eTNxUkIwSzZzZw?oc=5",
+      "velocity": 8.0
+    }
+  ],
+  "replies": [],
+  "notes": [],
+  "caption": "Your model choice is probably not the bottleneck.\n\nHow the agent calls its tools might be.\n\nA HackerNoon writeup this week ran 70 Claude Code sessions comparing two setups: one where the agent used an MCP server to reach its tools, one where it just ran plain CLI commands.\n\nSame model. Same tasks. Different wiring underneath.\n\nThe reported gap wasn't small. Reliability and cost moved more based on the access pattern than anything to do with which model was behind it.\n\nThat tracks with what I keep seeing in agent builds generally.\n\nPeople spend weeks picking between Claude, GPT, whatever's newest.\n\nThen they wire the tool-calling layer in an afternoon and wonder why the agent is flaky.\n\nThe pattern usually looks like this:\n\nAgent needs to call a tool.\n\nIt goes through a server layer that adds a translation step.\n\nThat step adds latency.\n\nLatency adds retries.\n\nRetries add cost.\n\nMultiply that across 70 runs and the gap compounds into something you can actually measure.\n\nA direct CLI call skips that translation. Fewer moving parts between the agent's decision and the action happening.\n\nNone of this means MCP is wrong. It solves a real problem when you need a standard interface across many tools and many agents.\n\nBut if you're building one agent for one clear job, the standardized layer might be solving a problem you don't have yet.\n\nWhen you're setting up tool access for an agent, are you choosing MCP because the job needs it, or because it's become the default?",
+  "hook": "Your model choice is probably not the bottleneck.",
+  "structure": "Contrarian observation → Evidence → Lesson",
+  "imageConcept": "A split editorial photo: left side shows a direct, single unbroken cable running from a hand to a switch (clean, short path). Right side shows the same cable routed through a small junction box with multiple connectors before reaching the same switch (longer, more joints). Shot in natural light, shallow depth of field, no text overlay except maybe two small labels 'A' and 'B' etched on metal tags near each path.",
+  "gate": "passed",
+  "videoPath": "/home/runner/work/linkedin-agent/linkedin-agent/videos/2026-12-15/mcp-vs-cli-benchmarking-for-coding-agent-slidevideo.mp4",
+  "videoStatus": "generated (slide video, narrated)",
+  "videoStyle": "slides",
+  "postUrn": "urn:li:ugcPost:7538617112110530560"
+}
