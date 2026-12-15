@@ -3485,5 +3485,33 @@
     "videoStyle": null,
     "sources": [],
     "status": "published"
+  },
+  {
+    "date": "2026-12-15",
+    "publishedAt": "2026-12-15T13:11:40.856339+00:00",
+    "postUrn": "urn:li:ugcPost:7538591609899360256",
+    "lane": "carousel",
+    "topic": "AI Agents Need Explicit App-Level Permission to Act",
+    "subtopic": "OS and platform gatekeeping of agent access",
+    "hook": "Your AI agent is not limited by intelligence.",
+    "caption": "Your AI agent is not limited by intelligence.\n\nIt is limited by what it is allowed to touch.\n\nTwo things surfaced in the same news window recently.\n\nmacOS changed its accessibility permissions and broke a batch of desktop apps that relied on that access.\n\nThe UK CMA ordered WhatsApp to let competing agents operate on the platform instead of blocking them.\n\nDifferent companies, different reasons, same underlying pattern.\n\nAgent capability is bottlenecked by access grants, not model quality.\n\nHere is what that looks like in practice:\n\nAn agent needs to read a calendar.\nThat requires an OS-level permission.\n\nAn agent needs to act inside WhatsApp, Slack, or a CRM.\nThat requires the platform to allow third-party automation at all.\n\nAn agent needs to pull data from an app.\nThat requires an API the vendor hasn't restricted yet.\n\nAt every step, the ceiling is set by someone else's permission system, not by how good the underlying model is.\n\nThat's the part that breaks production agents fast. A permission change on the platform side can disable a working agent overnight, with zero changes to the agent itself.\n\nRegulation is starting to shape this directly. The CMA ruling on WhatsApp is effectively a decision about who gets to build agents on top of a platform at all.\n\nIf you're designing an agent system right now, the model choice matters less than mapping out every permission and access point the agent depends on to function.\n\nI broke this down in more detail in the carousel, including where these dependencies usually get missed.\n\nWhat's the one permission or access point your agent setup quietly depends on?",
+    "imagePrompt": null,
+    "imagePath": null,
+    "documentPath": "/home/runner/work/linkedin-agent/linkedin-agent/carousels/2026-12-15/carousel.pdf",
+    "videoPath": null,
+    "videoStyle": null,
+    "sources": [
+      {
+        "platform": "hackernews",
+        "url": "https://www.recall.ai/blog/ax-app-access",
+        "velocity": 4.25
+      },
+      {
+        "platform": "news",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUVYxREY2cU0zSTIwNVJEZ3lWdExxYkltalRwUC1Vb0NsTXMxLUNlQ3JHYU41Sm5fRXBnd1RBTUY4MklZcE5RQjIzbDdHeVduX2h3eGxBRm41RVlqNHhqaS1vU0JuMmlLamhTWDdiMnY4bUVKc2pndmMzdnN5M083bl9leHFfMEs4ZkUwSHY0dmJpVEE2cG9Ld3dCNVowaTlzaHhUSzZSaHRJMDhSdVE?oc=5",
+        "velocity": 20.0
+      }
+    ],
+    "status": "published"
   }
 ]

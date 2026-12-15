@@ -215,5 +215,12 @@
     "visual": "Automation does not fix a workflow nobody agreed on",
     "structure": "",
     "at": "2026-12-15T03:06:45.103089+00:00"
+  },
+  {
+    "topic": "AI Agents Need Explicit App-Level Permission to Act",
+    "hook": "Your AI agent is not limited by intelligence.",
+    "visual": "A single closed door with a keypad lock, photographed in flat editorial lighting, with a faint shadow of a hand reaching toward it from the other side. No screens, no glow, just a literal locked door as the metaphor for access gatekeeping.",
+    "structure": "Contrarian observation → Evidence → Implication",
+    "at": "2026-12-15T13:11:40.863374+00:00"
   }
 ]
