@@ -3468,5 +3468,22 @@
       }
     ],
     "status": "published"
+  },
+  {
+    "date": "2026-12-15",
+    "publishedAt": "2026-12-15T03:06:45.096464+00:00",
+    "postUrn": "urn:li:share:7538439374435209216",
+    "lane": "post",
+    "topic": "approval bottlenecks slowing deals",
+    "subtopic": null,
+    "hook": "Automation does not fix a workflow nobody agreed on",
+    "caption": "Your sales team is not slow.\n\nThe approvals are.\n\nI've watched companies automate the easy 80 percent and leave the slow part untouched.\n\nThe real issue is this:\n\nA deal needs a discount.\n\nSomeone emails a manager.\n\nThe manager is in a meeting.\n\nSomeone follows up a day later.\n\nThe prospect has already gone quiet.\n\nEvery one of those steps looks small on its own.\n\nTogether they add days to a deal that should close in hours.\n\nThe fix is not more automation.\n\nIt's deciding who can approve what, without waiting on a person who isn't available.\n\nBuild the rule once, let the workflow apply it every time.\n\nWhere does a deal usually stall waiting on someone's approval in your pipeline?",
+    "imagePrompt": null,
+    "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-15-quote-approval-bottlenecks-slowing-deals.png",
+    "documentPath": null,
+    "videoPath": null,
+    "videoStyle": null,
+    "sources": [],
+    "status": "published"
   }
 ]
