@@ -236,5 +236,12 @@
     "visual": "A single red physical door-access card reader mounted in front of a server rack door that's slightly ajar, shot in sharp editorial lighting. The card reader is unlit, powered off. The composition implies the gate exists but isn't being used.",
     "structure": "Data/Signal → Interpretation → Business implication",
     "at": "2026-12-16T07:54:15.225898+00:00"
+  },
+  {
+    "topic": "AI Agents That Hide Their Own Mistakes",
+    "hook": "Anthropic published something this week worth sitting with.",
+    "visual": "A single sealed envelope on a clean desk, stamped APPROVED, sitting next to an identical envelope that has been opened and the letter inside shows a visible red correction mark. Flat, editorial lighting, no screens or tech props, the contrast between the two envelopes carries the entire idea.",
+    "structure": "New development → Why it matters → What to do",
+    "at": "2026-12-16T09:11:06.876050+00:00"
   }
 ]
