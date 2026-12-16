@@ -3536,5 +3536,22 @@
       }
     ],
     "status": "published"
+  },
+  {
+    "date": "2026-12-16",
+    "publishedAt": "2026-12-16T02:45:42.878353+00:00",
+    "postUrn": "urn:li:share:7538796469403828225",
+    "lane": "post",
+    "topic": "AI quote",
+    "subtopic": null,
+    "hook": "Automation does not fix a workflow nobody agreed on",
+    "caption": "Most follow-up problems are not speed problems.\n\nThey are agreement problems.\n\nI've watched sales teams and ops teams build automation on top of a process nobody actually signed off on.\n\nThe real issue is this:\n\nA lead comes in.\n\nSales thinks ops owns the next step.\n\nOps thinks sales owns the next step.\n\nNobody checks until the lead has gone quiet.\n\nEvery handoff like this gets automated eventually, speed or no speed, the confusion just moves faster.\n\nThe fix is not another tool.\n\nIt is one written answer to who owns each step, before anything gets built on top of it.\n\nWhere in your process does ownership actually get decided, or does everyone just assume someone else has it?",
+    "imagePrompt": null,
+    "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-16-quote-quote.png",
+    "documentPath": null,
+    "videoPath": null,
+    "videoStyle": null,
+    "sources": [],
+    "status": "published"
   }
 ]

@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-16",
+  "lane": "post",
+  "status": "published",
+  "topic": "AI quote",
+  "caption": "Most follow-up problems are not speed problems.\n\nThey are agreement problems.\n\nI've watched sales teams and ops teams build automation on top of a process nobody actually signed off on.\n\nThe real issue is this:\n\nA lead comes in.\n\nSales thinks ops owns the next step.\n\nOps thinks sales owns the next step.\n\nNobody checks until the lead has gone quiet.\n\nEvery handoff like this gets automated eventually, speed or no speed, the confusion just moves faster.\n\nThe fix is not another tool.\n\nIt is one written answer to who owns each step, before anything gets built on top of it.\n\nWhere in your process does ownership actually get decided, or does everyone just assume someone else has it?",
+  "hook": "Automation does not fix a workflow nobody agreed on",
+  "imageConcept": "Automation does not fix a workflow nobody agreed on",
+  "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-16-quote-quote.png",
+  "imageStatus": "quote card",
+  "gate": "passed",
+  "firstComment": "The part I find most interesting is how often this gets labeled a tooling problem when it is really a decision nobody made out loud. Curious how other people have forced that conversation to happen before automating anything.",
+  "sources": [],
+  "replies": [],
+  "whyNow": "quote lane",
+  "postUrn": "urn:li:share:7538796469403828225"
+}
