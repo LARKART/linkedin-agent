@@ -3616,5 +3616,38 @@
     "videoStyle": null,
     "sources": [],
     "status": "published"
+  },
+  {
+    "date": "2026-12-17",
+    "publishedAt": "2026-12-17T20:59:00.504470+00:00",
+    "postUrn": "urn:li:ugcPost:7539433994262728704",
+    "lane": "carousel",
+    "topic": "Model cost tiering now visible at the API layer",
+    "subtopic": "Flash/Nano model releases pricing judgment vs commodity reasoning",
+    "hook": "Mistral just shipped Nano and Flash alongside its larger model.",
+    "caption": "Mistral just shipped Nano and Flash alongside its larger model.\n\nSame story as the other labs. Cheap, fast models for volume. Expensive models for the hard calls.\n\nThis is not really a pricing update.\n\nIt is vendors admitting what most agent workflows already need: tiers, not a single model for everything.\n\nMost steps in a workflow are not hard.\n\nParsing a field.\n\nFormatting a response.\n\nClassifying intent.\n\nChecking a value against a rule.\n\nNone of that needs frontier reasoning. It needs speed and a low bill.\n\nThe few steps that do need judgment, ambiguous input, multi-step reasoning, edge cases, still need the stronger model.\n\nThe mistake is picking one model for the whole pipeline instead of building a router that decides per task.\n\nNano or Flash for the routine steps. Escalate only when the task earns it.\n\nThat's the actual architecture decision. Not which model logo you prefer.\n\nWhere in your current workflow is a frontier model doing a job a cheaper one could handle?",
+    "imagePrompt": null,
+    "imagePath": null,
+    "documentPath": "/home/runner/work/linkedin-agent/linkedin-agent/carousels/2026-12-17/carousel.pdf",
+    "videoPath": null,
+    "videoStyle": null,
+    "sources": [
+      {
+        "platform": "hackernews",
+        "url": "https://mistral.ai/news/mistral-5/",
+        "velocity": 395.97
+      },
+      {
+        "platform": "hackernews",
+        "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+        "velocity": 67.88
+      },
+      {
+        "platform": "hackernews",
+        "url": "https://docs.mistral.ai/models/mistral-5-flash",
+        "velocity": 36.4
+      }
+    ],
+    "status": "published"
   }
 ]
