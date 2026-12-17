@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-17",
+  "lane": "post",
+  "status": "published",
+  "topic": "AI quote",
+  "caption": "Your follow-up process is not broken.\n\nNobody actually owns it.\n\nI've watched sales teams build elaborate automations on top of a process three different people describe three different ways.\n\nThe real issue is this:\n\nA lead replies to an email.\n\nSomeone forwards it to sales.\n\nSales assumes marketing already logged it.\n\nMarketing assumes sales will follow up.\n\nThe automation runs perfectly the whole time.\n\nIt just automates the gap nobody noticed.\n\nEvery handoff like this quietly decides who actually talks to the lead first.\n\nThe fix isn't more automation.\n\nIt's one person who owns the process end to end, before you wire anything together.\n\nWho actually owns your follow-up process right now, start to finish?",
+  "hook": "Automation does not fix a workflow that nobody agreed on",
+  "imageConcept": "Automation does not fix a workflow that nobody agreed on",
+  "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-17-quote-quote.png",
+  "imageStatus": "quote card",
+  "gate": "passed",
+  "firstComment": "The uncomfortable part is this usually isn't a tooling gap, it's that nobody wanted to be the one accountable for the full handoff. Curious how your team decided who owns that end to end.",
+  "sources": [],
+  "replies": [],
+  "whyNow": "quote lane",
+  "postUrn": "urn:li:share:7539327809337344001"
+}
