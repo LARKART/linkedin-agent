@@ -3649,5 +3649,43 @@
       }
     ],
     "status": "published"
+  },
+  {
+    "date": "2026-12-17",
+    "publishedAt": "2026-12-17T23:26:58.473813+00:00",
+    "postUrn": "urn:li:ugcPost:7539471231352356864",
+    "lane": "video",
+    "topic": "Model cost tiering goes mainstream with new Nano/Flash releases",
+    "subtopic": "Mistral 5 Nano and Flash launch alongside DeepSeek Flash coding gains",
+    "hook": "One AI model for everything was never going to last.",
+    "caption": "One AI model for everything was never going to last.\n\nMistral just released Nano and Flash alongside their bigger models. DeepSeek Flash is climbing coding benchmarks at the same time.\n\nSame pattern from two different labs in the same week.\n\nThe pattern is this:\n\nMost of what an agent does is routine.\n\nClassify a message.\n\nExtract a field.\n\nFormat a response.\n\nCheck a condition.\n\nOnly a small slice of the work needs heavy reasoning.\n\nRunning all of it through one expensive model costs money on every single step, even the ones that don't need the extra reasoning.\n\nProviders are now building for that directly. Cheap, fast tiers for the routine steps. Heavier models reserved for the parts that actually require judgment.\n\nThat's not a pricing update. That's a signal about how agent systems should be architected going forward.\n\nIf you're building workflows right now, which steps in them actually need the expensive model, and which ones are just running on it by default?",
+    "imagePrompt": null,
+    "imagePath": null,
+    "documentPath": null,
+    "videoPath": "/home/runner/work/linkedin-agent/linkedin-agent/videos/2026-12-17/model-cost-tiering-goes-mainstream-with-/model-cost-tiering-goes-mainstream-with--narrated.mp4",
+    "videoStyle": "narrated",
+    "sources": [
+      {
+        "platform": "hackernews",
+        "url": "https://mistral.ai/news/mistral-5/",
+        "velocity": 300.14
+      },
+      {
+        "platform": "hackernews",
+        "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+        "velocity": 45.83
+      },
+      {
+        "platform": "hackernews",
+        "url": "https://docs.mistral.ai/models/mistral-5-flash",
+        "velocity": 20.25
+      },
+      {
+        "platform": "hackernews",
+        "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+        "velocity": 8.13
+      }
+    ],
+    "status": "published"
   }
 ]
