@@ -3687,5 +3687,22 @@
       }
     ],
     "status": "published"
+  },
+  {
+    "date": "2026-12-18",
+    "publishedAt": "2026-12-18T13:35:14.671656+00:00",
+    "postUrn": "urn:li:share:7539684704837607425",
+    "lane": "post",
+    "topic": "automation needs human ownership",
+    "subtopic": null,
+    "hook": "Automations do not fail quietly",
+    "caption": "Your follow up system is not broken.\n\nNobody owns it.\n\nI've watched sales teams build a perfect sequence, celebrate it in a meeting, then let it rot within a month.\n\nThe real issue is this:\n\nA lead replies on a Friday.\n\nThe rep is off.\n\nThe CRM logs it but nobody's watching the CRM.\n\nMonday comes and three other leads buried it.\n\nBy the time someone notices, the lead already booked with a competitor.\n\nEvery one of those steps looks fine on paper.\n\nNo errors. No broken integration. Just silence.\n\nThe fix isn't more automation.\n\nIt's assigning a human who checks the system daily, even when it's working.\n\nSoftware can move the lead forward.\n\nIt can't notice when it stalls.\n\nWho actually checks your follow up system on a slow week?",
+    "imagePrompt": null,
+    "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-18-quote-automation-needs-human-ownership.png",
+    "documentPath": null,
+    "videoPath": null,
+    "videoStyle": null,
+    "sources": [],
+    "status": "published"
   }
 ]

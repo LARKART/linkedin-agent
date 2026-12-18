@@ -236,5 +236,12 @@
     "visual": "A set of wrenches laid out from smallest to largest on a clean workbench, each one labeled with a small handwritten price tag, suggesting tools sized to the job rather than one tool used for everything",
     "structure": "New development → Why it matters → What to do",
     "at": "2026-12-17T23:26:58.478861+00:00"
+  },
+  {
+    "topic": "automation needs human ownership",
+    "hook": "Automations do not fail quietly",
+    "visual": "Automations do not fail quietly",
+    "structure": "",
+    "at": "2026-12-18T13:35:14.678779+00:00"
   }
 ]
