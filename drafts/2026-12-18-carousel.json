@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-18",
+  "lane": "carousel",
+  "status": "published",
+  "topic": "AI agents performing better with constrained autonomy",
+  "subtopic": "Scoping agent authority instead of maximizing autonomy",
+  "whyNow": "TechTarget piece and OpenAI's new oversight-measurement framework both landed within hours of each other, pointing at the same operational insight gaining traction right now.",
+  "sources": [
+    {
+      "platform": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNWNYYWZfMk9yVEZZMlFXbGJsZ00tVzBsMHFqZzFxMVdveldFbkZpT3ByMS1vRVhPcmNhZThNT1FxY2MxNlZzTm85MUZYZGROUEo1Mm1GZ0RMNElqV3NMUkloRG1ockRaandGMGlydGtnVmg0dXFxa0VxRGFEeG11SG03bktRMlhGaEZXTFZoMA?oc=5",
+      "velocity": 5.11
+    },
+    {
+      "platform": "news",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UVU9FRk1kbGJ3cS0yVk9OcXhDT05ZX3NsUWt5cDdiNXh3cWp1N3h6MU1lRHgtUU1GYWNFbkJnN0ZReGdhbmlrdXh0S0dEai1EWThVYnlSTEdSc3pxbDUwUEV6YmhFOHc?oc=5",
+      "velocity": 12.81
+    }
+  ],
+  "replies": [],
+  "notes": [],
+  "documentPath": "/home/runner/work/linkedin-agent/linkedin-agent/carousels/2026-12-18/carousel.pdf",
+  "title": "Why Narrower AI Agents Are Outperforming Broader Ones",
+  "slideReview": {
+    "pass": true,
+    "problems": []
+  },
+  "caption": "Your AI agent doesn't need more freedom.\n\nIt needs a smaller job.\n\nA TechTarget piece and a new OpenAI oversight framework both landed this week making the same point from different angles: agents perform better when their autonomy is scoped down, not opened up.\n\nNot a smarter model. Not more tools. Fewer decision branches.\n\nThe pattern shows up the same way every time someone hands an agent too much room to operate:\n\nStep one, the agent gets a broad goal instead of a defined task.\n\nStep two, it's given access to every tool in the stack, not just the ones the task needs.\n\nStep three, there's no checkpoint before it acts, just a result at the end.\n\nStep four, when it goes wrong, nobody can tell which decision caused it.\n\nEach step adds a place where things can drift, and drift is expensive to trace backward.\n\nThe fix isn't complicated.\n\nScope the task before you scope the model.\n\nLimit tool access on purpose, not by default.\n\nPut a human checkpoint where the decision actually matters, not everywhere.\n\nI broke this down slide by slide in the carousel, including where most teams put the checkpoint in the wrong place.\n\nWhat's your agent currently allowed to do that it probably shouldn't be?",
+  "hook": "Your AI agent doesn't need more freedom.",
+  "structure": "Contrarian observation → Evidence → Lesson",
+  "imageConcept": "A single door with four locks on it, but only one key visible on a hook beside it. Clean editorial lighting, minimal set design, no text except maybe a small handwritten label on the key. The visual metaphor: access should be deliberate and limited, not all keys available at once.",
+  "gate": "passed",
+  "postUrn": "urn:li:ugcPost:7539796070227173376"
+}
