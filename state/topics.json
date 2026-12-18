@@ -243,5 +243,12 @@
     "visual": "A single door with four locks on it, but only one key visible on a hook beside it. Clean editorial lighting, minimal set design, no text except maybe a small handwritten label on the key. The visual metaphor: access should be deliberate and limited, not all keys available at once.",
     "structure": "Contrarian observation → Evidence → Lesson",
     "at": "2026-12-18T20:57:46.247394+00:00"
+  },
+  {
+    "topic": "AI model cost and capability tiers from Gemini Helium and GPT-Live-1.2",
+    "hook": "Not every step in a workflow needs the same model.",
+    "visual": "A single assembly line shown from above, split into three visibly different stations: a cheap plastic tray with simple stamped parts, a mid-weight wooden workbench with hand tools, and a small glass-walled quality control booth with a single inspector checking one item closely. No people, no screens, no robots. The contrast in materials and scale at each station visually represents matching the right tool to the right step in a process.",
+    "structure": "Problem → Unexpected insight → Practical takeaway",
+    "at": "2026-12-18T23:15:09.930359+00:00"
   }
 ]

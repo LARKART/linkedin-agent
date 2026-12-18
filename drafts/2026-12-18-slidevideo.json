@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-18",
+  "lane": "slidevideo",
+  "status": "published",
+  "topic": "AI model cost and capability tiers from Gemini Helium and GPT-Live-1.2",
+  "subtopic": "Simultaneous frontier model releases signal pricing and capability segmentation",
+  "whyNow": "Gemini Helium and GPT-Live-1.2 both launched within hours of each other and are generating high comment velocity, showing the market is actively debating which model tier fits which task",
+  "sources": [
+    {
+      "platform": "hackernews",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "velocity": 287.01
+    },
+    {
+      "platform": "hackernews",
+      "url": "https://aistudio.google.com/docs/whats-new-gemini-helium",
+      "velocity": 6.37
+    },
+    {
+      "platform": "hackernews",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "velocity": 120.15
+    }
+  ],
+  "replies": [],
+  "notes": [],
+  "caption": "Not every step in a workflow needs the same model.\n\nThat is the real question these new releases put in front of businesses.\n\nWhen I design an agent workflow, I don't pick one model and run everything through it.\n\nI look at each step separately:\n\nClassifying an inbound lead. Cheap, fast model. The task is simple pattern matching.\n\nWriting a follow-up email draft. Mid-tier model. It needs tone and context, not deep reasoning.\n\nDeciding whether a contract clause needs a human review. Expensive model. Judgment calls cost more because being wrong costs more.\n\nThe mistake I see most often is using one model for the whole pipeline, usually the expensive one, because it feels safer.\n\nThat approach burns budget on steps that never needed heavy reasoning in the first place.\n\nThe fix is routing, not picking a favorite:\n\nCheap models for classification and extraction.\n\nMid-tier models for drafting and summarizing.\n\nExpensive models only where a wrong answer is costly.\n\nWhich step in your current workflow is using more model than it actually needs?",
+  "hook": "Not every step in a workflow needs the same model.",
+  "structure": "Problem → Unexpected insight → Practical takeaway",
+  "imageConcept": "A single assembly line shown from above, split into three visibly different stations: a cheap plastic tray with simple stamped parts, a mid-weight wooden workbench with hand tools, and a small glass-walled quality control booth with a single inspector checking one item closely. No people, no screens, no robots. The contrast in materials and scale at each station visually represents matching the right tool to the right step in a process.",
+  "gate": "passed",
+  "videoPath": "/home/runner/work/linkedin-agent/linkedin-agent/videos/2026-12-18/ai-model-cost-and-capability-tiers-from--slidevideo.mp4",
+  "videoStatus": "generated (slide video, narrated)",
+  "videoStyle": "slides",
+  "postUrn": "urn:li:ugcPost:7539830647448838144"
+}

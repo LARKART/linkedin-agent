@@ -3732,5 +3732,38 @@
       }
     ],
     "status": "published"
+  },
+  {
+    "date": "2026-12-18",
+    "publishedAt": "2026-12-18T23:15:09.924994+00:00",
+    "postUrn": "urn:li:ugcPost:7539830647448838144",
+    "lane": "slidevideo",
+    "topic": "AI model cost and capability tiers from Gemini Helium and GPT-Live-1.2",
+    "subtopic": "Simultaneous frontier model releases signal pricing and capability segmentation",
+    "hook": "Not every step in a workflow needs the same model.",
+    "caption": "Not every step in a workflow needs the same model.\n\nThat is the real question these new releases put in front of businesses.\n\nWhen I design an agent workflow, I don't pick one model and run everything through it.\n\nI look at each step separately:\n\nClassifying an inbound lead. Cheap, fast model. The task is simple pattern matching.\n\nWriting a follow-up email draft. Mid-tier model. It needs tone and context, not deep reasoning.\n\nDeciding whether a contract clause needs a human review. Expensive model. Judgment calls cost more because being wrong costs more.\n\nThe mistake I see most often is using one model for the whole pipeline, usually the expensive one, because it feels safer.\n\nThat approach burns budget on steps that never needed heavy reasoning in the first place.\n\nThe fix is routing, not picking a favorite:\n\nCheap models for classification and extraction.\n\nMid-tier models for drafting and summarizing.\n\nExpensive models only where a wrong answer is costly.\n\nWhich step in your current workflow is using more model than it actually needs?",
+    "imagePrompt": null,
+    "imagePath": null,
+    "documentPath": null,
+    "videoPath": "/home/runner/work/linkedin-agent/linkedin-agent/videos/2026-12-18/ai-model-cost-and-capability-tiers-from--slidevideo.mp4",
+    "videoStyle": "slides",
+    "sources": [
+      {
+        "platform": "hackernews",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "velocity": 287.01
+      },
+      {
+        "platform": "hackernews",
+        "url": "https://aistudio.google.com/docs/whats-new-gemini-helium",
+        "velocity": 6.37
+      },
+      {
+        "platform": "hackernews",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+        "velocity": 120.15
+      }
+    ],
+    "status": "published"
   }
 ]
