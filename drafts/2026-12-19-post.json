@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-19",
+  "lane": "post",
+  "status": "published",
+  "topic": "ownership over automation speed",
+  "caption": "Your sales team is not slow.\n\nTheir handoffs are.\n\nI've watched teams celebrate a new CRM launch, then watch leads sit untouched for days anyway.\n\nThe real issue is this:\n\nA lead comes in.\n\nIt sits in a shared inbox.\n\nSomeone forwards it to sales.\n\nSales checks if it's already in the CRM.\n\nSomeone finally reaches out, two days later.\n\nEvery one of those steps is a place where interest quietly dies.\n\nThe fix isn't a better tool.\n\nIt's removing the handoffs entirely, so the lead moves itself from form to CRM to notification without a human in the middle.\n\nWhere does a lead currently wait on a person in your process?",
+  "hook": "Automation does not fix a workflow nobody owns",
+  "imageConcept": "Automation does not fix a workflow nobody owns",
+  "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-19-quote-ownership-over-automation-speed.png",
+  "imageStatus": "quote card",
+  "gate": "passed",
+  "firstComment": "The part people miss is that most of these handoffs were never designed, they just accumulated over time as teams grew. Curious what the oldest, most outdated handoff in your process is right now.",
+  "sources": [],
+  "replies": [],
+  "whyNow": "quote lane",
+  "postUrn": "urn:li:share:7540036958329208833"
+}

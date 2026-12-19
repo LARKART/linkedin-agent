@@ -1,19 +1,5 @@
 [
   {
-    "topic": "When AI agents work faster but trust evaporates",
-    "hook": "An agent running unsupervised is not the same as an agent running unmonitored.",
-    "visual": "A single ledger or logbook open on a desk next to a laptop mid-automation, one column stamped 'approved' in red ink, the rest blank. Overhead editorial light, no screens glowing, no abstract tech elements. The visual metaphor is the audit trail itself, not the AI.",
-    "structure": "Contrarian observation → Evidence → Lesson",
-    "at": "2026-12-04T23:40:23.786734+00:00"
-  },
-  {
-    "topic": "AI coding agents writing software with no human in the loop",
-    "hook": "Someone had an AI agent write a full 3D game in assembly code for a computer from the 1980s.",
-    "visual": "A single CRT monitor on a plain desk displaying a wireframe 3D game scene, next to a stack of yellowed 1980s hardware manuals still shrink-wrapped, shot in flat editorial lighting with no other objects in frame",
-    "structure": "New development → Why it matters → What to do",
-    "at": "2026-12-05T02:10:06.172541+00:00"
-  },
-  {
     "topic": "process mapping before automation",
     "hook": "Automation does not fix a workflow nobody understands yet",
     "visual": "Automation does not fix a workflow nobody understands yet",
@@ -250,5 +236,12 @@
     "visual": "A single assembly line shown from above, split into three visibly different stations: a cheap plastic tray with simple stamped parts, a mid-weight wooden workbench with hand tools, and a small glass-walled quality control booth with a single inspector checking one item closely. No people, no screens, no robots. The contrast in materials and scale at each station visually represents matching the right tool to the right step in a process.",
     "structure": "Problem → Unexpected insight → Practical takeaway",
     "at": "2026-12-18T23:15:09.930359+00:00"
+  },
+  {
+    "topic": "ownership over automation speed",
+    "hook": "Automation does not fix a workflow nobody owns",
+    "visual": "Automation does not fix a workflow nobody owns",
+    "structure": "",
+    "at": "2026-12-19T12:54:58.474903+00:00"
   }
 ]
