@@ -243,5 +243,12 @@
     "visual": "A single door with three separate locks of different sizes mounted on it, side by side, shot in clean editorial light. The smallest lock is a simple latch, the middle one a keyed deadbolt, the largest a heavy vault-style bolt. No people, no screens, just the door and the three mechanisms, communicating tiered levels of access without any tech or robot imagery.",
     "structure": "Data/Signal → Interpretation → Business implication",
     "at": "2026-12-19T20:03:29.872809+00:00"
+  },
+  {
+    "topic": "Coding agents burning tokens on redundant context",
+    "hook": "Your coding agent is not slow because the model is weak.",
+    "visual": "An architect's blueprint table where someone has drawn a floor plan once in pencil, but a second person is tracing over the exact same lines again with a fresh sheet of tracing paper on top, repeating the outline instead of building on it.",
+    "structure": "Contrarian observation → Evidence → Lesson",
+    "at": "2026-12-19T22:52:05.046332+00:00"
   }
 ]

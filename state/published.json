@@ -3805,5 +3805,28 @@
       }
     ],
     "status": "published"
+  },
+  {
+    "date": "2026-12-19",
+    "publishedAt": "2026-12-19T22:52:05.040971+00:00",
+    "postUrn": "urn:li:ugcPost:7540187224722677760",
+    "lane": "video",
+    "topic": "Coding agents burning tokens on redundant context",
+    "subtopic": "Reducing coding agent token costs with code graphs",
+    "hook": "Your coding agent is not slow because the model is weak.",
+    "caption": "Your coding agent is not slow because the model is weak.\n\nIt is slow because it keeps re-reading the same files to remember what it already read ten minutes ago.\n\nI keep seeing this pattern in agentic coding setups.\n\nThe agent gets a task.\nIt opens a file to understand a function.\nThen it opens three more files to understand what calls that function.\nThen it re-opens the first file again because the context window dropped it.\nThen it does this again for the next task, on the same repo, from scratch.\n\nThe real issue is this:\n\nmost coding agents have no persistent map of the codebase.\nEvery session starts cold.\nEvery task re-derives structure that was already figured out an hour ago.\n\nThe cost shows up at every step.\nMore tokens per task.\nMore latency per task.\nMore chances for the agent to lose the thread on a large repo.\n\nGoogle just open-sourced a tool aimed at exactly this problem, giving agents a way to query the structure of a codebase instead of re-reading it file by file.\n\nThat is a sign of where this is heading.\nToken efficiency stops being a prompt engineering trick and starts being infrastructure, the same way caching and indexing became infrastructure for regular software.\n\nIf you're running coding agents on a repo of real size, where is most of your token spend going right now, new reasoning or re-reading old context?",
+    "imagePrompt": null,
+    "imagePath": null,
+    "documentPath": null,
+    "videoPath": "/home/runner/work/linkedin-agent/linkedin-agent/videos/2026-12-19/coding-agents-burning-tokens-on-redundan/coding-agents-burning-tokens-on-redundan.mp4",
+    "videoStyle": "animated",
+    "sources": [
+      {
+        "platform": "hackernews",
+        "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+        "velocity": 26.38
+      }
+    ],
+    "status": "published"
   }
 ]

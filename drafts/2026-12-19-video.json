@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-19",
+  "lane": "video",
+  "status": "published",
+  "topic": "Coding agents burning tokens on redundant context",
+  "subtopic": "Reducing coding agent token costs with code graphs",
+  "whyNow": "Google just released an open-source tool specifically targeting this problem, signaling that token efficiency in coding agents is becoming infrastructure, not a side optimization",
+  "sources": [
+    {
+      "platform": "hackernews",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "velocity": 26.38
+    }
+  ],
+  "replies": [],
+  "notes": [],
+  "caption": "Your coding agent is not slow because the model is weak.\n\nIt is slow because it keeps re-reading the same files to remember what it already read ten minutes ago.\n\nI keep seeing this pattern in agentic coding setups.\n\nThe agent gets a task.\nIt opens a file to understand a function.\nThen it opens three more files to understand what calls that function.\nThen it re-opens the first file again because the context window dropped it.\nThen it does this again for the next task, on the same repo, from scratch.\n\nThe real issue is this:\n\nmost coding agents have no persistent map of the codebase.\nEvery session starts cold.\nEvery task re-derives structure that was already figured out an hour ago.\n\nThe cost shows up at every step.\nMore tokens per task.\nMore latency per task.\nMore chances for the agent to lose the thread on a large repo.\n\nGoogle just open-sourced a tool aimed at exactly this problem, giving agents a way to query the structure of a codebase instead of re-reading it file by file.\n\nThat is a sign of where this is heading.\nToken efficiency stops being a prompt engineering trick and starts being infrastructure, the same way caching and indexing became infrastructure for regular software.\n\nIf you're running coding agents on a repo of real size, where is most of your token spend going right now, new reasoning or re-reading old context?",
+  "hook": "Your coding agent is not slow because the model is weak.",
+  "structure": "Contrarian observation → Evidence → Lesson",
+  "imageConcept": "An architect's blueprint table where someone has drawn a floor plan once in pencil, but a second person is tracing over the exact same lines again with a fresh sheet of tracing paper on top, repeating the outline instead of building on it.",
+  "gate": "passed",
+  "videoPath": "/home/runner/work/linkedin-agent/linkedin-agent/videos/2026-12-19/coding-agents-burning-tokens-on-redundan/coding-agents-burning-tokens-on-redundan.mp4",
+  "videoStatus": "generated (motion)",
+  "videoStyle": "animated",
+  "postUrn": "urn:li:ugcPost:7540187224722677760"
+}
