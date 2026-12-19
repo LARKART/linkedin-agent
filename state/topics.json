@@ -1,12 +1,5 @@
 [
   {
-    "topic": "process mapping before automation",
-    "hook": "Automation does not fix a workflow nobody understands yet",
-    "visual": "Automation does not fix a workflow nobody understands yet",
-    "structure": "",
-    "at": "2026-12-05T16:03:52.044098+00:00"
-  },
-  {
     "topic": "Agent memory design patterns",
     "hook": "Your agent doesn't have a memory problem.",
     "visual": "A single overstuffed filing cabinet drawer, papers jammed in with sticky-note labels taped over older labels taped over even older labels, shot in flat editorial light against a plain wall, nothing futuristic, just the visual mess of patched-together rules.",
@@ -243,5 +236,12 @@
     "visual": "Automation does not fix a workflow nobody owns",
     "structure": "",
     "at": "2026-12-19T12:54:58.474903+00:00"
+  },
+  {
+    "topic": "AI agents asking for permission tens of thousands of times a day",
+    "hook": "One agent asked for permission 61,000 times in a single day.",
+    "visual": "A single door with three separate locks of different sizes mounted on it, side by side, shot in clean editorial light. The smallest lock is a simple latch, the middle one a keyed deadbolt, the largest a heavy vault-style bolt. No people, no screens, just the door and the three mechanisms, communicating tiered levels of access without any tech or robot imagery.",
+    "structure": "Data/Signal → Interpretation → Business implication",
+    "at": "2026-12-19T20:03:29.872809+00:00"
   }
 ]

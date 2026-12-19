@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-19",
+  "lane": "carousel",
+  "status": "published",
+  "topic": "AI agents asking for permission tens of thousands of times a day",
+  "subtopic": "approval gates and permission fatigue at scale",
+  "whyNow": "Fresh news story (under 3 hours) directly quantifying a problem the audience already cares about: how much autonomy to give agents and where to put guardrails.",
+  "sources": [
+    {
+      "platform": "news",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbTAzQ0V6bU12ZkRuZUF2VGxpWmRaWjJ2cGkybFprOEM5djRjak04S0I3bnZOMUp2TWdDa084SWpZTTlEQk4zWWdDUUxOcEpHMlhITDNvRDR0RTRTZjVLZHZYUnJ4UFVyay1FLUNYQzlyV0dZd1pnaXMwLTgtclNUWHE4N2Jndw?oc=5",
+      "velocity": 4.94
+    }
+  ],
+  "replies": [],
+  "notes": [],
+  "documentPath": "/home/runner/work/linkedin-agent/linkedin-agent/carousels/2026-12-19/carousel.pdf",
+  "title": "Your AI Agent Doesn't Need More Approval Clicks",
+  "slideReview": {
+    "pass": true,
+    "problems": []
+  },
+  "caption": "One agent asked for permission 61,000 times in a single day.\n\nThat number came out of a report on Anthropic's own agent usage this week.\n\nIt's not a bug. It's what happens when you give an agent real autonomy and only one lever to control it: approve or deny.\n\nI run into a version of this every time I design human-in-the-loop guardrails for an agent build.\n\nThe pattern looks like this:\n\nYou start with one gate. Every action stops and waits for a human.\n\nThe agent starts doing real work, more actions per hour than any person would ever take.\n\nThe approvals pile up.\n\nThe human reviewing them stops reading closely and starts clicking approve out of habit.\n\nNow the one safeguard you built is just friction with no judgment behind it.\n\nThe real issue is this:\n\nNot every action carries the same risk.\n\nReading a file and deleting a record are not the same decision.\n\nSending an internal Slack message and sending an email to a client are not the same decision.\n\nTreating them the same is what causes the fatigue, not the agent's behavior.\n\nThe fix is scope, not more clicks.\n\nLow consequence actions run on their own.\n\nMedium consequence actions get logged and reviewed in batches.\n\nHigh consequence actions are the only ones that stop and wait for a person.\n\nI broke down what that tiering actually looks like in the carousel, worth a look if you're building anything agent-driven right now.\n\nIf you're running agents in your business, what's the one action you'd never want to auto-approve?",
+  "hook": "One agent asked for permission 61,000 times in a single day.",
+  "structure": "Data/Signal → Interpretation → Business implication",
+  "imageConcept": "A single door with three separate locks of different sizes mounted on it, side by side, shot in clean editorial light. The smallest lock is a simple latch, the middle one a keyed deadbolt, the largest a heavy vault-style bolt. No people, no screens, just the door and the three mechanisms, communicating tiered levels of access without any tech or robot imagery.",
+  "gate": "passed",
+  "postUrn": "urn:li:ugcPost:7540144798448414720"
+}
