@@ -1,12 +1,5 @@
 [
   {
-    "topic": "Agent memory design patterns",
-    "hook": "Your agent doesn't have a memory problem.",
-    "visual": "A single overstuffed filing cabinet drawer, papers jammed in with sticky-note labels taped over older labels taped over even older labels, shot in flat editorial light against a plain wall, nothing futuristic, just the visual mess of patched-together rules.",
-    "structure": "Contrarian observation → Evidence → Lesson",
-    "at": "2026-12-06T01:34:11.439560+00:00"
-  },
-  {
     "topic": "Automation exposes broken processes",
     "hook": "Automation does not fix a process, it exposes it",
     "visual": "Automation does not fix a process, it exposes it",
@@ -250,5 +243,12 @@
     "visual": "An architect's blueprint table where someone has drawn a floor plan once in pencil, but a second person is tracing over the exact same lines again with a fresh sheet of tracing paper on top, repeating the outline instead of building on it.",
     "structure": "Contrarian observation → Evidence → Lesson",
     "at": "2026-12-19T22:52:05.046332+00:00"
+  },
+  {
+    "topic": "feedback loops prevent automation mistakes",
+    "hook": "Speed without feedback loops just scales your mistakes faster",
+    "visual": "Speed without feedback loops just scales your mistakes faster",
+    "structure": "",
+    "at": "2026-12-20T13:00:19.373286+00:00"
   }
 ]

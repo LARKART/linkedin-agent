@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-20",
+  "lane": "post",
+  "status": "published",
+  "topic": "feedback loops prevent automation mistakes",
+  "caption": "More tools will not fix your pipeline.\n\nMore visibility will.\n\nI've watched teams bolt on another app every time something slips through, then wonder why the pipeline feels messier than before.\n\nThe real issue is this:\n\nA deal moves forward.\n\nSomeone forgets to update the stage.\n\nSomeone else makes a decision based on old information.\n\nA follow-up gets sent twice, or not at all.\n\nEvery one of those moments looks small on its own.\n\nBut stack them up and nobody actually knows what's true in the pipeline anymore.\n\nThe fix isn't another dashboard.\n\nIt's making the system update itself the moment something actually happens, so the data reflects reality instead of someone's memory.\n\nWhere does your pipeline quietly go out of sync right now?",
+  "hook": "Speed without feedback loops just scales your mistakes faster",
+  "imageConcept": "Speed without feedback loops just scales your mistakes faster",
+  "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-20-quote-feedback-loops-prevent-automation-mistak.png",
+  "imageStatus": "quote card",
+  "gate": "passed",
+  "firstComment": "The part I keep coming back to: most teams don't have a data problem, they have a timing problem, the update happens hours after the moment that mattered. Where does that lag hit you hardest, lead stage, follow-up, or forecasting?",
+  "sources": [],
+  "replies": [],
+  "whyNow": "quote lane",
+  "postUrn": "urn:li:share:7540400690377027584"
+}
