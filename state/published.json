@@ -3873,5 +3873,22 @@
       }
     ],
     "status": "published"
+  },
+  {
+    "date": "2026-12-21",
+    "publishedAt": "2026-12-21T16:32:50.182004+00:00",
+    "postUrn": "urn:li:share:7540816561469767680",
+    "lane": "post",
+    "topic": "automation speeding up broken handoffs",
+    "subtopic": null,
+    "hook": "Automation does not fix a broken handoff, it speeds it up",
+    "caption": "Your CRM is not the problem.\n\nThe handoffs are.\n\nI've watched teams add more fields, more automations, more integrations, and still lose leads in the same spot.\n\nThe real issue is this:\n\nA lead comes in.\n\nSomeone checks an inbox.\n\nSomeone copies it into a sheet.\n\nSomeone else checks the sheet later.\n\nSomeone finally replies, a day or two after the lead actually cared.\n\nEvery handoff is a place where a lead goes cold.\n\nMore tools do not fix that.\n\nThey just move the same manual handoff into a nicer looking dashboard.\n\nFix the handoff first, then automate it.\n\nWhere's the slowest handoff in your sales process right now?",
+    "imagePrompt": null,
+    "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-21-quote-automation-speeding-up-broken-handoffs.png",
+    "documentPath": null,
+    "videoPath": null,
+    "videoStyle": null,
+    "sources": [],
+    "status": "published"
   }
 ]

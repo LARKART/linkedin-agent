@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-21",
+  "lane": "post",
+  "status": "published",
+  "topic": "automation speeding up broken handoffs",
+  "caption": "Your CRM is not the problem.\n\nThe handoffs are.\n\nI've watched teams add more fields, more automations, more integrations, and still lose leads in the same spot.\n\nThe real issue is this:\n\nA lead comes in.\n\nSomeone checks an inbox.\n\nSomeone copies it into a sheet.\n\nSomeone else checks the sheet later.\n\nSomeone finally replies, a day or two after the lead actually cared.\n\nEvery handoff is a place where a lead goes cold.\n\nMore tools do not fix that.\n\nThey just move the same manual handoff into a nicer looking dashboard.\n\nFix the handoff first, then automate it.\n\nWhere's the slowest handoff in your sales process right now?",
+  "hook": "Automation does not fix a broken handoff, it speeds it up",
+  "imageConcept": "Automation does not fix a broken handoff, it speeds it up",
+  "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-21-quote-automation-speeding-up-broken-handoffs.png",
+  "imageStatus": "quote card",
+  "gate": "passed",
+  "firstComment": "The part people miss is that automating a slow handoff just gives you a faster version of the same problem. Curious what everyone's actual bottleneck looks like, is it the first response or the follow up after that?",
+  "sources": [],
+  "replies": [],
+  "whyNow": "quote lane",
+  "postUrn": "urn:li:share:7540816561469767680"
+}

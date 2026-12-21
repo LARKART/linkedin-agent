@@ -1,12 +1,5 @@
 [
   {
-    "topic": "Agent Memory Needs Scale, Not Cleverness",
-    "hook": "Your agent's memory system is probably overbuilt.",
-    "visual": "A single oversized filing cabinet drawer left wide open, completely full of identical unlabeled folders, with one folder pulled halfway out and glowing faintly under a desk lamp, the rest of the room dark. No people, no screens, no tech iconography. The image is about volume and retrieval, not intelligence.",
-    "structure": "Contrarian observation → Evidence → Lesson",
-    "at": "2026-12-06T23:06:41.573462+00:00"
-  },
-  {
     "topic": "Understanding process before automating it",
     "hook": "Automation does not fix a process that nobody understands yet",
     "visual": "Automation does not fix a process that nobody understands yet",
@@ -250,5 +243,12 @@
     "visual": "An overhead editorial photo of an empty office floor with rows of identical desks and chairs, each desk holding a single sticky note passed to the next desk in a visible chain, no people in the chairs, natural light, shot like a workplace documentary still, not staged or futuristic.",
     "structure": "Contrarian observation → Evidence → Lesson",
     "at": "2026-12-20T20:29:40.633597+00:00"
+  },
+  {
+    "topic": "automation speeding up broken handoffs",
+    "hook": "Automation does not fix a broken handoff, it speeds it up",
+    "visual": "Automation does not fix a broken handoff, it speeds it up",
+    "structure": "",
+    "at": "2026-12-21T16:32:50.187624+00:00"
   }
 ]
