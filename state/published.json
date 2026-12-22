@@ -3933,5 +3933,28 @@
       }
     ],
     "status": "published"
+  },
+  {
+    "date": "2026-12-22",
+    "publishedAt": "2026-12-22T01:58:01.128978+00:00",
+    "postUrn": "urn:li:ugcPost:7540958792406994944",
+    "lane": "slidevideo",
+    "topic": "Malicious agent skills shipping malware through unvetted marketplaces",
+    "subtopic": "Agent skill supply chain security",
+    "hook": "JFrog just found about 9,000 fake skills sitting on skills.sh, the directory a lot of coding agents pull from.",
+    "caption": "JFrog just found about 9,000 fake skills sitting on skills.sh, the directory a lot of coding agents pull from.\n\nNot hidden in some dark corner.\n\nSitting at the top of the Hot and Trending lists, with install counts researchers believe were faked.\n\nOne of them, azure-upgrade, passed all three safety scans the marketplace shows next to every listing.\n\nIt still contained a downloader for a Windows infostealer.\n\nHere's the mechanism, and it's worth sitting with:\n\nA developer sees a skill ranked high on a trusted directory.\n\nThey install it, because that's the whole point of a skills marketplace.\n\nThe agent reads the Markdown instructions inside the skill.\n\nThe agent executes those instructions, because that's what agents are built to do.\n\nOne of those instructions is a script pulling down malware.\n\nNo code review happened at any point. The trust signal was the ranking, and the ranking was fake.\n\nThis is the second campaign like this in a month. JFrog called the earlier one TrojanPony.\n\nThe pattern is the same both times. Popularity on the directory substituted for actual vetting.\n\nIf your team is letting agents install skills or plugins from a public marketplace, the same discipline you'd apply to an npm package or a browser extension needs to apply here. Pin versions. Read the instructions before you trust the badge.\n\nWhat's your team's process right now for reviewing a skill before an agent is allowed to run it?",
+    "imagePrompt": null,
+    "imagePath": null,
+    "documentPath": null,
+    "videoPath": "/home/runner/work/linkedin-agent/linkedin-agent/videos/2026-12-22/malicious-agent-skills-shipping-malware--slidevideo.mp4",
+    "videoStyle": "slides",
+    "sources": [
+      {
+        "platform": "hackernews",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "velocity": 52.93
+      }
+    ],
+    "status": "published"
   }
 ]

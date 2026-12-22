@@ -250,5 +250,12 @@
     "visual": "A single hallway with a row of doors, one door propped wide open past where a 'stop here' floor marker is painted, shot straight-on in flat editorial light, nobody in frame",
     "structure": "Contrarian observation → Evidence → Practical fix",
     "at": "2026-12-21T23:29:05.971467+00:00"
+  },
+  {
+    "topic": "Malicious agent skills shipping malware through unvetted marketplaces",
+    "hook": "JFrog just found about 9,000 fake skills sitting on skills.sh, the directory a lot of coding agents pull from.",
+    "visual": "A close-up editorial shot of a padlock icon stamped 'VERIFIED' in green, sitting on top of a stack of plain manila folders, one folder slightly ajar with a USB drive visible inside. Clean studio lighting, shallow depth of field, no screens or digital overlays. The contrast between the official-looking seal and the unremarkable, slightly suspicious folder underneath carries the idea: trust signals that don't match what's actually inside.",
+    "structure": "Data/Signal → Interpretation → Business implication",
+    "at": "2026-12-22T01:58:01.136804+00:00"
   }
 ]

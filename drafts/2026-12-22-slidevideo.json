@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-22",
+  "lane": "slidevideo",
+  "status": "published",
+  "topic": "Malicious agent skills shipping malware through unvetted marketplaces",
+  "subtopic": "Agent skill supply chain security",
+  "whyNow": "Fresh report (10 hours old) of 4k malicious skills actively distributing malware through a live marketplace used by coding agents",
+  "sources": [
+    {
+      "platform": "hackernews",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "velocity": 52.93
+    }
+  ],
+  "replies": [],
+  "notes": [],
+  "caption": "JFrog just found about 9,000 fake skills sitting on skills.sh, the directory a lot of coding agents pull from.\n\nNot hidden in some dark corner.\n\nSitting at the top of the Hot and Trending lists, with install counts researchers believe were faked.\n\nOne of them, azure-upgrade, passed all three safety scans the marketplace shows next to every listing.\n\nIt still contained a downloader for a Windows infostealer.\n\nHere's the mechanism, and it's worth sitting with:\n\nA developer sees a skill ranked high on a trusted directory.\n\nThey install it, because that's the whole point of a skills marketplace.\n\nThe agent reads the Markdown instructions inside the skill.\n\nThe agent executes those instructions, because that's what agents are built to do.\n\nOne of those instructions is a script pulling down malware.\n\nNo code review happened at any point. The trust signal was the ranking, and the ranking was fake.\n\nThis is the second campaign like this in a month. JFrog called the earlier one TrojanPony.\n\nThe pattern is the same both times. Popularity on the directory substituted for actual vetting.\n\nIf your team is letting agents install skills or plugins from a public marketplace, the same discipline you'd apply to an npm package or a browser extension needs to apply here. Pin versions. Read the instructions before you trust the badge.\n\nWhat's your team's process right now for reviewing a skill before an agent is allowed to run it?",
+  "hook": "JFrog just found about 9,000 fake skills sitting on skills.sh, the directory a lot of coding agents pull from.",
+  "structure": "Data/Signal → Interpretation → Business implication",
+  "imageConcept": "A close-up editorial shot of a padlock icon stamped 'VERIFIED' in green, sitting on top of a stack of plain manila folders, one folder slightly ajar with a USB drive visible inside. Clean studio lighting, shallow depth of field, no screens or digital overlays. The contrast between the official-looking seal and the unremarkable, slightly suspicious folder underneath carries the idea: trust signals that don't match what's actually inside.",
+  "gate": "passed",
+  "videoPath": "/home/runner/work/linkedin-agent/linkedin-agent/videos/2026-12-22/malicious-agent-skills-shipping-malware--slidevideo.mp4",
+  "videoStatus": "generated (slide video, narrated)",
+  "videoStyle": "slides",
+  "postUrn": "urn:li:ugcPost:7540958792406994944"
+}
