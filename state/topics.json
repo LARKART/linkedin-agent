@@ -1,12 +1,5 @@
 [
   {
-    "topic": "Silent automation failures",
-    "hook": "Automations do not fail quietly, they fail loudly without anyone watching",
-    "visual": "Automations do not fail quietly, they fail loudly without anyone watching",
-    "structure": "",
-    "at": "2026-12-08T19:15:52.762994+00:00"
-  },
-  {
     "topic": "Coding agents that silently skip the step you asked for",
     "hook": "You tell the agent to log problems as it works. It finishes the task. The log is empty.",
     "visual": "A single sheet of paper with a to-do list, most boxes checked, one box left unchecked but the pen is capped and set aside, shot in flat editorial lighting on a plain desk, nothing else in frame",
@@ -250,5 +243,12 @@
     "visual": "Automation does not fix a process",
     "structure": "",
     "at": "2026-12-22T14:46:00.323549+00:00"
+  },
+  {
+    "topic": "AI coding agents and the architecture question",
+    "hook": "AI coding agents can write functions all day.",
+    "visual": "A close-up editorial photo of a half-built wooden joint, two beams fitted together at an angle, clamps holding them in place, sawdust on a workbench. No people, no screens. The focus is entirely on how the pieces connect, not on the tools that cut them.",
+    "structure": "New development → Why it matters → What to do",
+    "at": "2026-12-22T21:50:11.158462+00:00"
   }
 ]

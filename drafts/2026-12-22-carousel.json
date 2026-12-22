@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-22",
+  "lane": "carousel",
+  "status": "published",
+  "topic": "AI coding agents and the architecture question",
+  "subtopic": "Does software architecture still matter when AI writes most of the code",
+  "whyNow": "Active HN discussion right now questioning whether architecture discipline survives the shift to AI-written code, directly tied to the broader wave of developers reporting friction with coding agents today",
+  "sources": [
+    {
+      "platform": "hackernews",
+      "url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
+      "velocity": 25.75
+    },
+    {
+      "platform": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=51005488",
+      "velocity": 20.31
+    }
+  ],
+  "replies": [],
+  "notes": [],
+  "documentPath": "/home/runner/work/linkedin-agent/linkedin-agent/carousels/2026-12-22/carousel.pdf",
+  "title": "AI Coding Agents Don't Remove the Architecture Problem",
+  "slideReview": {
+    "pass": true,
+    "problems": []
+  },
+  "caption": "AI coding agents can write functions all day.\n\nThey don't decide where one service ends and another begins.\n\nThere's a live debate going around right now about whether architecture discipline even survives this shift. Some developers think structure stops mattering once an agent can generate most of the implementation.\n\nI think that gets it backwards.\n\nThe work just moved.\n\nHere's where it usually breaks down:\n\nAn agent builds a workflow fast.\n\nIt handles the happy path well.\n\nIt passes the demo.\n\nThen someone sends malformed data, or an API times out, or two steps run out of order.\n\nNone of that was ever a code quality problem. It's a boundary problem. Nobody decided what happens when a step fails, or who owns retries, or what the contract between two parts of the system actually is.\n\nAn agent can't make that call for you. It will happily write around a bad boundary instead of flagging it.\n\nSo the job shifts.\n\nLess time typing out logic.\n\nMore time deciding how the pieces should fit before anything gets generated.\n\nError handling, retries, and ownership between services aren't details you clean up later. They're the architecture.\n\nIf you're using agents to build automations or internal tools, where does yours tend to fall apart once it's past the first clean test run?",
+  "hook": "AI coding agents can write functions all day.",
+  "structure": "New development → Why it matters → What to do",
+  "imageConcept": "A close-up editorial photo of a half-built wooden joint, two beams fitted together at an angle, clamps holding them in place, sawdust on a workbench. No people, no screens. The focus is entirely on how the pieces connect, not on the tools that cut them.",
+  "gate": "passed",
+  "postUrn": "urn:li:ugcPost:7541258810905255936"
+}
