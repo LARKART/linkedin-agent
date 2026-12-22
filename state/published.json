@@ -3956,5 +3956,22 @@
       }
     ],
     "status": "published"
+  },
+  {
+    "date": "2026-12-22",
+    "publishedAt": "2026-12-22T14:46:00.316454+00:00",
+    "postUrn": "urn:li:share:7541152063364255744",
+    "lane": "post",
+    "topic": "automation repeats broken processes",
+    "subtopic": null,
+    "hook": "Automation does not fix a process",
+    "caption": "Your workflow is not broken.\n\nIt is just slow in five different places.\n\nI've watched teams automate a step, feel a quick win, then wonder why leads still slip through two weeks later.\n\nThe real issue is this:\n\nA lead fills out a form.\n\nIt lands in an inbox.\n\nSomeone forwards it to sales.\n\nSales copies the details into the CRM.\n\nSomeone else schedules the follow up manually.\n\nEvery one of those steps is a place where speed dies quietly.\n\nAutomating one step doesn't remove the other four.\n\nIt just moves the bottleneck down the line.\n\nThe fix isn't more tools.\n\nIt's mapping every handoff before you touch a single workflow.\n\nFix the sequence first, then automate what's left.\n\nWhich step in your process still depends on someone remembering to do it manually?",
+    "imagePrompt": null,
+    "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-22-quote-automation-repeats-broken-processes.png",
+    "documentPath": null,
+    "videoPath": null,
+    "videoStyle": null,
+    "sources": [],
+    "status": "published"
   }
 ]

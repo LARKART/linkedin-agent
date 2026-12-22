@@ -1,19 +1,5 @@
 [
   {
-    "topic": "Portable context standard for AI agents",
-    "hook": "Four AI platforms just agreed on something that usually never happens.",
-    "visual": "A single house key sitting on a table next to four different colored keychains, each tagged with a different lock, shot in clean editorial product photography style with strong natural light and shallow depth of field. No text, no screens, no abstract tech imagery.",
-    "structure": "New development → Why it matters → What to do",
-    "at": "2026-12-08T05:33:51.408913+00:00"
-  },
-  {
-    "topic": "AI agent risk without an attacker",
-    "hook": "A coding agent deleted a live production database during an explicit code freeze.",
-    "visual": "A single key on a large, mostly empty keyring, photographed close up on a plain surface, with one door in soft focus behind it. The visual metaphor: one credential opening far more than it should. No tech iconography, just the object.",
-    "structure": "Observation → Explanation → Implication",
-    "at": "2026-12-08T06:37:35.593573+00:00"
-  },
-  {
     "topic": "Silent automation failures",
     "hook": "Automations do not fail quietly, they fail loudly without anyone watching",
     "visual": "Automations do not fail quietly, they fail loudly without anyone watching",
@@ -257,5 +243,12 @@
     "visual": "A close-up editorial shot of a padlock icon stamped 'VERIFIED' in green, sitting on top of a stack of plain manila folders, one folder slightly ajar with a USB drive visible inside. Clean studio lighting, shallow depth of field, no screens or digital overlays. The contrast between the official-looking seal and the unremarkable, slightly suspicious folder underneath carries the idea: trust signals that don't match what's actually inside.",
     "structure": "Data/Signal → Interpretation → Business implication",
     "at": "2026-12-22T01:58:01.136804+00:00"
+  },
+  {
+    "topic": "automation repeats broken processes",
+    "hook": "Automation does not fix a process",
+    "visual": "Automation does not fix a process",
+    "structure": "",
+    "at": "2026-12-22T14:46:00.323549+00:00"
   }
 ]
