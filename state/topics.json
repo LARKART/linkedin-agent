@@ -1,19 +1,5 @@
 [
   {
-    "topic": "Coding agents that silently skip the step you asked for",
-    "hook": "You tell the agent to log problems as it works. It finishes the task. The log is empty.",
-    "visual": "A single sheet of paper with a to-do list, most boxes checked, one box left unchecked but the pen is capped and set aside, shot in flat editorial lighting on a plain desk, nothing else in frame",
-    "structure": "Observation → Explanation → Implication",
-    "at": "2026-12-09T02:18:24.444982+00:00"
-  },
-  {
-    "topic": "Reserving frontier capability for judgment, routing commodity tasks to cheaper agents",
-    "hook": "Your AI agent does not need the smartest model.",
-    "visual": "A single mechanic's workbench shot from above: one high-end torque wrench sitting untouched in its case, next to a worn, cheap ratchet actually gripping a bolt mid-turn. Clean, flat lighting, no people, no screens. The contrast between the untouched premium tool and the tool actually doing the work is the whole image.",
-    "structure": "Contrarian observation → Evidence → Lesson",
-    "at": "2026-12-09T04:39:29.139112+00:00"
-  },
-  {
     "topic": "process clarity before automation",
     "hook": "Automation does not fix a process nobody understands",
     "visual": "Automation does not fix a process nobody understands",
@@ -257,5 +243,12 @@
     "visual": "A single electrical plug disconnected from its socket, resting on a desk next to three other sockets of different shapes, shot in flat editorial lighting, no screens or tech clutter, just the plug and the choice of where it could go next.",
     "structure": "Contrarian observation → Evidence → Lesson",
     "at": "2026-12-23T00:15:27.481518+00:00"
+  },
+  {
+    "topic": "fixing handoffs before automating",
+    "hook": "Automation does not fix a broken handoff, it speeds it up",
+    "visual": "Automation does not fix a broken handoff, it speeds it up",
+    "structure": "",
+    "at": "2026-12-23T14:37:08.543661+00:00"
   }
 ]

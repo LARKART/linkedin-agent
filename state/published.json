@@ -4039,5 +4039,22 @@
       }
     ],
     "status": "published"
+  },
+  {
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-23T14:37:08.537609+00:00",
+    "postUrn": "urn:li:share:7541512222322368513",
+    "lane": "post",
+    "topic": "fixing handoffs before automating",
+    "subtopic": null,
+    "hook": "Automation does not fix a broken handoff, it speeds it up",
+    "caption": "Your sales process is not slow.\n\nThe handoffs inside it are.\n\nI've watched teams rebuild their CRM three times and still lose the same leads.\n\nThe real issue is this:\n\nA lead comes in.\n\nSomeone checks an inbox.\n\nSomeone copies it into a spreadsheet.\n\nSomeone else follows up two days later, if at all.\n\nEvery handoff is a place where a lead goes cold.\n\nAutomation does not remove the handoffs.\n\nIt just moves the data faster between the same broken steps.\n\nFix the handoff first.\n\nThen automate it.\n\nWhere's the slowest handoff in your sales process right now?",
+    "imagePrompt": null,
+    "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-23-quote-fixing-handoffs-before-automating.png",
+    "documentPath": null,
+    "videoPath": null,
+    "videoStyle": null,
+    "sources": [],
+    "status": "published"
   }
 ]
