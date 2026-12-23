@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-23",
+  "lane": "video",
+  "status": "published",
+  "topic": "When frontier model providers churn their own power users",
+  "subtopic": "Trust erosion with AI coding tools",
+  "whyNow": "Multiple high-velocity HN threads in the same 24 hours (people asking where they migrated to, people cancelling subscriptions, mandatory data retention changes) show a cluster of users reassessing vendor lock-in right now",
+  "sources": [
+    {
+      "platform": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=51010756",
+      "velocity": 315.17
+    },
+    {
+      "platform": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "velocity": 166.13
+    },
+    {
+      "platform": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "velocity": 138.1
+    },
+    {
+      "platform": "hackernews",
+      "url": "https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models",
+      "velocity": 7.74
+    }
+  ],
+  "replies": [],
+  "notes": [],
+  "caption": "Your AI vendor is not your architecture.\n\nThat's the mistake.\n\nThere's a cluster of threads on Hacker News right now, developers cancelling Claude subscriptions, asking each other where they migrated to, reacting to retention policy changes.\n\nThe model didn't get worse. The relationship got unpredictable. And that's enough to make people leave.\n\nThe real issue is this:\n\nMost teams wire their product directly to one model provider.\n\nPrompts live in the application code.\n\nThe API calls are hardcoded to one vendor's format.\n\nThere's no abstraction layer between \"what we want the AI to do\" and \"which company's model does it.\"\n\nSo when pricing shifts, or a policy changes, or trust erodes, the fix isn't a config change. It's a rebuild.\n\nThat cost shows up at the worst possible time, when you're already annoyed at the vendor and have the least patience for a migration.\n\nWhen I build agent systems, the model call is never the foundation. It's a swappable layer behind the workflow logic, the tools, the memory, the guardrails.\n\nClaude today. Something else tomorrow, if it has to be.\n\nIf your AI workflows depend on one provider's API with no abstraction in between, what would it actually take to swap it out this week?",
+  "hook": "Your AI vendor is not your architecture.",
+  "structure": "Contrarian observation → Evidence → Lesson",
+  "imageConcept": "A single electrical plug disconnected from its socket, resting on a desk next to three other sockets of different shapes, shot in flat editorial lighting, no screens or tech clutter, just the plug and the choice of where it could go next.",
+  "gate": "passed",
+  "videoPath": "/home/runner/work/linkedin-agent/linkedin-agent/videos/2026-12-23/when-frontier-model-providers-churn-thei/when-frontier-model-providers-churn-thei-narrated.mp4",
+  "videoStatus": "generated (narrated motion)",
+  "videoStyle": "narrated",
+  "postUrn": "urn:li:ugcPost:7541295372342697984"
+}

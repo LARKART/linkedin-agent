@@ -250,5 +250,12 @@
     "visual": "A close-up editorial photo of a half-built wooden joint, two beams fitted together at an angle, clamps holding them in place, sawdust on a workbench. No people, no screens. The focus is entirely on how the pieces connect, not on the tools that cut them.",
     "structure": "New development → Why it matters → What to do",
     "at": "2026-12-22T21:50:11.158462+00:00"
+  },
+  {
+    "topic": "When frontier model providers churn their own power users",
+    "hook": "Your AI vendor is not your architecture.",
+    "visual": "A single electrical plug disconnected from its socket, resting on a desk next to three other sockets of different shapes, shot in flat editorial lighting, no screens or tech clutter, just the plug and the choice of where it could go next.",
+    "structure": "Contrarian observation → Evidence → Lesson",
+    "at": "2026-12-23T00:15:27.481518+00:00"
   }
 ]
