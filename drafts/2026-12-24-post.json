@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-24",
+  "lane": "post",
+  "status": "published",
+  "topic": "automation hides in handoffs",
+  "caption": "Your CRM is not the problem.\n\nThe handoffs are.\n\nI've watched teams add more fields, more tags, more automations, and still spend half the day moving the same information between systems.\n\nThe real issue is this:\n\nA lead comes in.\n\nSomeone checks an inbox.\n\nSomeone copies it into a sheet.\n\nSomeone updates the CRM by hand.\n\nSomeone remembers to follow up, eventually.\n\nEvery handoff is a place where a lead goes cold.\n\nThe fix isn't another tool.\n\nIt's connecting the tools you already have so the handoff disappears.\n\nOne workflow, not five manual steps.\n\nWhere's the slowest handoff in your sales process right now?",
+  "hook": "More tools rarely means less manual work",
+  "imageConcept": "More tools rarely means less manual work",
+  "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-24-quote-automation-hides-in-handoffs.png",
+  "imageStatus": "quote card",
+  "gate": "passed",
+  "firstComment": "The pattern I notice most is teams blaming the CRM when the actual leak is three manual steps before anything even reaches it. Curious where that handoff tends to break for you, inbox, spreadsheet, or follow-up?",
+  "sources": [],
+  "replies": [],
+  "whyNow": "quote lane",
+  "postUrn": "urn:li:share:7541874451798216704"
+}

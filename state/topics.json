@@ -1,19 +1,5 @@
 [
   {
-    "topic": "process clarity before automation",
-    "hook": "Automation does not fix a process nobody understands",
-    "visual": "Automation does not fix a process nobody understands",
-    "structure": "",
-    "at": "2026-12-09T21:58:48.296530+00:00"
-  },
-  {
-    "topic": "AI agents lack basic tracking and accountability",
-    "hook": "Most AI agents can act. Very few can be accounted for.",
-    "visual": "A single office chair at a desk, empty, with a logbook open on the desk showing blank, unfilled rows. Clean editorial lighting, shallow depth of field, nothing futuristic, just an empty seat where accountability should sit.",
-    "structure": "Data/Signal → Interpretation → Business implication",
-    "at": "2026-12-10T06:34:27.201834+00:00"
-  },
-  {
     "topic": "clarity before automation speed",
     "hook": "More automation without more clarity just breaks faster",
     "visual": "More automation without more clarity just breaks faster",
@@ -250,5 +236,12 @@
     "visual": "Automation does not fix a broken handoff, it speeds it up",
     "structure": "",
     "at": "2026-12-23T14:37:08.543661+00:00"
+  },
+  {
+    "topic": "automation hides in handoffs",
+    "hook": "More tools rarely means less manual work",
+    "visual": "More tools rarely means less manual work",
+    "structure": "",
+    "at": "2026-12-24T14:36:30.800111+00:00"
   }
 ]
