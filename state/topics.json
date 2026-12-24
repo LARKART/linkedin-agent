@@ -1,12 +1,5 @@
 [
   {
-    "topic": "clarity before automation speed",
-    "hook": "More automation without more clarity just breaks faster",
-    "visual": "More automation without more clarity just breaks faster",
-    "structure": "",
-    "at": "2026-12-10T23:43:14.633373+00:00"
-  },
-  {
     "topic": "AI agents approve decisions but companies can't catch mistakes",
     "hook": "Fortune just published a number worth sitting with.",
     "visual": "A single rubber stamp mid-air over a stack of paper, but the stamp's handle has no hand holding it, shot in flat editorial studio light, nothing else in frame",
@@ -250,5 +243,12 @@
     "visual": "A single office chair left empty at a long conference table, with a half-finished seating chart and name cards scattered across the table in front of it, shot in flat editorial daylight, nothing futuristic or digital in frame",
     "structure": "New development → Why it matters → What to do",
     "at": "2026-12-24T21:51:56.295166+00:00"
+  },
+  {
+    "topic": "Coding agents refusing creative tasks due to opaque policy constraints",
+    "hook": "Your coding agent is not broken.",
+    "visual": "A single sheet of music notation on a desk, half printed clearly and half fading into blank staff lines, like ink running out mid-page, shot in flat editorial lighting with no other objects in frame",
+    "structure": "Contrarian observation → Evidence → Lesson",
+    "at": "2026-12-24T23:59:19.788576+00:00"
   }
 ]

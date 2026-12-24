@@ -4106,5 +4106,38 @@
       }
     ],
     "status": "published"
+  },
+  {
+    "date": "2026-12-24",
+    "publishedAt": "2026-12-24T23:59:19.782295+00:00",
+    "postUrn": "urn:li:ugcPost:7542016088579137538",
+    "lane": "video",
+    "topic": "Coding agents refusing creative tasks due to opaque policy constraints",
+    "subtopic": "OpenAI Codex blocking music composition via MIDI/notation/code",
+    "hook": "Your coding agent is not broken.",
+    "caption": "Your coding agent is not broken.\n\nThe policy layer underneath it just moved.\n\nPeople online are reporting that Codex now refuses to generate a MIDI file or music notation it used to handle without issue. No changelog. No warning. Just a different answer today than yesterday.\n\nThe interesting part isn't music generation.\n\nIt's what this exposes about building on top of these agents:\n\nYou write a workflow against a capability.\n\nThe agent performs that capability reliably for weeks.\n\nYour team builds automation, documentation, maybe a client deliverable on top of it.\n\nThe vendor adjusts a content policy behind the scenes.\n\nThe capability quietly narrows or disappears.\n\nNobody tells you. You just find out when something breaks in production.\n\nThe cost isn't the one refused request. It's the debugging time spent figuring out whether your prompt changed, your code changed, or the ground underneath both of them changed.\n\nIf a workflow depends on an agent's behavior staying constant, that dependency needs to be visible, versioned, and tested, not assumed.\n\nAnyone else building production workflows on top of Codex or Claude Code hit a capability that just stopped working one day?",
+    "imagePrompt": null,
+    "imagePath": null,
+    "documentPath": null,
+    "videoPath": "/home/runner/work/linkedin-agent/linkedin-agent/videos/2026-12-24/coding-agents-refusing-creative-tasks-du/coding-agents-refusing-creative-tasks-du.mp4",
+    "videoStyle": "animated",
+    "sources": [
+      {
+        "platform": "hackernews",
+        "url": "https://github.com/openai/codex/issues/70477",
+        "velocity": 251.39
+      },
+      {
+        "platform": "hackernews",
+        "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+        "velocity": 87.6
+      },
+      {
+        "platform": "hackernews",
+        "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+        "velocity": 22.66
+      }
+    ],
+    "status": "published"
   }
 ]

@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-24",
+  "lane": "video",
+  "status": "published",
+  "topic": "Coding agents refusing creative tasks due to opaque policy constraints",
+  "subtopic": "OpenAI Codex blocking music composition via MIDI/notation/code",
+  "whyNow": "Two independent sources (GitHub issue and Reddit, surfaced within the last 24h with 429 and 342 engagement) are actively discussing Codex refusing a previously working capability, indicating a live, unresolved platform change people are reacting to in real time.",
+  "sources": [
+    {
+      "platform": "hackernews",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "velocity": 251.39
+    },
+    {
+      "platform": "hackernews",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "velocity": 87.6
+    },
+    {
+      "platform": "hackernews",
+      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "velocity": 22.66
+    }
+  ],
+  "replies": [],
+  "notes": [],
+  "caption": "Your coding agent is not broken.\n\nThe policy layer underneath it just moved.\n\nPeople online are reporting that Codex now refuses to generate a MIDI file or music notation it used to handle without issue. No changelog. No warning. Just a different answer today than yesterday.\n\nThe interesting part isn't music generation.\n\nIt's what this exposes about building on top of these agents:\n\nYou write a workflow against a capability.\n\nThe agent performs that capability reliably for weeks.\n\nYour team builds automation, documentation, maybe a client deliverable on top of it.\n\nThe vendor adjusts a content policy behind the scenes.\n\nThe capability quietly narrows or disappears.\n\nNobody tells you. You just find out when something breaks in production.\n\nThe cost isn't the one refused request. It's the debugging time spent figuring out whether your prompt changed, your code changed, or the ground underneath both of them changed.\n\nIf a workflow depends on an agent's behavior staying constant, that dependency needs to be visible, versioned, and tested, not assumed.\n\nAnyone else building production workflows on top of Codex or Claude Code hit a capability that just stopped working one day?",
+  "hook": "Your coding agent is not broken.",
+  "structure": "Contrarian observation → Evidence → Lesson",
+  "imageConcept": "A single sheet of music notation on a desk, half printed clearly and half fading into blank staff lines, like ink running out mid-page, shot in flat editorial lighting with no other objects in frame",
+  "gate": "passed",
+  "videoPath": "/home/runner/work/linkedin-agent/linkedin-agent/videos/2026-12-24/coding-agents-refusing-creative-tasks-du/coding-agents-refusing-creative-tasks-du.mp4",
+  "videoStatus": "generated (motion)",
+  "videoStyle": "animated",
+  "postUrn": "urn:li:ugcPost:7542016088579137538"
+}
