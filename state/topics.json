@@ -243,5 +243,12 @@
     "visual": "Most automations fail at the handoff, not the tool",
     "structure": "",
     "at": "2026-12-25T14:29:19.099005+00:00"
+  },
+  {
+    "topic": "Model paranoia and over-restriction in frontier releases",
+    "hook": "An Anthropic employee admitted this week that Claude is overcorrecting on caution.",
+    "visual": "A single traffic light mounted mid-air with no intersection around it, all three lights glowing at once (red, yellow, green) against a plain overcast sky. Flat editorial photo style, no people, no text. The confusion of the signal is the whole image.",
+    "structure": "New development → Why it matters → What to do",
+    "at": "2026-12-25T21:51:32.785784+00:00"
   }
 ]
