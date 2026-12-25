@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-25",
+  "lane": "post",
+  "status": "published",
+  "topic": "automation handoffs losing leads",
+  "caption": "Your lead list is not the problem.\n\nThe gaps between systems are.\n\nI've watched teams plug in a new CRM, a new form tool, a new outreach platform, and still lose leads the same way they did before.\n\nThe real issue is this:\n\nA lead fills out a form.\n\nIt lands in an inbox.\n\nSomeone checks that inbox later.\n\nSomeone copies the details into a spreadsheet.\n\nSomeone else finally reaches out.\n\nEvery one of those steps is a place where the lead goes quiet.\n\nNot because the tools are bad.\n\nBecause nothing connects them automatically.\n\nThe fix isn't a better CRM.\n\nIt's removing the manual handoff between each system.\n\nWhere's the slowest handoff between your tools right now?",
+  "hook": "Most automations fail at the handoff, not the tool",
+  "imageConcept": "Most automations fail at the handoff, not the tool",
+  "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-25-quote-automation-handoffs-losing-leads.png",
+  "imageStatus": "quote card",
+  "gate": "passed",
+  "firstComment": "Curious how many of you have mapped out every handoff a lead actually passes through before someone replies. Most people are surprised by the number.",
+  "sources": [],
+  "replies": [],
+  "whyNow": "quote lane",
+  "postUrn": "urn:li:share:7542235028475277313"
+}
