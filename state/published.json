@@ -4184,5 +4184,38 @@
       }
     ],
     "status": "published"
+  },
+  {
+    "date": "2026-12-25",
+    "publishedAt": "2026-12-25T23:38:13.944842+00:00",
+    "postUrn": "urn:li:ugcPost:7542373167588204544",
+    "lane": "slidevideo",
+    "topic": "Coding agents refusing routine creative work due to over-restrictive policy layers",
+    "subtopic": "OpenAI Codex blocking MIDI and music composition tasks",
+    "hook": "A coding agent refusing to write a MIDI file is not a story about music.",
+    "caption": "A coding agent refusing to write a MIDI file is not a story about music.\n\nTwo threads this week (HN and Reddit) picked apart reports of OpenAI Codex blocking basic music composition tasks. Not malware, not scraping, just notes and timing written as code.\n\nThe pattern people are describing is this: the agent can write almost any software you ask for, but a safety layer sitting on top of it sometimes can't tell a harmless creative request from something risky.\n\nIf that pattern holds, here's what it means for anyone building on these agents:\n\nYou write a prompt.\n\nIt works nine times.\n\nThe tenth time, a similar prompt gets refused, for reasons that aren't obvious from the outside.\n\nYou can't predict which one it will be.\n\nSo you add fallback logic, retries, or a rephrasing step, not because the task was hard, but because the refusal was.\n\nThat's a different kind of engineering problem than a bug. A bug is consistent once you find it. A refusal like this can be inconsistent by design.\n\nThe fix teams are describing isn't arguing with the model. It's building workflows that expect refusals as a normal input and route around them, the same way you'd handle a flaky API.\n\nHas anyone on here hit a refusal on a task that had nothing to do with actual risk?",
+    "imagePrompt": null,
+    "imagePath": null,
+    "documentPath": null,
+    "videoPath": "/home/runner/work/linkedin-agent/linkedin-agent/videos/2026-12-25/coding-agents-refusing-routine-creative--slidevideo.mp4",
+    "videoStyle": "slides",
+    "sources": [
+      {
+        "platform": "hackernews",
+        "url": "https://github.com/openai/codex/issues/70477",
+        "velocity": 43.82
+      },
+      {
+        "platform": "hackernews",
+        "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+        "velocity": 29.13
+      },
+      {
+        "platform": "hackernews",
+        "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+        "velocity": 10.14
+      }
+    ],
+    "status": "published"
   }
 ]
