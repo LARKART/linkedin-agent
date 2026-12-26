@@ -250,5 +250,12 @@
     "visual": "A clean, unopened software app icon sitting on a phone home screen next to a worn paper notebook with visible handwriting and coffee stains, the notebook clearly the one actually in use. Flat lay, natural light, no people, no screens glowing.",
     "structure": "Signal/Data -> Interpretation -> Business implication",
     "at": "2026-12-26T20:40:26.005557+00:00"
+  },
+  {
+    "topic": "AI builds outpacing AI usage",
+    "hook": "Nobody is struggling to build AI agents anymore.",
+    "visual": "A clean editorial shot of a single light switch mounted on a wall, clearly wired and functional, but with a thick layer of dust across the switch plate and a faint handprint pattern on the wall beside it where someone keeps reaching for the old manual switch instead.",
+    "structure": "Contrarian observation → Evidence/pattern → Practical takeaway",
+    "at": "2026-12-26T23:29:33.956803+00:00"
   }
 ]

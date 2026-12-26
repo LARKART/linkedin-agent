@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-26",
+  "lane": "video",
+  "status": "published",
+  "topic": "AI builds outpacing AI usage",
+  "subtopic": "adoption gap between shipping and usage",
+  "whyNow": "Two high-velocity threads (one with 843 comments at 447/hr velocity, another a Guardian-syndicated piece asking the same question) are both trending in the same 24 hours, suggesting a real inflection in sentiment rather than a one-off rant.",
+  "sources": [
+    {
+      "platform": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "velocity": 447.18
+    },
+    {
+      "platform": "hackernews",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "velocity": 11.88
+    }
+  ],
+  "replies": [],
+  "notes": [],
+  "caption": "Nobody is struggling to build AI agents anymore.\n\nThey're struggling to get their team to open them.\n\nThere's a pattern showing up across a lot of threads right now. Builders shipping agents and automations faster than anyone inside the business actually runs them.\n\nThe real issue is this:\n\nSomeone builds a workflow.\n\nIt works the day it's demoed.\n\nIt gets added to a list of tools nobody checks on Monday.\n\nA few weeks pass.\n\nThe process it was meant to replace is still being done by hand, because that's what people remember how to do.\n\nThe cost isn't the build. It's that every one of those steps depends on someone changing a habit, and habits don't change because a tool exists.\n\nThe fix usually isn't a better agent.\n\nIt's fewer steps, one clear owner, and a reason to use the new way before the old way gets easier again.\n\nWhat's one automation sitting in your business right now that works fine but nobody actually uses?",
+  "hook": "Nobody is struggling to build AI agents anymore.",
+  "structure": "Contrarian observation → Evidence/pattern → Practical takeaway",
+  "imageConcept": "A clean editorial shot of a single light switch mounted on a wall, clearly wired and functional, but with a thick layer of dust across the switch plate and a faint handprint pattern on the wall beside it where someone keeps reaching for the old manual switch instead.",
+  "gate": "passed",
+  "videoPath": "/home/runner/work/linkedin-agent/linkedin-agent/videos/2026-12-26/ai-builds-outpacing-ai-usage/ai-builds-outpacing-ai-usage-narrated.mp4",
+  "videoStatus": "generated (narrated motion)",
+  "videoStyle": "narrated",
+  "postUrn": "urn:li:ugcPost:7542733373308403712"
+}
