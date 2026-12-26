@@ -243,5 +243,12 @@
     "visual": "Automation does not fix a workflow nobody owns",
     "structure": "",
     "at": "2026-12-26T13:56:16.690107+00:00"
+  },
+  {
+    "topic": "Everyone Is Building, No One Is Using",
+    "hook": "639 comments on Hacker News this week, all circling the same thing.",
+    "visual": "A clean, unopened software app icon sitting on a phone home screen next to a worn paper notebook with visible handwriting and coffee stains, the notebook clearly the one actually in use. Flat lay, natural light, no people, no screens glowing.",
+    "structure": "Signal/Data -> Interpretation -> Business implication",
+    "at": "2026-12-26T20:40:26.005557+00:00"
   }
 ]

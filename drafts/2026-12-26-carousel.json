@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-26",
+  "lane": "carousel",
+  "status": "published",
+  "topic": "Everyone Is Building, No One Is Using",
+  "subtopic": "AI-assisted development has made shipping trivial, adoption hasn't followed",
+  "whyNow": "Fresh HN discussion (5h old, 639 comments, velocity 508) hitting the core tension of the agentic coding era right as agent-assisted shipping becomes normalized",
+  "sources": [
+    {
+      "platform": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "velocity": 508.92
+    },
+    {
+      "platform": "hackernews",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "velocity": 15.96
+    }
+  ],
+  "replies": [],
+  "notes": [],
+  "documentPath": "/home/runner/work/linkedin-agent/linkedin-agent/carousels/2026-12-26/carousel.pdf",
+  "title": "Everyone Is Building, No One Is Using",
+  "slideReview": {
+    "pass": true,
+    "problems": []
+  },
+  "caption": "639 comments on Hacker News this week, all circling the same thing.\n\nShipping code is no longer the hard part.\n\nSomeone builds an internal tool in an afternoon with an AI coding agent. It works. It solves the problem it was built for.\n\nThree weeks later nobody opens it.\n\nNot because it's broken. Because opening it means changing a habit, and changing a habit was never a code problem.\n\nThe constraint used to be: can we build this in time.\n\nNow it's: will anyone move their work into this.\n\nThose are different questions with different answers. A tool can be technically correct and still lose to a spreadsheet someone already trusts.\n\nI broke down why this gap is widening now that building is fast, and what to check before you build anything, in the carousel.\n\nWhat's a tool your team built that nobody actually uses?",
+  "hook": "639 comments on Hacker News this week, all circling the same thing.",
+  "structure": "Signal/Data -> Interpretation -> Business implication",
+  "imageConcept": "A clean, unopened software app icon sitting on a phone home screen next to a worn paper notebook with visible handwriting and coffee stains, the notebook clearly the one actually in use. Flat lay, natural light, no people, no screens glowing.",
+  "gate": "passed",
+  "postUrn": "urn:li:ugcPost:7542690808609697792"
+}
