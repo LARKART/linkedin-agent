@@ -4217,5 +4217,22 @@
       }
     ],
     "status": "published"
+  },
+  {
+    "date": "2026-12-26",
+    "publishedAt": "2026-12-26T13:56:16.683570+00:00",
+    "postUrn": "urn:li:share:7542589101032529920",
+    "lane": "post",
+    "topic": "ownership over workflow automation",
+    "subtopic": null,
+    "hook": "Automation does not fix a workflow nobody owns",
+    "caption": "Your sales process is not slow because of your team.\n\nIt is slow because of the handoffs.\n\nI've watched companies rebuild their CRM three times and still lose the same leads at the same point.\n\nThe real issue is this:\n\nA lead fills out a form.\n\nIt sits in an inbox until someone checks it.\n\nSomeone copies the details into a spreadsheet.\n\nSomeone else finally reaches out two days later.\n\nEvery handoff is a place where a lead goes cold.\n\nThe fix is not another tool.\n\nIt is removing the manual steps between systems so the lead moves on its own.\n\nWhere's the slowest handoff in your sales process right now?",
+    "imagePrompt": null,
+    "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-26-quote-ownership-over-workflow-automation.png",
+    "documentPath": null,
+    "videoPath": null,
+    "videoStyle": null,
+    "sources": [],
+    "status": "published"
   }
 ]

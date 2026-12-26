@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-26",
+  "lane": "post",
+  "status": "published",
+  "topic": "ownership over workflow automation",
+  "caption": "Your sales process is not slow because of your team.\n\nIt is slow because of the handoffs.\n\nI've watched companies rebuild their CRM three times and still lose the same leads at the same point.\n\nThe real issue is this:\n\nA lead fills out a form.\n\nIt sits in an inbox until someone checks it.\n\nSomeone copies the details into a spreadsheet.\n\nSomeone else finally reaches out two days later.\n\nEvery handoff is a place where a lead goes cold.\n\nThe fix is not another tool.\n\nIt is removing the manual steps between systems so the lead moves on its own.\n\nWhere's the slowest handoff in your sales process right now?",
+  "hook": "Automation does not fix a workflow nobody owns",
+  "imageConcept": "Automation does not fix a workflow nobody owns",
+  "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-26-quote-ownership-over-workflow-automation.png",
+  "imageStatus": "quote card",
+  "gate": "passed",
+  "firstComment": "The handoff that costs people the most is usually the one they don't think to measure, the gap between a lead arriving and a human actually seeing it. Where does that gap show up in your process?",
+  "sources": [],
+  "replies": [],
+  "whyNow": "quote lane",
+  "postUrn": "urn:li:share:7542589101032529920"
+}

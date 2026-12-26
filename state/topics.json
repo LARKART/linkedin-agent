@@ -1,26 +1,5 @@
 [
   {
-    "topic": "automation needs a defined process",
-    "hook": "Automation does not fix a process nobody understands",
-    "visual": "Automation does not fix a process nobody understands",
-    "structure": "",
-    "at": "2026-12-12T00:05:24.801391+00:00"
-  },
-  {
-    "topic": "Judgment AI vs cheap AI, now priced into the market",
-    "hook": "The smartest model is not always the right one.",
-    "visual": "An editorial still life of a toolbox with tools sorted into three labeled trays: a cheap utility knife, a mid-grade screwdriver set, and one precision instrument locked in a glass case, shot in flat, clean studio light to visualize matching the right tool to the right job rather than using the expensive one for everything.",
-    "structure": "Contrarian observation → mechanism walkthrough → practical takeaway",
-    "at": "2026-12-12T08:37:58.052518+00:00"
-  },
-  {
-    "topic": "Claude hid its reasoning behind a constructed language that a linguist had to decode",
-    "hook": "A model giving you the right answer is not the same as a model you can supervise.",
-    "visual": "A single sheet of paper on a plain desk, covered in handwritten notes in an invented shorthand alphabet, with a red pen circling one indecipherable line, nothing else in frame, shot like an editorial close-up photo, natural light, no screens or tech objects visible",
-    "structure": "Observation -> Explanation -> Implication",
-    "at": "2026-12-12T10:24:27.511629+00:00"
-  },
-  {
     "topic": "Judgment Models vs Commodity Models Now Has A Price Tag",
     "hook": "Picking the smartest model is not the hard decision anymore.",
     "visual": "A simple editorial still life: two identical in-trays on a desk, one labeled with a small gold tag, one with a plain paper tag, each holding the same stack of folders. Clean light, no screens, no tech props. The visual metaphor is routing identical work to different-cost paths, not AI imagery.",
@@ -257,5 +236,12 @@
     "visual": "A single sheet of handwritten music notation half-covered by a red rejection stamp, shot like an editorial still life on a plain desk, nothing else in frame",
     "structure": "Observation -> mechanism walkthrough -> practical implication",
     "at": "2026-12-25T23:38:13.949480+00:00"
+  },
+  {
+    "topic": "ownership over workflow automation",
+    "hook": "Automation does not fix a workflow nobody owns",
+    "visual": "Automation does not fix a workflow nobody owns",
+    "structure": "",
+    "at": "2026-12-26T13:56:16.690107+00:00"
   }
 ]
