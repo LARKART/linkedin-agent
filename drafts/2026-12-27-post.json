@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-27",
+  "lane": "post",
+  "status": "published",
+  "topic": "automation fixes process not speed",
+  "caption": "Your lead list is not the problem.\n\nWhat happens to a lead after it lands there is.\n\nI've watched teams build bigger spreadsheets, add more columns, hire someone just to keep records updated.\n\nThe real issue is this:\n\nA lead fills out a form.\n\nIt lands in an inbox.\n\nSomeone opens the inbox once a day.\n\nThey copy the details into a CRM.\n\nThey forget to tag it properly.\n\nSomeone else searches for it a week later.\n\nEvery one of those steps is a place where the lead goes cold.\n\nNobody did anything wrong. The system just has too many hands touching the same piece of information.\n\nThe fix isn't a better spreadsheet.\n\nIt's removing the hand-offs entirely, so the data moves on its own and a person only steps in to make a decision.\n\nWhere does a lead sit the longest before anyone actually looks at it in your business?",
+  "hook": "Automation copies your process faster",
+  "imageConcept": "Automation copies your process faster",
+  "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-27-quote-automation-fixes-process-not-speed.png",
+  "imageStatus": "quote card",
+  "gate": "passed",
+  "firstComment": "The part people underestimate is how much of this happens inside one person's head, not in any tool, which is exactly why it disappears when that person is out sick or busy. Curious what others are doing to make that knowledge visible instead of tribal.",
+  "sources": [],
+  "replies": [],
+  "whyNow": "quote lane",
+  "postUrn": "urn:li:share:7542955090131742720"
+}
