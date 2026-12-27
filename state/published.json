@@ -4307,5 +4307,28 @@
     "videoStyle": null,
     "sources": [],
     "status": "published"
+  },
+  {
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T21:17:07.281832+00:00",
+    "postUrn": "urn:li:ugcPost:7543062431657517056",
+    "lane": "carousel",
+    "topic": "Build volume without adoption",
+    "subtopic": "AI products shipping faster than anyone actually uses them",
+    "hook": "Most AI builds don't fail. They just never get used.",
+    "caption": "Most AI builds don't fail. They just never get used.\n\nThere's a thread on Hacker News right now with people naming this exact feeling. Tons of tools shipped. Demos everywhere. Almost nothing sticking around past week one.\n\nThe comments are long because the problem is familiar. People have felt it without having words for it.\n\nThe same trap shows up in automation and agent work.\n\nThe real issue is this:\n\nA workflow gets built.\n\nIt works in the demo.\n\nIt gets shown to the team.\n\nEveryone nods.\n\nThen it sits there, because nobody actually depended on it to do their job.\n\nEach step looks like progress. None of it is adoption.\n\nVolume isn't the signal to chase. One person relying on something daily is worth more than ten people impressed by it once.\n\nBroke down what this looks like in practice, and what to check before scaling a build, in the carousel.\n\nBefore you build the next version of anything, find the one person who'd be annoyed if it disappeared.\n\nWhat's the most repetitive part of your workflow right now?",
+    "imagePrompt": null,
+    "imagePath": null,
+    "documentPath": "/home/runner/work/linkedin-agent/linkedin-agent/carousels/2026-12-27/carousel.pdf",
+    "videoPath": null,
+    "videoStyle": null,
+    "sources": [
+      {
+        "platform": "hackernews",
+        "url": "https://news.ycombinator.com/item?id=51061881",
+        "velocity": 189.14
+      }
+    ],
+    "status": "published"
   }
 ]

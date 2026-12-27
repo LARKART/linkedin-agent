@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-27",
+  "lane": "carousel",
+  "status": "published",
+  "topic": "Build volume without adoption",
+  "subtopic": "AI products shipping faster than anyone actually uses them",
+  "whyNow": "Extremely high engagement velocity (189) on a very fresh post, with nearly 1300 comments showing the idea is actively being debated right now, not just observed.",
+  "sources": [
+    {
+      "platform": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "velocity": 189.14
+    }
+  ],
+  "replies": [],
+  "notes": [],
+  "documentPath": "/home/runner/work/linkedin-agent/linkedin-agent/carousels/2026-12-27/carousel.pdf",
+  "title": "Build volume without adoption",
+  "slideReview": {
+    "pass": true,
+    "problems": []
+  },
+  "caption": "Most AI builds don't fail. They just never get used.\n\nThere's a thread on Hacker News right now with people naming this exact feeling. Tons of tools shipped. Demos everywhere. Almost nothing sticking around past week one.\n\nThe comments are long because the problem is familiar. People have felt it without having words for it.\n\nThe same trap shows up in automation and agent work.\n\nThe real issue is this:\n\nA workflow gets built.\n\nIt works in the demo.\n\nIt gets shown to the team.\n\nEveryone nods.\n\nThen it sits there, because nobody actually depended on it to do their job.\n\nEach step looks like progress. None of it is adoption.\n\nVolume isn't the signal to chase. One person relying on something daily is worth more than ten people impressed by it once.\n\nBroke down what this looks like in practice, and what to check before scaling a build, in the carousel.\n\nBefore you build the next version of anything, find the one person who'd be annoyed if it disappeared.\n\nWhat's the most repetitive part of your workflow right now?",
+  "hook": "Most AI builds don't fail. They just never get used.",
+  "structure": "Contrarian observation → Evidence → Lesson",
+  "imageConcept": "A row of identical unopened software boxes stacked neatly on a shelf, all pristine except one at the end that's worn, taped shut with packing tape, clearly opened and used repeatedly. Clean studio lighting, minimal background, shot like a product editorial photo. No text except a small handwritten price tag on the worn box.",
+  "gate": "passed",
+  "postUrn": "urn:li:ugcPost:7543062431657517056"
+}
