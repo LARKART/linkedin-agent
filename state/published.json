@@ -4330,5 +4330,22 @@
       }
     ],
     "status": "published"
+  },
+  {
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T17:27:55.275471+00:00",
+    "postUrn": "urn:li:share:7543367139118833664",
+    "lane": "post",
+    "topic": "process clarity before automation",
+    "subtopic": null,
+    "hook": "Automation copies your process",
+    "caption": "Your workflow is not broken.\n\nYour definition of done is.\n\nI've watched teams automate a process nobody agreed on.\n\nEach person had their own version of the steps in their head.\n\nThe real issue is this:\n\nA deal closes.\n\nSales marks it won.\n\nOps starts onboarding from memory.\n\nFinance waits for someone to tell them it happened.\n\nSupport finds out when the client emails confused.\n\nEvery handoff assumes someone else already knows what just happened.\n\nThe fix isn't more automation.\n\nIt's writing down what actually happens, step by step, before you automate any of it.\n\nAgree on the process first. Then build the workflow around it.\n\nWhere in your business would five people describe the same process five different ways?",
+    "imagePrompt": null,
+    "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-28-quote-process-clarity-before-automation.png",
+    "documentPath": null,
+    "videoPath": null,
+    "videoStyle": null,
+    "sources": [],
+    "status": "published"
   }
 ]
