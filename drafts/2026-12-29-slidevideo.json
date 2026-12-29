@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-29",
+  "lane": "slidevideo",
+  "status": "published",
+  "topic": "Approval-gated AI coding and app builders go mainstream",
+  "subtopic": "AI app builders requiring design sign-off before agents code",
+  "whyNow": "a current news story shows a mainstream AI app builder adding a mandatory human-approval step before agents start coding, confirming approval-first design is becoming a product default rather than a workaround",
+  "sources": [
+    {
+      "platform": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZXM2Z1pyaDhHQ3BWQ0FWclVrYnh1T0pZSmE4cjJ1a2hRZ0d5TVowWHR0MFpwTjNZczJnbU5rckxpMFBTTEMwT1hpNUFVQlpENlE3MlNaZ2F3UXVDRm9zU2dVekFjZHBuTlNveHFIaEZHSXE0dmhicld5bHFOVGNQOExOQU9LeXh0aTlpeGN2OTlBQnQtSFhTVFVHczNWN2dpSmRMNDBPNkwyZlBkSWNTd21RZzMwRW05T3kzZHB3?oc=5",
+      "velocity": 2.8
+    }
+  ],
+  "replies": [],
+  "notes": [],
+  "caption": "Fast agents were never the hard part.\n\nKnowing when to stop them was.\n\nA mainstream AI app builder just made human approval a required step before agents start writing code. Not a setting you can enable. The default.\n\nThat is worth noticing.\n\nFor two years, the pitch was speed. Let the agent run, let it build, review the output after. Approval checkpoints were something teams bolted on once things went wrong, usually after an agent built the wrong thing quickly and confidently.\n\nThe real issue is this:\n\nAn agent gets a vague prompt.\n\nIt makes a design decision nobody actually approved.\n\nIt builds on top of that decision.\n\nSomeone reviews the finished output, not the assumption underneath it.\n\nThe fix costs more than the approval would have.\n\nEach step compounds the gap between what was asked for and what gets shipped. By the time a human looks at it, there's a working app built on the wrong assumption.\n\nMaking approval mandatory before code starts is an admission that unchecked speed creates cleanup work, not saved time.\n\nThe agents didn't get less capable. The checkpoint just moved earlier, to the decision, not the output.\n\nWhere does your own build process check assumptions, before the work starts or after it's already done?",
+  "hook": "Fast agents were never the hard part. Knowing when to stop them was.",
+  "structure": "Contrarian observation → Evidence → Lesson",
+  "imageConcept": "A single architectural blueprint on a desk with one red pen mark circling a dimension before any construction materials appear in frame. Clean overhead shot, natural light, nothing else on the desk. The approval happens on paper, before anything gets built.",
+  "gate": "passed",
+  "videoPath": "/home/runner/work/linkedin-agent/linkedin-agent/videos/2026-12-29/approval-gated-ai-coding-and-app-builder-slidevideo.mp4",
+  "videoStatus": "generated (slide video, narrated)",
+  "videoStyle": "slides",
+  "postUrn": "urn:li:ugcPost:7543506406390460417"
+}
