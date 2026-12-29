@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-29",
+  "lane": "post",
+  "status": "published",
+  "topic": "silent automation failure",
+  "caption": "Your lead response time is not the problem.\n\nThe gap between systems is.\n\nI've watched teams celebrate a new CRM, a new form, a new automation tool, then wonder why leads still slip through.\n\nThe real issue is this:\n\nA lead fills out a form.\n\nIt lands in an inbox.\n\nSomeone opens the inbox later that day.\n\nSomeone copies the details into the CRM.\n\nSomeone assigns it to a rep.\n\nThe rep finally reaches out tomorrow.\n\nEvery step in that chain is a place where interest cools off.\n\nNobody notices because each handoff feels small on its own.\n\nThe fix isn't more tools.\n\nIt's removing the handoffs between the tools you already have.\n\nConnect the form straight to the CRM. Let the system assign and notify in seconds, not hours.\n\nWhere does your lead actually sit the longest right now, and who is it waiting on?",
+  "hook": "Automation does not fail loudly",
+  "imageConcept": "Automation does not fail loudly",
+  "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-29-quote-silent-automation-failure.png",
+  "imageStatus": "quote card",
+  "gate": "passed",
+  "firstComment": "The part that surprised me most watching this pattern across different businesses: the slowest handoff is almost never the one people complain about. It's usually invisible. What's the one step in your process nobody questions anymore, but probably should?",
+  "sources": [],
+  "replies": [],
+  "whyNow": "quote lane",
+  "postUrn": "urn:li:share:7543701124566974464"
+}

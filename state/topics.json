@@ -1,26 +1,5 @@
 [
   {
-    "topic": "approval bottlenecks slowing deals",
-    "hook": "Automation does not fix a workflow nobody agreed on",
-    "visual": "Automation does not fix a workflow nobody agreed on",
-    "structure": "",
-    "at": "2026-12-15T03:06:45.103089+00:00"
-  },
-  {
-    "topic": "AI Agents Need Explicit App-Level Permission to Act",
-    "hook": "Your AI agent is not limited by intelligence.",
-    "visual": "A single closed door with a keypad lock, photographed in flat editorial lighting, with a faint shadow of a hand reaching toward it from the other side. No screens, no glow, just a literal locked door as the metaphor for access gatekeeping.",
-    "structure": "Contrarian observation → Evidence → Implication",
-    "at": "2026-12-15T13:11:40.863374+00:00"
-  },
-  {
-    "topic": "MCP vs CLI benchmarking for coding agents",
-    "hook": "Your model choice is probably not the bottleneck.",
-    "visual": "A split editorial photo: left side shows a direct, single unbroken cable running from a hand to a switch (clean, short path). Right side shows the same cable routed through a small junction box with multiple connectors before reaching the same switch (longer, more joints). Shot in natural light, shallow depth of field, no text overlay except maybe two small labels 'A' and 'B' etched on metal tags near each path.",
-    "structure": "Contrarian observation → Evidence → Lesson",
-    "at": "2026-12-15T14:53:00.567385+00:00"
-  },
-  {
     "topic": "AI quote",
     "hook": "Automation does not fix a workflow nobody agreed on",
     "visual": "Automation does not fix a workflow nobody agreed on",
@@ -264,5 +243,12 @@
     "visual": "A single architectural blueprint on a desk with one red pen mark circling a dimension before any construction materials appear in frame. Clean overhead shot, natural light, nothing else on the desk. The approval happens on paper, before anything gets built.",
     "structure": "Contrarian observation → Evidence → Lesson",
     "at": "2026-12-29T02:41:19.248453+00:00"
+  },
+  {
+    "topic": "silent automation failure",
+    "hook": "Automation does not fail loudly",
+    "visual": "Automation does not fail loudly",
+    "structure": "",
+    "at": "2026-12-29T15:35:03.534904+00:00"
   }
 ]
