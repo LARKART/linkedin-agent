@@ -4347,5 +4347,28 @@
     "videoStyle": null,
     "sources": [],
     "status": "published"
+  },
+  {
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T00:52:48.435383+00:00",
+    "postUrn": "urn:li:ugcPost:7543479097105063936",
+    "lane": "carousel",
+    "topic": "Approval-first AI coding workflows reaching mainstream products",
+    "subtopic": "Human-in-the-loop design patterns becoming a default feature, not an afterthought",
+    "hook": "Full autonomy is not the goal.",
+    "caption": "Full autonomy is not the goal.\n\nControl at the right moments is.\n\nA mainstream AI app builder just shipped a change worth noticing. It now requires users to approve the generated design before its agents start writing code.\n\nNo more agent runs straight from prompt to finished build.\n\nA checkpoint sits in the middle on purpose.\n\nI have seen this pattern show up again and again in agent projects, usually after something goes wrong. A team lets an agent run end to end, the output looks fine on the surface, and three steps later someone finds the mistake buried in production data.\n\nThe real issue is this:\n\nAgent gets instructions.\n\nAgent interprets them its own way.\n\nAgent executes before anyone sees the plan.\n\nMistake gets built into everything downstream.\n\nSomeone finds it after the damage is already done.\n\nEach step without a checkpoint adds rework, not speed.\n\nSlides below break down what an approval step actually needs to work, and where it applies outside of coding agents too.\n\nThe fix is not slowing everything down. It's picking the one or two points in a workflow where a wrong assumption gets expensive, and putting a human there instead of at the end.\n\nWhat's the one step in your workflow you'd never let run on autopilot?",
+    "imagePrompt": null,
+    "imagePath": null,
+    "documentPath": "/home/runner/work/linkedin-agent/linkedin-agent/carousels/2026-12-29/carousel.pdf",
+    "videoPath": null,
+    "videoStyle": null,
+    "sources": [
+      {
+        "platform": "news",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZXM2Z1pyaDhHQ3BWQ0FWclVrYnh1T0pZSmE4cjJ1a2hRZ0d5TVowWHR0MFpwTjNZczJnbU5rckxpMFBTTEMwT1hpNUFVQlpENlE3MlNaZ2F3UXVDRm9zU2dVekFjZHBuTlNveHFIaEZHSXE0dmhicld5bHFOVGNQOExOQU9LeXh0aTlpeGN2OTlBQnQtSFhTVFVHczNWN2dpSmRMNDBPNkwyZlBkSWNTd21RZzMwRW05T3kzZHB3?oc=5",
+        "velocity": 5.63
+      }
+    ],
+    "status": "published"
   }
 ]
