@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-30",
+  "lane": "carousel",
+  "status": "published",
+  "topic": "AI agents refusing routine work due to opaque safety policies",
+  "subtopic": "Claude and ChatGPT blocking legitimate tasks (math, genealogy, medical flashcards)",
+  "whyNow": "Three separate incidents broke in the last 24 hours: Claude refusing math, Claude banning genealogical research, and a user banned for 'CSAM' over medical flashcards, all trending simultaneously on HN",
+  "sources": [
+    {
+      "platform": "hackernews",
+      "url": "https://imgur.com/a/3YQon9a",
+      "velocity": 107.03
+    },
+    {
+      "platform": "hackernews",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "velocity": 16.08
+    },
+    {
+      "platform": "hackernews",
+      "url": "https://www.reddit.com/r/codex/comments/1yx4p9j/got_banned_for_csam_studying_as_a_med_student/",
+      "velocity": 3.43
+    }
+  ],
+  "replies": [],
+  "notes": [],
+  "documentPath": "/home/runner/work/linkedin-agent/linkedin-agent/carousels/2026-12-30/carousel.pdf",
+  "title": "Why Your AI Agent Might Just Refuse to Work",
+  "slideReview": {
+    "pass": true,
+    "problems": []
+  },
+  "caption": "Your AI agent is not unreliable because the model is weak.\n\nIt is unreliable because you cannot predict what it will refuse.\n\nThis week alone, people building on Claude and ChatGPT ran into the same wall three separate times. Routine math. Genealogy research. Medical flashcards. All blocked by safety classifiers that nobody outside the lab can see or audit.\n\nThe pattern underneath those stories matters more than the stories themselves.\n\nThese classifiers are not reasoning about risk. They are pattern-matching against PR exposure. Which means a workflow that ran fine yesterday can get refused today with no code change on your end.\n\nFor a chatbot, that is annoying.\n\nFor a production agent in the middle of a workflow, that is a failure mode with no error message and no retry logic that fixes it.\n\nThe real issue is this:\n\nStep one, your agent calls the model to do a task.\nStep two, the model's classifier flags something you didn't know was flaggable.\nStep three, it refuses instead of completing the step.\nStep four, your downstream automation has nothing to work with.\n\nEvery one of those steps assumes the model will comply. That assumption is the weak point.\n\nI broke down what this looks like inside an actual agent pipeline in the carousel. Worth a look if you're routing business logic through a single model.\n\nThe fix is not prompting around it. There is no stable rule to design around, because the classifier isn't rule-based.\n\nThe fix is architecture. Treat refusal as an expected output, not an edge case. Route critical steps through a fallback model. Log refusals separately from errors so you can see the pattern instead of guessing at it.\n\nIf your workflow depends on one model always saying yes, you don't have an AI system. You have a single point of failure with a chat interface.\n\nWhat happens in your workflow right now if the model just says no?",
+  "hook": "Your AI agent is not unreliable because the model is weak.",
+  "structure": "Contrarian observation → Evidence → Lesson",
+  "imageConcept": "A single doorway in a plain brick wall, closed, with a hand-written 'CLOSED - NO REASON GIVEN' sign taped to it at an angle. Shot like a deadpan editorial street photo, natural light, no people, slightly off-center composition. The mundanity of the sign against the ordinary door is the whole joke.",
+  "gate": "passed",
+  "postUrn": "urn:li:ugcPost:7544170996191199232"
+}
