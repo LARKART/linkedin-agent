@@ -4438,5 +4438,22 @@
       }
     ],
     "status": "published"
+  },
+  {
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T14:51:21.102538+00:00",
+    "postUrn": "urn:li:share:7544052512568295424",
+    "lane": "post",
+    "topic": "mapping process before automating",
+    "subtopic": null,
+    "hook": "Automation does not fix a process nobody understands",
+    "caption": "Nobody maps the workflow before automating it.\n\nThey just automate the mess that already exists.\n\nI've watched teams rush to connect tools before they've written down what actually happens step by step.\n\nThe real issue is this:\n\nA request comes in.\n\nSomeone decides who handles it.\n\nSomeone checks three different tools to find context.\n\nSomeone makes a judgment call nobody documented.\n\nSomeone finally acts on it, days later.\n\nNow automate that without mapping it first.\n\nYou just made the confusion faster.\n\nThe fix is boring.\n\nWrite down what actually happens before you build anything.\n\nThen automate the parts that are actually repeatable.\n\nWhat part of your process has never been written down anywhere?",
+    "imagePrompt": null,
+    "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-30-quote-mapping-process-before-automating.png",
+    "documentPath": null,
+    "videoPath": null,
+    "videoStyle": null,
+    "sources": [],
+    "status": "published"
   }
 ]
