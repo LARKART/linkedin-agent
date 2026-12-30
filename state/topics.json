@@ -250,5 +250,12 @@
     "visual": "Automation does not fail loudly",
     "structure": "",
     "at": "2026-12-29T15:35:03.534904+00:00"
+  },
+  {
+    "topic": "What AI agents can act on without a human checking first",
+    "hook": "Most agent permissions aren't designed. They're discovered after something goes wrong.",
+    "visual": "A single door with two handles side by side, one handle worn smooth from constant use, the other handle fitted with a deadbolt and a visible keyhole. Shot straight on, flat lighting, no people, no screens. The contrast between the worn handle and the locked one is the entire idea: most actions pass through freely, a few are deliberately harder to open.",
+    "structure": "New development → Why it matters → What to do",
+    "at": "2026-12-30T01:16:45.043703+00:00"
   }
 ]

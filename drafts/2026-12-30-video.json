@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-30",
+  "lane": "video",
+  "status": "published",
+  "topic": "What AI agents can act on without a human checking first",
+  "subtopic": "approval boundaries in agent permissions",
+  "whyNow": "Fresh VentureBeat piece plus a related OpenCode release story are both circulating right now around agent permission boundaries, showing this is an active design conversation, not just a safety debate.",
+  "sources": [
+    {
+      "platform": "news",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQ2R3LVJldmtzMVdRbXRrMmZPbG83YllHLTVqZ0lCd0dqTm0wbHc3dnpEdUxDMnJ6Z2lpNUZ2aEt4QW12bmNCaXZBc1dpUzlyVGp1WlB2WkpsaXZCczBpWVZhZTNHTngtT1FSeFNtYk5Qa0t0QTR2SlBON2ZTM1dka25tVVR2VGo5Y1QzT3FLakJEcnhrdy1nQzJGSnFTNHQ0WTduX21ZWl9IWFl4bUtMS1lOTzhBMWlOQWg5YmNMNncyWFVCZVhpWkJYQ19iYm9PV0hCakE3SWFwa0ZsZTZHTg?oc=5",
+      "velocity": 3.72
+    },
+    {
+      "platform": "news",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EZUJSMUlZaFREb3lWRE44RWFuV2hWbHpTc0ZYMnFST2d2ekxJSGpNVmwta19YVWx1Rm84eC1GN0Rtb0IycnlybFpwRVRpQmMxRV9vTHRFOTB3QQ?oc=5",
+      "velocity": 4.42
+    }
+  ],
+  "replies": [],
+  "notes": [],
+  "caption": "Most agent permissions aren't designed. They're discovered after something goes wrong.\n\nA VentureBeat piece and the recent OpenCode release are both circulating around the same question: what should an agent be allowed to do alone, and what needs a person to check it first.\n\nThat's not a safety debate. It's a design decision most teams skip.\n\nThe pattern I keep seeing: teams build the workflow first, then figure out the boundary after the agent does something nobody approved.\n\nTake a lead qualification agent, just as an example.\n\nIt reads an inbound message.\nIt scores intent.\nIt drafts a reply.\nIt updates the CRM.\nIt sends a follow-up.\n\nFive steps. Only one of them probably needs a human to look first.\n\nMost teams never decide which one. The agent either asks permission for everything, which makes it useless, or nothing, which makes it risky.\n\nThe fix isn't more guardrails bolted on later.\n\nIt's deciding, before the agent runs, which actions are reversible and which aren't. Reversible actions run alone. Irreversible ones wait for a person.\n\nWhich step in your current workflow would you actually want a person to see before it goes out?",
+  "hook": "Most agent permissions aren't designed. They're discovered after something goes wrong.",
+  "structure": "New development → Why it matters → What to do",
+  "imageConcept": "A single door with two handles side by side, one handle worn smooth from constant use, the other handle fitted with a deadbolt and a visible keyhole. Shot straight on, flat lighting, no people, no screens. The contrast between the worn handle and the locked one is the entire idea: most actions pass through freely, a few are deliberately harder to open.",
+  "gate": "passed",
+  "videoPath": "/home/runner/work/linkedin-agent/linkedin-agent/videos/2026-12-30/what-ai-agents-can-act-on-without-a-huma/what-ai-agents-can-act-on-without-a-huma.mp4",
+  "videoStatus": "generated (motion)",
+  "videoStyle": "animated",
+  "postUrn": "urn:li:ugcPost:7543847512181219328"
+}
