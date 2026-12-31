@@ -1,12 +1,5 @@
 [
   {
-    "topic": "AI quote",
-    "hook": "Automation does not fix a workflow that nobody agreed on",
-    "visual": "Automation does not fix a workflow that nobody agreed on",
-    "structure": "",
-    "at": "2026-12-17T13:57:03.972767+00:00"
-  },
-  {
     "topic": "Model cost tiering now visible at the API layer",
     "hook": "Mistral just shipped Nano and Flash alongside its larger model.",
     "visual": "A set of three identical shipping containers on a dock, sized progressively smaller from left to right, each stacked with a different number of crates, small crate stack moving fast on a conveyor, the largest container sitting still and unopened. Flat, editorial, daylight, no text overlay.",
@@ -250,5 +243,12 @@
     "visual": "A single doorway in a plain brick wall, closed, with a hand-written 'CLOSED - NO REASON GIVEN' sign taped to it at an angle. Shot like a deadpan editorial street photo, natural light, no people, slightly off-center composition. The mundanity of the sign against the ordinary door is the whole joke.",
     "structure": "Contrarian observation → Evidence → Lesson",
     "at": "2026-12-30T22:42:10.172640+00:00"
+  },
+  {
+    "topic": "map process before automating",
+    "hook": "Automation does not fix a process you never mapped",
+    "visual": "Automation does not fix a process you never mapped",
+    "structure": "",
+    "at": "2026-12-31T15:01:23.619064+00:00"
   }
 ]

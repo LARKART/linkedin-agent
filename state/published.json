@@ -4488,5 +4488,22 @@
       }
     ],
     "status": "published"
+  },
+  {
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T15:01:23.612525+00:00",
+    "postUrn": "urn:li:share:7544417427434954752",
+    "lane": "post",
+    "topic": "map process before automating",
+    "subtopic": null,
+    "hook": "Automation does not fix a process you never mapped",
+    "caption": "Most automation projects fail before a single workflow runs.\n\nNot because of the tools.\n\nBecause nobody wrote down how the work actually happens first.\n\nI've watched teams jump straight into n8n or Zapier and start connecting apps before anyone agrees on the steps.\n\nThe real issue is this:\n\nA lead comes in.\n\nSomeone decides what counts as qualified.\n\nSomeone decides who follows up.\n\nSomeone decides what happens if there's no reply in three days.\n\nNone of that is written down anywhere.\n\nSo when you automate it, you're just automating a guess.\n\nEvery guess becomes a rule that nobody agreed on.\n\nAnd the rule runs a thousand times before anyone notices it's wrong.\n\nThe fix isn't more tooling.\n\nIt's mapping the process on paper first, with the actual humans doing the work.\n\nThen automate the version everyone agrees on.\n\nWhat does your lead handoff process actually look like on paper right now?",
+    "imagePrompt": null,
+    "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2026-12-31-quote-map-process-before-automating.png",
+    "documentPath": null,
+    "videoPath": null,
+    "videoStyle": null,
+    "sources": [],
+    "status": "published"
   }
 ]
