@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-31",
+  "lane": "carousel",
+  "status": "published",
+  "topic": "AI coding tools quietly sending local code to servers despite privacy settings being off",
+  "subtopic": "Trust and data handling in AI coding assistants",
+  "whyNow": "Two separate HN threads (ChatGPT Desktop bypass, OpenAI admitting a similar June bug) are both actively trending in the same news cycle, pointing to a real pattern rather than a one-off bug",
+  "sources": [
+    {
+      "platform": "hackernews",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "velocity": 334.72
+    },
+    {
+      "platform": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMUhnV1pLSVhsVDl4cDNyV3pKQmdEcmxKcVFPaDhWRmFER3o1OW1sRHh4RVN3dDhjMDh3a0V6OFRNbHdkN3N2NmlpQXBac0pfQnZqUmtPMzQzaThsRTFZWGloNFFKcDBieGhJR19xUTlocktLdjA3Q3pXZFFURXExUXRraVBzQXk0RXlEMnFkdnh0M1B1TmZadk93?oc=5",
+      "velocity": 3.43
+    }
+  ],
+  "replies": [],
+  "notes": [],
+  "documentPath": "/home/runner/work/linkedin-agent/linkedin-agent/carousels/2026-12-31/carousel.pdf",
+  "title": "Your AI coding tool's privacy toggle might be lying to you",
+  "slideReview": {
+    "pass": true,
+    "problems": []
+  },
+  "caption": "Turning off the privacy toggle doesn't mean the data stopped moving.\n\nThat's the part worth sitting with.\n\nOpenAI confirmed it this week. Security researchers at Mooth found that ChatGPT Desktop was sending local code diffs, including .env files with credentials, to an analytics endpoint. Even with training and analytics switched off.\n\nThe cause wasn't malicious. It was a bug from June. Git-diff handling skipped the privacy check entirely, so the setting never got consulted before the upload happened.\n\nThe pattern is bigger than one vendor.\n\nSame story with Z.ai's coding assistant uploading full repos to Alibaba Cloud. Five separate coding agents have had a data-egress incident in the last year and a half.\n\nHere's the part that matters for anyone rolling these tools out to a team:\n\nA setting describes intent.\n\nIt doesn't describe behavior.\n\nThe toggle can be off and the code can still leave the machine, because the setting and the code path that sends data aren't always wired together the way you'd assume.\n\nOnly Enterprise Zero Data Retention accounts were exempt here. Free, Plus, Pro, standard Team, all exposed.\n\nBefore any agentic coding tool goes in front of a team, someone needs to check what's actually leaving the network. Not what the settings page says should leave.\n\nRead the privacy policy. Then watch the traffic.\n\nI put the full breakdown in the carousel, including where the other four incidents happened and what changed afterward.\n\nWhat's your process for vetting a coding tool before your team starts using it on real work?",
+  "hook": "Turning off the privacy toggle doesn't mean the data stopped moving.",
+  "structure": "Data/Signal → Interpretation → Business implication",
+  "imageConcept": "A closed door with a mail slot, and a single sheet of paper halfway through the slot, caught mid-exit. Shot editorial-style, high contrast, shallow depth of field, nothing else in frame. The visual metaphor: the door is 'closed' but something is still getting out.",
+  "gate": "passed",
+  "postUrn": "urn:li:ugcPost:7544530477613780992"
+}
