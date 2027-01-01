@@ -1,0 +1,17 @@
+{
+  "date": "2027-01-01",
+  "lane": "post",
+  "status": "published",
+  "topic": "automation hides decision ownership",
+  "caption": "Nobody asks where the decisions went.\n\nThey just disappear into the workflow.\n\nI've watched teams automate a process and assume the thinking got automated too.\n\nIt didn't.\n\nThe real issue is this:\n\nA form used to get reviewed by a person.\n\nNow it triggers a workflow.\n\nThe workflow picks a CRM field based on a rule someone wrote months ago.\n\nNo one remembers why that rule exists.\n\nA new case comes in that doesn't fit the rule.\n\nThe system still runs it through anyway.\n\nEvery one of those moments used to involve a small human judgment call.\n\nNow it's buried inside logic nobody revisits.\n\nThe fix isn't removing automation.\n\nIt's knowing exactly which decisions you automated and checking them on purpose, on a schedule.\n\nSomeone still has to own the judgment, even if a machine executes it.\n\nWhere in your workflow did a decision quietly disappear and nobody noticed?",
+  "hook": "Automation does not remove decisions, it relocates them",
+  "imageConcept": "Automation does not remove decisions, it relocates them",
+  "imagePath": "/home/runner/work/linkedin-agent/linkedin-agent/images/2027-01-01-quote-automation-hides-decision-ownership.png",
+  "imageStatus": "quote card",
+  "gate": "passed",
+  "firstComment": "The trickiest part is usually the edge cases nobody designed for when the automation first went live. Curious what edge case in your workflow still gets handled by luck instead of a rule.",
+  "sources": [],
+  "replies": [],
+  "whyNow": "quote lane",
+  "postUrn": "urn:li:share:7544787571084513280"
+}

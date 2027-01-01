@@ -1,12 +1,5 @@
 [
   {
-    "topic": "automation needs human ownership",
-    "hook": "Automations do not fail quietly",
-    "visual": "Automations do not fail quietly",
-    "structure": "",
-    "at": "2026-12-18T13:35:14.678779+00:00"
-  },
-  {
     "topic": "AI agents performing better with constrained autonomy",
     "hook": "Your AI agent doesn't need more freedom.",
     "visual": "A single door with four locks on it, but only one key visible on a hook beside it. Clean editorial lighting, minimal set design, no text except maybe a small handwritten label on the key. The visual metaphor: access should be deliberate and limited, not all keys available at once.",
@@ -250,5 +243,12 @@
     "visual": "A single light switch mounted on a wall, visibly in the OFF position, but a thin cable runs from behind the switch plate straight into a wall socket that's still lit. Clean, high-contrast, editorial photography style, nothing else in frame.",
     "structure": "Signal -> Interpretation -> Practical implication",
     "at": "2027-01-01T01:17:56.737222+00:00"
+  },
+  {
+    "topic": "automation hides decision ownership",
+    "hook": "Automation does not remove decisions, it relocates them",
+    "visual": "Automation does not remove decisions, it relocates them",
+    "structure": "",
+    "at": "2027-01-01T15:32:12.730928+00:00"
   }
 ]
