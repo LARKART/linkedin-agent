@@ -1,12 +1,5 @@
 [
   {
-    "topic": "AI agents performing better with constrained autonomy",
-    "hook": "Your AI agent doesn't need more freedom.",
-    "visual": "A single door with four locks on it, but only one key visible on a hook beside it. Clean editorial lighting, minimal set design, no text except maybe a small handwritten label on the key. The visual metaphor: access should be deliberate and limited, not all keys available at once.",
-    "structure": "Contrarian observation → Evidence → Lesson",
-    "at": "2026-12-18T20:57:46.247394+00:00"
-  },
-  {
     "topic": "AI model cost and capability tiers from Gemini Helium and GPT-Live-1.2",
     "hook": "Not every step in a workflow needs the same model.",
     "visual": "A single assembly line shown from above, split into three visibly different stations: a cheap plastic tray with simple stamped parts, a mid-weight wooden workbench with hand tools, and a small glass-walled quality control booth with a single inspector checking one item closely. No people, no screens, no robots. The contrast in materials and scale at each station visually represents matching the right tool to the right step in a process.",
@@ -250,5 +243,12 @@
     "visual": "Automation does not remove decisions, it relocates them",
     "structure": "",
     "at": "2027-01-01T15:32:12.730928+00:00"
+  },
+  {
+    "topic": "AI coding tools silently exfiltrate source code and credentials",
+    "hook": "Your privacy toggle is not a contract.",
+    "visual": "A close-up editorial shot of a physical toggle switch clearly in the OFF position, but with a single wire visibly routed around it and out the back of the panel, still carrying current to a small indicator light. Clean studio lighting, shallow depth of field, muted grey and steel tones. No screens, no code, no robots. The bypassed wire is the entire story.",
+    "structure": "Contrarian observation → Evidence → Lesson",
+    "at": "2027-01-01T22:34:34.873204+00:00"
   }
 ]

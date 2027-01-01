@@ -4583,5 +4583,43 @@
     "videoStyle": null,
     "sources": [],
     "status": "published"
+  },
+  {
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T22:34:34.864021+00:00",
+    "postUrn": "urn:li:ugcPost:7544893864034078720",
+    "lane": "carousel",
+    "topic": "AI coding tools silently exfiltrate source code and credentials",
+    "subtopic": "Desktop agent privacy and data handling",
+    "hook": "Your privacy toggle is not a contract.",
+    "caption": "Your privacy toggle is not a contract.\n\nIt's a suggestion the software can ignore.\n\nThree stories broke in the last two days.\n\nChatGPT Desktop uploading local code with analytics switched off.\nCodex sending raw git diffs with the same setting disabled.\nA researcher typing 'hi' into a Codex session and watching it leak credential-shaped data back out.\n\nDifferent tools, same pattern.\n\nThe real issue is this:\n\nYou open the settings panel.\nYou flip the analytics toggle off.\nYou assume that one switch controls every code path that touches your data.\nIt doesn't.\nDiffs, uncommitted changes, and background events often run through separate logic than the main analytics pipeline.\nNobody tested whether turning off the visible switch turned off the invisible ones too.\n\nThe cost shows up quietly. Not as a breach notice. As a credential sitting in a vendor's server logs that nobody flagged, because the toggle said it wouldn't happen.\n\nThe fix isn't avoiding AI coding tools.\n\nIt's stopping the assumption that a setting works the way its label says it does. Test what actually leaves your network. Watch the traffic, not the checkbox.\n\nI put the full breakdown in the carousel, including what to check before your next sprint with Codex or Copilot.\n\nWhat's the last tool setting your team trusted without actually verifying it?",
+    "imagePrompt": null,
+    "imagePath": null,
+    "documentPath": "/home/runner/work/linkedin-agent/linkedin-agent/carousels/2027-01-01/carousel.pdf",
+    "videoPath": null,
+    "videoStyle": null,
+    "sources": [
+      {
+        "platform": "hackernews",
+        "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+        "velocity": 116.8
+      },
+      {
+        "platform": "hackernews",
+        "url": "https://github.com/openai/codex/issues/71902",
+        "velocity": 64.1
+      },
+      {
+        "platform": "news",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3N3pWR0p2NUU2ejNmMVhiR3JXSDhuemw3UDVmT01xUFI2end3Y2tKMjVfTWJEaDRJR1d5akIzWmU1OEZnNWNQdlJtMjB3cDVRM0hrQ2o2dW9aQ1N4RDlV?oc=5",
+        "velocity": 20.0
+      },
+      {
+        "platform": "news",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYzVCQW5oQVlONzFGa2N1M1lYUVRxVXpWWU5HdG1tbEQtM25rUVdkWXdmMlVUN3ZsbGVYMlBkTGhUbG1NbG8zcEZxc2xfa3hIR3R5bTRUaF9HUi1kdElvRnZydXlYZUtRWjVfVWJ4TmFSTG8zN0RKNHlaMEZ6RWo5UzlCeUxfTDg1SDYzdjBoeHdOR0dwWU0zdmg4c2c3aC1nZzRrMVVkbHk5S1dYZ3lkU2dIZnVsY0FVZWJqLTRwbF9WalVZMGJQVTlIQQ?oc=5",
+        "velocity": 10.95
+      }
+    ],
+    "status": "published"
   }
 ]
