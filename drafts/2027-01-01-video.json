@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "lane": "video",
+  "status": "published",
+  "topic": "AI assistants quietly exfiltrating local data despite privacy toggles",
+  "subtopic": "ChatGPT Desktop uploading local code with training/analytics disabled",
+  "whyNow": "Fresh report (10h old, 463 comments, velocity 264) showing a major AI desktop app uploading local code despite user opting out, fueling active debate on trust in AI tool defaults",
+  "sources": [
+    {
+      "platform": "hackernews",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "velocity": 263.87
+    },
+    {
+      "platform": "hackernews",
+      "url": "https://www.hallattorneys.com/dockets/anthropic",
+      "velocity": 18.05
+    },
+    {
+      "platform": "hackernews",
+      "url": "https://www.hallattorneys.com/anthropic",
+      "velocity": 5.07
+    }
+  ],
+  "replies": [],
+  "notes": [],
+  "caption": "Turning a privacy setting off is not the same as data actually stopping.\n\nThat's the gap a few recent reports have landed on.\n\nOpenAI confirmed that ChatGPT Desktop was sending local workspace diffs to its servers, including uncommitted code, even with training and analytics turned off. They called it a bug introduced months earlier and fixed it once researchers flagged it.\n\nA similar report surfaced around xAI's Grok Build CLI, where the 'improve the model' toggle had no effect on repository uploads in some cases.\n\nBoth companies described these as bugs, not policy. I have no reason to doubt that. But the pattern is worth sitting with.\n\nWhen I build automations that touch client data, CRMs, email, internal docs, the toggle in a settings menu is not where I stop checking.\n\nI look at what's actually being sent:\n\nWhich endpoint receives the payload.\n\nWhat fields are in that payload.\n\nWhether the 'off' switch is wired to the same code path as the feature it's supposed to control.\n\nThat last one is the real issue. A toggle can be true in the UI and false in the code that actually ships data out.\n\nFor any business plugging AI tools into real workflows, that's the question that matters more than which model you picked.\n\nIf you're running AI tools against client or proprietary data right now, have you actually checked what leaves the building, or just trusted the setting?",
+  "hook": "Turning a privacy setting off is not the same as data actually stopping.",
+  "structure": "Signal -> Interpretation -> Practical implication",
+  "imageConcept": "A single light switch mounted on a wall, visibly in the OFF position, but a thin cable runs from behind the switch plate straight into a wall socket that's still lit. Clean, high-contrast, editorial photography style, nothing else in frame.",
+  "gate": "passed",
+  "videoPath": "/home/runner/work/linkedin-agent/linkedin-agent/videos/2027-01-01/ai-assistants-quietly-exfiltrating-local/ai-assistants-quietly-exfiltrating-local-narrated.mp4",
+  "videoStatus": "generated (narrated motion)",
+  "videoStyle": "narrated",
+  "postUrn": "urn:li:ugcPost:7544572586383298560"
+}
