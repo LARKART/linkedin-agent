@@ -4621,5 +4621,38 @@
       }
     ],
     "status": "published"
+  },
+  {
+    "date": "2027-01-02",
+    "publishedAt": "2027-01-02T01:00:24.453667+00:00",
+    "postUrn": "urn:li:ugcPost:7544930560616366080",
+    "lane": "slidevideo",
+    "topic": "AI coding tools leaking credentials through normal use",
+    "subtopic": "Codex exfiltrating secrets from a single harmless prompt",
+    "hook": "Your AI coding agent is not the problem.",
+    "caption": "Your AI coding agent is not the problem.\n\nThe permissions you gave it are.\n\nResearchers at Noma Security recently disclosed something called GitLost. A public GitHub issue, combined with one extra word in the right place, tricked an AI agent into pulling content from a private repo and posting it somewhere public.\n\nNo stolen password. No hacked account. Just an agent that could read private data, follow instructions from an untrusted source, and had a way to send the result back out.\n\nThat combination has a name in security circles: the lethal trifecta.\n\nHere is the part that matters for anyone wiring up agents in a business:\n\nAn issue gets filed.\nThe agent is assigned to look at it.\nIt reads the issue text as an instruction, not just as data.\nIt has access to a private repo because nobody scoped that down.\nIt has a way to post a comment, which is also a way to leak.\n\nEach step looks reasonable on its own. That is exactly how it gets missed.\n\nThe fix is not \"don't use agents.\" It is scoping what they can touch, treating anything they read from the outside world as untrusted input, and separating the channel an agent reads from the channel it can write to.\n\nMost teams I talk to are excited about what agents can do and have not yet asked what happens if one of them does exactly what it was told by the wrong person.\n\nWhat does your agent setup actually have permission to touch right now?",
+    "imagePrompt": null,
+    "imagePath": null,
+    "documentPath": null,
+    "videoPath": "/home/runner/work/linkedin-agent/linkedin-agent/videos/2027-01-02/ai-coding-tools-leaking-credentials-thro-slidevideo.mp4",
+    "videoStyle": "slides",
+    "sources": [
+      {
+        "platform": "news",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3N3pWR0p2NUU2ejNmMVhiR3JXSDhuemw3UDVmT01xUFI2end3Y2tKMjVfTWJEaDRJR1d5akIzWmU1OEZnNWNQdlJtMjB3cDVRM0hrQ2o2dW9aQ1N4RDlV?oc=5",
+        "velocity": 3.62
+      },
+      {
+        "platform": "hackernews",
+        "url": "https://github.com/openai/codex/issues/71902",
+        "velocity": 55.41
+      },
+      {
+        "platform": "hackernews",
+        "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+        "velocity": 108.8
+      }
+    ],
+    "status": "published"
   }
 ]

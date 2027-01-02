@@ -1,12 +1,5 @@
 [
   {
-    "topic": "AI model cost and capability tiers from Gemini Helium and GPT-Live-1.2",
-    "hook": "Not every step in a workflow needs the same model.",
-    "visual": "A single assembly line shown from above, split into three visibly different stations: a cheap plastic tray with simple stamped parts, a mid-weight wooden workbench with hand tools, and a small glass-walled quality control booth with a single inspector checking one item closely. No people, no screens, no robots. The contrast in materials and scale at each station visually represents matching the right tool to the right step in a process.",
-    "structure": "Problem → Unexpected insight → Practical takeaway",
-    "at": "2026-12-18T23:15:09.930359+00:00"
-  },
-  {
     "topic": "ownership over automation speed",
     "hook": "Automation does not fix a workflow nobody owns",
     "visual": "Automation does not fix a workflow nobody owns",
@@ -250,5 +243,12 @@
     "visual": "A close-up editorial shot of a physical toggle switch clearly in the OFF position, but with a single wire visibly routed around it and out the back of the panel, still carrying current to a small indicator light. Clean studio lighting, shallow depth of field, muted grey and steel tones. No screens, no code, no robots. The bypassed wire is the entire story.",
     "structure": "Contrarian observation → Evidence → Lesson",
     "at": "2027-01-01T22:34:34.873204+00:00"
+  },
+  {
+    "topic": "AI coding tools leaking credentials through normal use",
+    "hook": "Your AI coding agent is not the problem.",
+    "visual": "A single open door in a long wall of closed, identical doors, shot straight-on in flat daylight, no people, no tech props. The open door has ordinary office light spilling out while every other door stays shut. Minimal, architectural, slightly unsettling because of how plain it looks.",
+    "structure": "Contrarian observation → Evidence → Lesson",
+    "at": "2027-01-02T01:00:24.462718+00:00"
   }
 ]
